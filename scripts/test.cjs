@@ -13,15 +13,22 @@ class Element {
   replaceChildren() {
     this.children = [];
   }
+  getAttribute(k) {
+    return this[k];
+  }
   setAttribute(k, v) {
     this[k] = v;
   }
   scrollIntoView() {}
 }
 const html = fs.readFileSync("dist/index.html", "utf8");
-const digest = require("node:crypto").createHash("sha256")
-  .update(html.split("<script>")[1].split("</script>")[0].replace(/\r\n?/g, "\n")).digest("base64");
-assert.ok(html.includes("script-src 'sha256-"+digest+"'"));
+const digest = require("node:crypto")
+  .createHash("sha256")
+  .update(
+    html.split("<script>")[1].split("</script>")[0].replace(/\r\n?/g, "\n"),
+  )
+  .digest("base64");
+assert.ok(html.includes("script-src 'sha256-" + digest + "'"));
 assert.ok(html.includes("connect-src 'none'"));
 const els = Object.fromEntries(
   [...html.matchAll(/id="(\w+)"/g)].map((m) => [m[1], new Element()]),
@@ -41,6 +48,9 @@ eval(
   html.split("<script>")[1].split("</script>")[0] +
     `
 assert.equal(rows.length,10345)
+assert.throws(()=>validateLayer({name:"Bad",marks:{invalid:""}}))
+assert.deepEqual(validateLayer({name:"Test",marks:{"東T36a":"ok"}}).marks,{"東T36a":"ok"})
+$("zoomout").onclick();assert.ok(zoom<1);$("zoomreset").onclick();assert.equal(zoom,1)
 assert.equal(publicLink("javascript:alert(1)"),false)
 assert.equal(publicLink("https://a@invalid.example/"),false)
 assert.ok(rows.every(r=>publicLink(r.source)&&publicLink(r.directory)))

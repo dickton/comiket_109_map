@@ -1,6 +1,12 @@
-# C109 Day 1 IP Map — v0.6
+# C109 Day 1 IP Map — v0.7
 
 2026 年 12 月 18 日整理。从 Git 仓库下载后先运行 `python scripts/build.py`（Python 3.10+），再双击 dist/index.html 离线使用。仅在点击外部链接时访问外站。
+
+## v0.7 移动地图与图层
+
+地图支持单指或鼠标拖动、双指捏合、滚轮和按钮缩放。全图按钮复位视野并保留选中的桌号。手机上用顶部快捷入口切换筛选、地图和摊位。
+
+[私人标注与仓库协作说明](layers/README.md)包括清单匹配、备份和公开图层格式。个人标注默认不进仓库。
 
 ## v0.6 BA / GFL 专题
 
@@ -30,10 +36,10 @@ python -m http.server 8000 --bind 127.0.0.1 --directory dist
 ## 二次开发
 
 ```text
-C109_Day1_IP_Map_v06_local/
+C109_Day1_IP_Map_v07_local/
 ├── README.md
 ├── data/
-│   └── c109_day1.json       # 唯一构建输入数据（IP / 社团 / 位置）
+│   └── c109_day1.json       # 主目录数据（IP / 社团 / 位置）
 ├── src/
 │   ├── index.template.html  # 页面结构、构建占位符
 │   ├── style.css            # 样式

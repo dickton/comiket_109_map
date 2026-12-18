@@ -2,3 +2,40 @@
 .labtag{font-size:13px;color:#075985;margin:4px 0}.legend{margin:10px 0}.canvas{max-height:78vh}.entry{overflow-wrap:anywhere}#tabs{margin-bottom:6px}
 
 #west3{margin:0 0 12px}#west3 summary{cursor:pointer;color:#173f70;font-weight:650}.company{display:grid;grid-template-columns:minmax(0,360px) 1fr;align-items:center;gap:20px;margin-top:14px}.company svg{min-width:0;width:100%;max-width:360px}@media(max-width:660px){.company{grid-template-columns:1fr;gap:8px}}
+.canvas{overflow:hidden;max-height:none}
+#map{min-width:0;width:100%;height:clamp(330px,57vh,610px);touch-action:none;cursor:grab;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none}
+#map.dragging,#map.dragging .block{cursor:grabbing}
+#zoomBar{margin:8px 0;justify-content:center}#scale{min-width:56px;text-align:center;font-variant-numeric:tabular-nums}
+#zoomBar button{min-width:44px;min-height:44px;font-weight:600}
+button:disabled{opacity:.45;cursor:default}
+#filters{margin-top:0}#filters summary,#layerDetails summary{cursor:pointer;font-weight:650;color:#173f70}
+#filters summary{font-size:17px}
+#layerDetails[open]{width:100%}
+.layerBox{padding:10px 15px}
+.layerBox .bar{gap:8px;min-width:0}
+#layerDetails .bar{margin-top:8px}
+#layerName,#chooseLayer{width:min(100%,245px)}
+select,textarea{font:inherit;max-width:100%;border-radius:8px;padding:9px;border:1px solid #b9c6d7;background:#fff;color:inherit}
+dialog{width:min(420px,93vw);border:none;border-radius:16px;color:inherit;padding:20px}dialog::backdrop{background:#142c496b}
+dialog label,dialog textarea,dialog select{display:block;width:100%;margin:8px 0}
+#markTitle,#layerList button{overflow-wrap:anywhere}
+#removeMark,#dropLayer{color:#a12626}
+.markNote{clear:both;margin:6px 0;border-left:4px solid;font-size:14px;padding:5px 9px;background:#f1f5f9;white-space:pre-wrap}
+.entry .markButton{float:none;display:block;margin-top:6px;color:#154987}
+#jumps{display:none}
+@media(max-width:760px){
+ header{padding:12px 14px}header h1{font-size:19px}header p{font-size:12px}
+ main{padding:0 8px 30px}.panel,.layerBox,#west3{padding:11px;margin-bottom:8px}
+ #jumps{display:flex;position:sticky;top:0;z-index:5;padding:6px 0;background:#f3f6fb;gap:4px}
+ #jumps button{flex:1;padding:6px 3px;font-size:13px;color:#173f70;font-weight:650}
+ #filters,#venue,#results{scroll-margin-top:58px}
+ #tabs{display:grid;grid-template-columns:1fr 1fr;gap:5px}
+ #tabs button{font-size:13px;padding:7px 4px}
+ button,.entry button,.chip{min-height:41px}
+ input,select,textarea{font-size:16px}
+ #ips{max-height:34vh}#map{height:clamp(260px,48svh,475px)}
+ #review{gap:5px}.bar{gap:6px}.legend{gap:4px 9px;font-size:11px}
+ .note{margin:7px 0}#list{max-height:67svh}#blockinfo{font-size:12px}
+ .entry .sub, .labtag{font-size:13px}#schema{overflow-wrap:anywhere}
+ #west3 summary{font-size:13px}.panel{min-width:0}#listcount{margin:8px 0}
+}

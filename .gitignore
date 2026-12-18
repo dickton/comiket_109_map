@@ -18,3 +18,11 @@ Thumbs.db
 node_modules/
 *favorite*.json
 *circles*.json
+# Local imports and private map layers
+/private/
+*private-layer*.json
+*following*.js
+*following*.json
+/layers/*
+!/layers/README.md
+!/layers/*.public.json

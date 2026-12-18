@@ -137,7 +137,9 @@ function review(key) {
   selected.clear();
   desk = block = null;
   detailed = false;
-  zoom = 1;
+  viewId = "";
+  onlyMarks = false;
+  layerUI();
   onlyFav = onlyUnknown = false;
   $("q").value = $("ipsearch").value = "";
   if (focusKey) {
@@ -170,6 +172,7 @@ function queryMatches(r) {
   return !query || searchText(r).includes(query);
 }
 const matches = (r) =>
+  (!onlyMarks || marks.has(r.space)) &&
   (!focusKey || reviewFilters[focusKey][2](r)) &&
   queryMatches(r) &&
   (!onlyUnknown || !knownIP(r)) &&
@@ -321,6 +324,7 @@ function east7map() {
         "stroke-width": desk === k ? 3 : 0.5,
       }),
     );
+    markDots(g, matched, x + 5, y - 5);
     g.append(text(x, y + 3, k.slice(1), 8, known ? "white" : "#334155"));
     let t = svgEl("title");
     t.textContent =
@@ -392,16 +396,6 @@ function east7map() {
       ? "東7 " + block.k + " 区"
       : "东7 1014 个桌号中心示意，蓝色=有匹配的 IP 标注；灰色深块=已知社团但 IP 未确认；浅灰=未匹配，×=首日目录无记录。点桌号查看 a/b 社团。";
 }
-function applyZoom() {
-  let m = $("map");
-  m.style.width = zoom * 100 + "%";
-  m.style.minWidth =
-    active === "east7"
-      ? zoom === 1
-        ? "0px"
-        : 650 * zoom + "px"
-      : 650 * zoom + "px";
-}
 let detailed = false;
 function tableMap() {
   const m = $("map"),
@@ -418,36 +412,8 @@ function tableMap() {
     }
   const width = Math.max(...coords.map((p) => p[0])) + 40,
     height = Math.max(...coords.map((p) => p[1])) + 36;
-  let box = [0, 0, width, height];
-  if (desk && points[desk]) {
-    let [x, y] = points[desk];
-    box = [
-      Math.max(0, Math.min(x - 275, width - 550)),
-      Math.max(0, Math.min(y - 205, height - 410)),
-      550,
-      410,
-    ];
-  } else if (block && !block.wall) {
-    const ps = Object.entries(points)
-      .filter(([k]) => k[0] === block.k)
-      .map(([, p]) => p);
-    if (ps.length) {
-      let x = ps[0][0],
-        ys = ps.map((p) => p[1]),
-        y = Math.min(...ys);
-      box = [
-        Math.max(0, Math.min(x - 315, width - 630)),
-        y - 45,
-        630,
-        Math.max(...ys) - y + 95,
-      ];
-    }
-  }
-  m.setAttribute("viewBox", box.join(" "));
+  m.setAttribute("viewBox", [0, 0, width, height].join(" "));
   m.replaceChildren();
-  let [left, top, w, h] = box;
-  const inside = (x, y) =>
-    x >= left - 10 && x <= left + w + 10 && y >= top - 10 && y <= top + h + 10;
   const click = (g, f) => {
     g.onclick = f;
     g.onkeydown = (e) => {
@@ -458,7 +424,6 @@ function tableMap() {
     };
   };
   for (const [key, [x, y]] of Object.entries(points)) {
-    if (!inside(x, y)) continue;
     const rr = group.get(key) || [];
     if (!rr.length) {
       m.append(text(x, y + 3, "×", 10));
@@ -508,10 +473,10 @@ function tableMap() {
       .map((r) => r.space + " " + r.name + " " + works(r).map(name).join("/"))
       .join(" · ");
     g.append(t);
+    markDots(g, results, x + 5, y - 5);
     click(g, () => {
       desk = key;
       block = null;
-      zoom = 1;
       render();
     });
     m.append(g);
@@ -526,7 +491,7 @@ function tableMap() {
           : "むみまほへかおえうい".includes(b.k)
             ? 889
             : 278;
-    if (!inside(x, y)) continue;
+
     let g = svgEl("g", {
       class: "block",
       role: "button",
@@ -573,13 +538,13 @@ function tableMap() {
 $("overview").onclick = () => {
   detailed = false;
   block = desk = null;
-  zoom = 1;
+  viewId = "";
   render();
 };
 $("tables").onclick = () => {
   detailed = true;
   block = desk = null;
-  zoom = 1;
+  viewId = "";
   render();
 };
 
@@ -598,11 +563,11 @@ function map() {
     applyZoom();
     return;
   }
-  applyZoom();
   let [title, hs, w, h, page] = tabs[active],
     m = $("map");
   m.setAttribute("viewBox", `0 0 ${w} ${h}`);
   m.replaceChildren();
+  applyZoom();
   const groups = D.blocks.filter((b) => hs.includes(b.h));
   for (let hall of hs) {
     let bb = groups.filter((b) => b.h === hall);
@@ -610,11 +575,13 @@ function map() {
       x2 = Math.max(...bb.map((b) => b.x + b.w));
     m.append(text((x + x2) / 2, 22, labels[hall] + " HALL", 16));
   }
-  let totals = {};
+  let totals = {},
+    markedBlocks = {};
   for (let r of rows)
     if (hs.includes(r.hall) && matches(r) && (!onlyFav || fav.has(r.space))) {
       let id = r.hall + "-" + blockKey(r);
       totals[id] = (totals[id] || 0) + 1;
+      if (marks.has(r.space)) (markedBlocks[id] ??= []).push(r);
     }
   for (let b of groups) {
     let typ = classify(b),
@@ -645,6 +612,7 @@ function map() {
       "stroke-width": block && block.h === b.h && block.k === b.k ? 3 : 0.8,
     });
     g.append(rect);
+    markDots(g, markedBlocks[b.id] || [], b.x + b.w - 4, b.y + 3, 6);
     let t = svgEl("title");
     t.textContent =
       labels[b.h] +
@@ -697,7 +665,9 @@ function publicLink(value) {
   try {
     const url = new URL(value);
     return !url.username && !url.password && url.protocol === "https:";
-  } catch { return false; }
+  } catch {
+    return false;
+  }
 }
 function list() {
   let rs = rows
@@ -784,7 +754,7 @@ function list() {
       active = Object.keys(tabs).find((k) => tabs[k][1].includes(r.hall));
       block = D.blocks.find((b) => inBlock(r, b)) ?? null;
       detailed = true;
-      zoom = 1;
+      lastTarget = "";
       desk = deskKey(r);
       if (desk) block = null;
       render();
@@ -799,17 +769,14 @@ function list() {
       a.rel = "noopener noreferrer";
       e.append(a);
     }
-    if (
-      r.directory &&
-      r.directory !== r.source &&
-      publicLink(r.directory)
-    ) {
+    if (r.directory && r.directory !== r.source && publicLink(r.directory)) {
       let link = make("a", " · 目录");
       link.href = r.directory;
       link.target = "_blank";
       link.rel = "noopener noreferrer";
       e.append(link);
     }
+    addMarkControls(e, r);
     $("list").append(e);
   }
 }
@@ -827,11 +794,12 @@ function render() {
     btn.textContent =
       label +
       (!$("lab").checked &&
-      ["baExtra", "gflAll", "gflTwo"].includes(btn.dataset.key)
+      ["baExtra", "gflAll", "gflTwo", "tPending"].includes(btn.dataset.key)
         ? ""
         : " · " + rows.filter(check).length);
     btn.classList.toggle("active", btn.dataset.key === focusKey);
   }
+  $("jumpList").textContent = "摊位 · " + rows.filter(visible).length;
   $("summary").textContent =
     `${focusKey ? reviewFilters[focusKey][0] : selected.size + " 个筛选"} · ${rows.filter(visible).length} 条已收录匹配`;
   const totals = {};
@@ -858,7 +826,7 @@ for (let [key, val] of Object.entries(tabs)) {
     detailed = false;
     block = null;
     desk = null;
-    zoom = 1;
+    viewId = "";
     render();
   };
   $("tabs").append(e);
@@ -890,23 +858,17 @@ $("unknown").onclick = () => {
   selected.clear();
   render();
 };
-$("zoomin").onclick = () => {
-  zoom = Math.min(4, zoom + 0.5);
-  applyZoom();
-};
-$("zoomout").onclick = () => {
-  zoom = Math.max(1, zoom - 0.5);
-  applyZoom();
-};
-$("zoomreset").onclick = () => {
-  zoom = 1;
-  applyZoom();
-};
+$("zoomin").onclick = () => zoomAt(zoom * 1.35);
+$("zoomout").onclick = () => zoomAt(zoom / 1.35);
+$("zoomreset").onclick = fitView;
+if (typeof window !== "undefined") enablePan();
 $("clear").onclick = () => {
   focusKey = "";
   $("q").value = "";
   $("ipsearch").value = "";
   onlyFav = false;
+  onlyMarks = false;
+  layerUI();
   selected.clear();
   block = null;
   desk = null;
@@ -984,5 +946,15 @@ $("file").onchange = async () => {
     $("file").value = "";
   }
 };
+setupLayers();
+if (typeof window !== "undefined") {
+  $("filters").open = !window.matchMedia("(max-width:760px)").matches;
+  $("jumpFilter").onclick = () => {
+    $("filters").open = true;
+    $("filters").scrollIntoView();
+  };
+  $("jumpMap").onclick = () => $("venue").scrollIntoView();
+  $("jumpList").onclick = () => $("results").scrollIntoView();
+}
 recount();
 render();
