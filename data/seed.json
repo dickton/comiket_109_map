@@ -1,0 +1,6896 @@
+{
+  "ips": {
+    "ba": [
+      "碧蓝档案",
+      "ブルーアーカイブ",
+      "Blue Archive",
+      "ブルアカ",
+      "BA"
+    ],
+    "genshin": [
+      "原神",
+      "原神",
+      "Genshin Impact"
+    ],
+    "hsr": [
+      "崩坏：星穹铁道",
+      "崩壊：スターレイル",
+      "Honkai Star Rail",
+      "スタレ"
+    ],
+    "zzz": [
+      "绝区零",
+      "ゼンレスゾーンゼロ",
+      "Zenless Zone Zero",
+      "ゼンゼロ"
+    ],
+    "ak": [
+      "明日方舟",
+      "アークナイツ",
+      "Arknights"
+    ],
+    "nikke": [
+      "NIKKE",
+      "勝利の女神：NIKKE",
+      "妮姬"
+    ],
+    "ww": [
+      "鸣潮",
+      "鳴潮",
+      "Wuthering Waves"
+    ],
+    "gfl": [
+      "少女前线系列",
+      "ドールズフロントライン",
+      "Girls Frontline",
+      "ドールズフロントライン2"
+    ],
+    "pjsk": [
+      "世界计划",
+      "プロジェクトセカイ",
+      "Project Sekai"
+    ],
+    "gbf": [
+      "碧蓝幻想",
+      "グランブルーファンタジー",
+      "Granblue Fantasy"
+    ],
+    "pcr": [
+      "公主连结",
+      "プリンセスコネクト",
+      "Princess Connect"
+    ],
+    "sv": [
+      "影之诗",
+      "シャドウバース",
+      "Shadowverse"
+    ],
+    "hi3": [
+      "崩坏3",
+      "崩壊3rd",
+      "Honkai Impact"
+    ],
+    "idol": [
+      "偶像大师（系列）",
+      "アイドルマスター",
+      "iDOLM@STER",
+      "アイマス"
+    ],
+    "gak": [
+      "学园偶像大师",
+      "学園アイドルマスター",
+      "学マス",
+      "Gakumas"
+    ],
+    "shiny": [
+      "闪耀色彩",
+      "シャイニーカラーズ",
+      "シャニマス"
+    ],
+    "tm": [
+      "TYPE-MOON（系列）",
+      "TYPE-MOON",
+      "型月"
+    ],
+    "fgo": [
+      "Fate/Grand Order",
+      "FGO",
+      "フェイト"
+    ],
+    "ll": [
+      "Love Live!（系列）",
+      "ラブライブ",
+      "LL"
+    ],
+    "uma": [
+      "赛马娘",
+      "ウマ娘",
+      "Umamusume"
+    ],
+    "kc": [
+      "舰队Collection",
+      "艦これ",
+      "Kantai Collection",
+      "舰C"
+    ],
+    "az": [
+      "碧蓝航线",
+      "アズールレーン",
+      "Azur Lane",
+      "舰B"
+    ],
+    "touken": [
+      "刀剑乱舞",
+      "刀剣乱舞",
+      "Touken Ranbu"
+    ],
+    "social": [
+      "网络 / 手游（分类）",
+      "ゲーム（ネット・ソーシャル）"
+    ],
+    "rpg": [
+      "RPG（分类）",
+      "ゲーム(RPG)"
+    ],
+    "se": [
+      "Square Enix RPG（分类）",
+      "スクウェア・エニックス"
+    ],
+    "female": [
+      "女性向游戏（分类）",
+      "ゲーム(恋愛・ソーシャル女性向)"
+    ],
+    "other": [
+      "其他游戏（分类）",
+      "ゲーム(その他)"
+    ],
+    "table": [
+      "桌游 / TRPG（分类）",
+      "ゲーム(電源不要)"
+    ],
+    "endfield": [
+      "明日方舟：终末地",
+      "アークナイツ：エンドフィールド",
+      "エンドフィールド",
+      "Endfield"
+    ],
+    "trickcal": [
+      "嘟嘟脸恶作剧 / Trickcal",
+      "トリッカル",
+      "Trickcal"
+    ],
+    "dolphin": [
+      "Dolphin Wave",
+      "ドルフィンウェーブ"
+    ],
+    "lastorigin": [
+      "Last Origin",
+      "ラストオリジン"
+    ],
+    "alicegear": [
+      "Alice Gear Aegis",
+      "アリス・ギア・アイギス"
+    ],
+    "mahjong": [
+      "雀魂",
+      "じゃんたま",
+      "Mahjong Soul"
+    ],
+    "identityv": [
+      "第五人格",
+      "Identity V"
+    ]
+  },
+  "children": {
+    "social": [
+      "genshin",
+      "hsr",
+      "zzz",
+      "ak",
+      "nikke",
+      "ww",
+      "gfl",
+      "pjsk",
+      "gbf",
+      "pcr",
+      "sv",
+      "hi3",
+      "endfield",
+      "trickcal",
+      "dolphin",
+      "lastorigin",
+      "alicegear",
+      "mahjong",
+      "identityv"
+    ],
+    "idol": [
+      "gak",
+      "shiny"
+    ],
+    "tm": [
+      "fgo"
+    ]
+  },
+  "blocks": [
+    {
+      "id": "E3-ユ",
+      "h": "E3",
+      "k": "ユ",
+      "x": 75,
+      "y": 80,
+      "w": 29,
+      "ht": 210,
+      "tags": [
+        "other"
+      ],
+      "wall": false
+    },
+    {
+      "id": "E3-ヤ",
+      "h": "E3",
+      "k": "ヤ",
+      "x": 113,
+      "y": 80,
+      "w": 29,
+      "ht": 210,
+      "tags": [
+        "other"
+      ],
+      "wall": false
+    },
+    {
+      "id": "E3-モ",
+      "h": "E3",
+      "k": "モ",
+      "x": 151,
+      "y": 80,
+      "w": 29,
+      "ht": 210,
+      "tags": [
+        "other"
+      ],
+      "wall": false
+    },
+    {
+      "id": "E3-メ",
+      "h": "E3",
+      "k": "メ",
+      "x": 189,
+      "y": 80,
+      "w": 29,
+      "ht": 210,
+      "tags": [
+        "other"
+      ],
+      "wall": false
+    },
+    {
+      "id": "E3-ム",
+      "h": "E3",
+      "k": "ム",
+      "x": 245,
+      "y": 80,
+      "w": 29,
+      "ht": 210,
+      "tags": [
+        "other"
+      ],
+      "wall": false
+    },
+    {
+      "id": "E3-ミ",
+      "h": "E3",
+      "k": "ミ",
+      "x": 283,
+      "y": 80,
+      "w": 29,
+      "ht": 210,
+      "tags": [
+        "other"
+      ],
+      "wall": false
+    },
+    {
+      "id": "E3-マ",
+      "h": "E3",
+      "k": "マ",
+      "x": 321,
+      "y": 80,
+      "w": 29,
+      "ht": 210,
+      "tags": [
+        "other"
+      ],
+      "wall": false
+    },
+    {
+      "id": "E3-ホ",
+      "h": "E3",
+      "k": "ホ",
+      "x": 359,
+      "y": 80,
+      "w": 29,
+      "ht": 210,
+      "tags": [
+        "rpg",
+        "other"
+      ],
+      "wall": false
+    },
+    {
+      "id": "E3-ヘ",
+      "h": "E3",
+      "k": "ヘ",
+      "x": 397,
+      "y": 80,
+      "w": 29,
+      "ht": 210,
+      "tags": [
+        "rpg"
+      ],
+      "wall": false
+    },
+    {
+      "id": "E3-フ",
+      "h": "E3",
+      "k": "フ",
+      "x": 435,
+      "y": 80,
+      "w": 29,
+      "ht": 210,
+      "tags": [
+        "se"
+      ],
+      "wall": false
+    },
+    {
+      "id": "E3-ヒ",
+      "h": "E3",
+      "k": "ヒ",
+      "x": 473,
+      "y": 80,
+      "w": 29,
+      "ht": 210,
+      "tags": [
+        "female",
+        "se"
+      ],
+      "wall": false
+    },
+    {
+      "id": "E2-ハ",
+      "h": "E2",
+      "k": "ハ",
+      "x": 530,
+      "y": 80,
+      "w": 29,
+      "ht": 210,
+      "tags": [
+        "touken"
+      ],
+      "wall": false
+    },
+    {
+      "id": "E2-ノ",
+      "h": "E2",
+      "k": "ノ",
+      "x": 580,
+      "y": 80,
+      "w": 29,
+      "ht": 210,
+      "tags": [
+        "social"
+      ],
+      "wall": false
+    },
+    {
+      "id": "E2-ネ",
+      "h": "E2",
+      "k": "ネ",
+      "x": 618,
+      "y": 80,
+      "w": 29,
+      "ht": 210,
+      "tags": [
+        "social"
+      ],
+      "wall": false
+    },
+    {
+      "id": "E2-ヌ",
+      "h": "E2",
+      "k": "ヌ",
+      "x": 656,
+      "y": 80,
+      "w": 29,
+      "ht": 210,
+      "tags": [
+        "social"
+      ],
+      "wall": false
+    },
+    {
+      "id": "E2-ニ",
+      "h": "E2",
+      "k": "ニ",
+      "x": 694,
+      "y": 80,
+      "w": 29,
+      "ht": 210,
+      "tags": [
+        "social"
+      ],
+      "wall": false
+    },
+    {
+      "id": "E2-ナ",
+      "h": "E2",
+      "k": "ナ",
+      "x": 732,
+      "y": 80,
+      "w": 29,
+      "ht": 210,
+      "tags": [
+        "ba",
+        "social"
+      ],
+      "wall": false
+    },
+    {
+      "id": "E2-ト",
+      "h": "E2",
+      "k": "ト",
+      "x": 788,
+      "y": 80,
+      "w": 29,
+      "ht": 210,
+      "tags": [
+        "ba"
+      ],
+      "wall": false
+    },
+    {
+      "id": "E2-テ",
+      "h": "E2",
+      "k": "テ",
+      "x": 826,
+      "y": 80,
+      "w": 29,
+      "ht": 210,
+      "tags": [
+        "ba"
+      ],
+      "wall": false
+    },
+    {
+      "id": "E2-ツ",
+      "h": "E2",
+      "k": "ツ",
+      "x": 864,
+      "y": 80,
+      "w": 29,
+      "ht": 210,
+      "tags": [
+        "ba"
+      ],
+      "wall": false
+    },
+    {
+      "id": "E2-チ",
+      "h": "E2",
+      "k": "チ",
+      "x": 902,
+      "y": 80,
+      "w": 29,
+      "ht": 210,
+      "tags": [
+        "ba"
+      ],
+      "wall": false
+    },
+    {
+      "id": "E2-タ",
+      "h": "E2",
+      "k": "タ",
+      "x": 940,
+      "y": 80,
+      "w": 29,
+      "ht": 210,
+      "tags": [
+        "ba"
+      ],
+      "wall": false
+    },
+    {
+      "id": "E2-ソ",
+      "h": "E2",
+      "k": "ソ",
+      "x": 978,
+      "y": 80,
+      "w": 29,
+      "ht": 210,
+      "tags": [
+        "ba"
+      ],
+      "wall": false
+    },
+    {
+      "id": "E2-セ",
+      "h": "E2",
+      "k": "セ",
+      "x": 1016,
+      "y": 80,
+      "w": 29,
+      "ht": 210,
+      "tags": [
+        "ba"
+      ],
+      "wall": false
+    },
+    {
+      "id": "E1-ス",
+      "h": "E1",
+      "k": "ス",
+      "x": 1060,
+      "y": 80,
+      "w": 29,
+      "ht": 210,
+      "tags": [
+        "ba"
+      ],
+      "wall": false
+    },
+    {
+      "id": "E1-シ",
+      "h": "E1",
+      "k": "シ",
+      "x": 1108,
+      "y": 80,
+      "w": 29,
+      "ht": 210,
+      "tags": [
+        "ba"
+      ],
+      "wall": false
+    },
+    {
+      "id": "E1-サ",
+      "h": "E1",
+      "k": "サ",
+      "x": 1146,
+      "y": 80,
+      "w": 29,
+      "ht": 210,
+      "tags": [
+        "ba"
+      ],
+      "wall": false
+    },
+    {
+      "id": "E1-コ",
+      "h": "E1",
+      "k": "コ",
+      "x": 1184,
+      "y": 80,
+      "w": 29,
+      "ht": 210,
+      "tags": [
+        "ba"
+      ],
+      "wall": false
+    },
+    {
+      "id": "E1-ケ",
+      "h": "E1",
+      "k": "ケ",
+      "x": 1222,
+      "y": 80,
+      "w": 29,
+      "ht": 210,
+      "tags": [
+        "ba"
+      ],
+      "wall": false
+    },
+    {
+      "id": "E1-ク",
+      "h": "E1",
+      "k": "ク",
+      "x": 1270,
+      "y": 80,
+      "w": 29,
+      "ht": 210,
+      "tags": [
+        "ba"
+      ],
+      "wall": false
+    },
+    {
+      "id": "E1-キ",
+      "h": "E1",
+      "k": "キ",
+      "x": 1308,
+      "y": 80,
+      "w": 29,
+      "ht": 210,
+      "tags": [
+        "ba"
+      ],
+      "wall": false
+    },
+    {
+      "id": "E1-カ",
+      "h": "E1",
+      "k": "カ",
+      "x": 1346,
+      "y": 80,
+      "w": 29,
+      "ht": 210,
+      "tags": [
+        "ba"
+      ],
+      "wall": false
+    },
+    {
+      "id": "E1-オ",
+      "h": "E1",
+      "k": "オ",
+      "x": 1384,
+      "y": 80,
+      "w": 29,
+      "ht": 210,
+      "tags": [
+        "ba"
+      ],
+      "wall": false
+    },
+    {
+      "id": "E1-エ",
+      "h": "E1",
+      "k": "エ",
+      "x": 1422,
+      "y": 80,
+      "w": 29,
+      "ht": 210,
+      "tags": [
+        "ba"
+      ],
+      "wall": false
+    },
+    {
+      "id": "E1-ウ",
+      "h": "E1",
+      "k": "ウ",
+      "x": 1460,
+      "y": 80,
+      "w": 29,
+      "ht": 210,
+      "tags": [
+        "ba"
+      ],
+      "wall": false
+    },
+    {
+      "id": "E1-イ",
+      "h": "E1",
+      "k": "イ",
+      "x": 1498,
+      "y": 80,
+      "w": 29,
+      "ht": 210,
+      "tags": [
+        "ba"
+      ],
+      "wall": false
+    },
+    {
+      "id": "E3-ア",
+      "h": "E3",
+      "k": "ア",
+      "x": 60,
+      "y": 35,
+      "w": 430,
+      "ht": 26,
+      "tags": [
+        "other",
+        "rpg"
+      ],
+      "wall": true
+    },
+    {
+      "id": "E2-ア",
+      "h": "E2",
+      "k": "ア",
+      "x": 525,
+      "y": 35,
+      "w": 430,
+      "ht": 26,
+      "tags": [
+        "ba",
+        "social",
+        "touken"
+      ],
+      "wall": true
+    },
+    {
+      "id": "E1-ア",
+      "h": "E1",
+      "k": "ア",
+      "x": 1050,
+      "y": 35,
+      "w": 430,
+      "ht": 26,
+      "tags": [
+        "ba"
+      ],
+      "wall": true
+    },
+    {
+      "id": "E7-M",
+      "h": "E7",
+      "k": "M",
+      "x": 80,
+      "y": 86,
+      "w": 32,
+      "ht": 135,
+      "tags": [
+        "social"
+      ],
+      "wall": false
+    },
+    {
+      "id": "E7-L",
+      "h": "E7",
+      "k": "L",
+      "x": 129,
+      "y": 86,
+      "w": 32,
+      "ht": 135,
+      "tags": [
+        "social"
+      ],
+      "wall": false
+    },
+    {
+      "id": "E7-K",
+      "h": "E7",
+      "k": "K",
+      "x": 178,
+      "y": 86,
+      "w": 32,
+      "ht": 135,
+      "tags": [
+        "social"
+      ],
+      "wall": false
+    },
+    {
+      "id": "E7-J",
+      "h": "E7",
+      "k": "J",
+      "x": 227,
+      "y": 86,
+      "w": 32,
+      "ht": 135,
+      "tags": [
+        "social"
+      ],
+      "wall": false
+    },
+    {
+      "id": "E7-I",
+      "h": "E7",
+      "k": "I",
+      "x": 276,
+      "y": 86,
+      "w": 32,
+      "ht": 135,
+      "tags": [
+        "social"
+      ],
+      "wall": false
+    },
+    {
+      "id": "E7-H",
+      "h": "E7",
+      "k": "H",
+      "x": 325,
+      "y": 86,
+      "w": 32,
+      "ht": 135,
+      "tags": [
+        "social"
+      ],
+      "wall": false
+    },
+    {
+      "id": "E7-G",
+      "h": "E7",
+      "k": "G",
+      "x": 374,
+      "y": 86,
+      "w": 32,
+      "ht": 135,
+      "tags": [
+        "social"
+      ],
+      "wall": false
+    },
+    {
+      "id": "E7-F",
+      "h": "E7",
+      "k": "F",
+      "x": 423,
+      "y": 86,
+      "w": 32,
+      "ht": 135,
+      "tags": [
+        "social"
+      ],
+      "wall": false
+    },
+    {
+      "id": "E7-E",
+      "h": "E7",
+      "k": "E",
+      "x": 472,
+      "y": 86,
+      "w": 32,
+      "ht": 135,
+      "tags": [
+        "social"
+      ],
+      "wall": false
+    },
+    {
+      "id": "E7-D",
+      "h": "E7",
+      "k": "D",
+      "x": 521,
+      "y": 86,
+      "w": 32,
+      "ht": 135,
+      "tags": [
+        "social"
+      ],
+      "wall": false
+    },
+    {
+      "id": "E7-C",
+      "h": "E7",
+      "k": "C",
+      "x": 570,
+      "y": 86,
+      "w": 32,
+      "ht": 135,
+      "tags": [
+        "social"
+      ],
+      "wall": false
+    },
+    {
+      "id": "E7-B",
+      "h": "E7",
+      "k": "B",
+      "x": 619,
+      "y": 86,
+      "w": 32,
+      "ht": 135,
+      "tags": [
+        "social"
+      ],
+      "wall": false
+    },
+    {
+      "id": "E7-W",
+      "h": "E7",
+      "k": "W",
+      "x": 80,
+      "y": 260,
+      "w": 32,
+      "ht": 135,
+      "tags": [
+        "social"
+      ],
+      "wall": false
+    },
+    {
+      "id": "E7-V",
+      "h": "E7",
+      "k": "V",
+      "x": 129,
+      "y": 260,
+      "w": 32,
+      "ht": 135,
+      "tags": [
+        "social"
+      ],
+      "wall": false
+    },
+    {
+      "id": "E7-U",
+      "h": "E7",
+      "k": "U",
+      "x": 178,
+      "y": 260,
+      "w": 32,
+      "ht": 135,
+      "tags": [
+        "social"
+      ],
+      "wall": false
+    },
+    {
+      "id": "E7-T",
+      "h": "E7",
+      "k": "T",
+      "x": 227,
+      "y": 260,
+      "w": 32,
+      "ht": 135,
+      "tags": [
+        "social"
+      ],
+      "wall": false
+    },
+    {
+      "id": "E7-S",
+      "h": "E7",
+      "k": "S",
+      "x": 276,
+      "y": 260,
+      "w": 32,
+      "ht": 135,
+      "tags": [
+        "social"
+      ],
+      "wall": false
+    },
+    {
+      "id": "E7-R",
+      "h": "E7",
+      "k": "R",
+      "x": 325,
+      "y": 260,
+      "w": 32,
+      "ht": 135,
+      "tags": [
+        "social"
+      ],
+      "wall": false
+    },
+    {
+      "id": "E7-Q",
+      "h": "E7",
+      "k": "Q",
+      "x": 374,
+      "y": 260,
+      "w": 32,
+      "ht": 135,
+      "tags": [
+        "social"
+      ],
+      "wall": false
+    },
+    {
+      "id": "E7-P",
+      "h": "E7",
+      "k": "P",
+      "x": 423,
+      "y": 260,
+      "w": 32,
+      "ht": 95,
+      "tags": [
+        "social"
+      ],
+      "wall": false
+    },
+    {
+      "id": "E7-O",
+      "h": "E7",
+      "k": "O",
+      "x": 472,
+      "y": 260,
+      "w": 32,
+      "ht": 95,
+      "tags": [
+        "social"
+      ],
+      "wall": false
+    },
+    {
+      "id": "E7-N",
+      "h": "E7",
+      "k": "N",
+      "x": 521,
+      "y": 260,
+      "w": 32,
+      "ht": 95,
+      "tags": [
+        "social"
+      ],
+      "wall": false
+    },
+    {
+      "id": "E7-A",
+      "h": "E7",
+      "k": "A",
+      "x": 65,
+      "y": 40,
+      "w": 575,
+      "ht": 25,
+      "tags": [
+        "social"
+      ],
+      "wall": true
+    },
+    {
+      "id": "E7-A-left",
+      "h": "E7",
+      "k": "A",
+      "x": 25,
+      "y": 260,
+      "w": 25,
+      "ht": 145,
+      "tags": [
+        "social"
+      ],
+      "wall": true
+    },
+    {
+      "id": "E7-A-right",
+      "h": "E7",
+      "k": "A",
+      "x": 590,
+      "y": 260,
+      "w": 24,
+      "ht": 145,
+      "tags": [
+        "social"
+      ],
+      "wall": true
+    },
+    {
+      "id": "W1-ふ",
+      "h": "W1",
+      "k": "ふ",
+      "x": 65,
+      "y": 85,
+      "w": 35,
+      "ht": 120,
+      "tags": [
+        "tm"
+      ],
+      "wall": false
+    },
+    {
+      "id": "W1-ひ",
+      "h": "W1",
+      "k": "ひ",
+      "x": 114,
+      "y": 85,
+      "w": 35,
+      "ht": 120,
+      "tags": [
+        "tm"
+      ],
+      "wall": false
+    },
+    {
+      "id": "W1-は",
+      "h": "W1",
+      "k": "は",
+      "x": 163,
+      "y": 85,
+      "w": 35,
+      "ht": 120,
+      "tags": [
+        "tm"
+      ],
+      "wall": false
+    },
+    {
+      "id": "W1-の",
+      "h": "W1",
+      "k": "の",
+      "x": 212,
+      "y": 85,
+      "w": 35,
+      "ht": 120,
+      "tags": [
+        "tm",
+        "table"
+      ],
+      "wall": false
+    },
+    {
+      "id": "W1-ね",
+      "h": "W1",
+      "k": "ね",
+      "x": 261,
+      "y": 85,
+      "w": 35,
+      "ht": 120,
+      "tags": [
+        "table"
+      ],
+      "wall": false
+    },
+    {
+      "id": "W1-ぬ",
+      "h": "W1",
+      "k": "ぬ",
+      "x": 310,
+      "y": 85,
+      "w": 35,
+      "ht": 120,
+      "tags": [
+        "table"
+      ],
+      "wall": false
+    },
+    {
+      "id": "W1-に",
+      "h": "W1",
+      "k": "に",
+      "x": 359,
+      "y": 85,
+      "w": 35,
+      "ht": 120,
+      "tags": [
+        "table"
+      ],
+      "wall": false
+    },
+    {
+      "id": "W1-な",
+      "h": "W1",
+      "k": "な",
+      "x": 408,
+      "y": 85,
+      "w": 35,
+      "ht": 120,
+      "tags": [
+        "table"
+      ],
+      "wall": false
+    },
+    {
+      "id": "W1-と",
+      "h": "W1",
+      "k": "と",
+      "x": 457,
+      "y": 85,
+      "w": 35,
+      "ht": 120,
+      "tags": [
+        "table"
+      ],
+      "wall": false
+    },
+    {
+      "id": "W1-て",
+      "h": "W1",
+      "k": "て",
+      "x": 506,
+      "y": 85,
+      "w": 35,
+      "ht": 120,
+      "tags": [
+        "table"
+      ],
+      "wall": false
+    },
+    {
+      "id": "W1-つ",
+      "h": "W1",
+      "k": "つ",
+      "x": 555,
+      "y": 85,
+      "w": 35,
+      "ht": 120,
+      "tags": [
+        "table"
+      ],
+      "wall": false
+    },
+    {
+      "id": "W1-む",
+      "h": "W1",
+      "k": "む",
+      "x": 65,
+      "y": 255,
+      "w": 35,
+      "ht": 120,
+      "tags": [
+        "tm"
+      ],
+      "wall": false
+    },
+    {
+      "id": "W1-み",
+      "h": "W1",
+      "k": "み",
+      "x": 114,
+      "y": 255,
+      "w": 35,
+      "ht": 120,
+      "tags": [
+        "tm"
+      ],
+      "wall": false
+    },
+    {
+      "id": "W1-ま",
+      "h": "W1",
+      "k": "ま",
+      "x": 163,
+      "y": 255,
+      "w": 35,
+      "ht": 120,
+      "tags": [
+        "tm"
+      ],
+      "wall": false
+    },
+    {
+      "id": "W1-ほ",
+      "h": "W1",
+      "k": "ほ",
+      "x": 212,
+      "y": 255,
+      "w": 35,
+      "ht": 120,
+      "tags": [
+        "tm"
+      ],
+      "wall": false
+    },
+    {
+      "id": "W1-へ",
+      "h": "W1",
+      "k": "へ",
+      "x": 261,
+      "y": 255,
+      "w": 35,
+      "ht": 120,
+      "tags": [
+        "tm"
+      ],
+      "wall": false
+    },
+    {
+      "id": "W1-め",
+      "h": "W1",
+      "k": "め",
+      "x": 55,
+      "y": 40,
+      "w": 550,
+      "ht": 25,
+      "tags": [
+        "tm",
+        "table"
+      ],
+      "wall": true
+    },
+    {
+      "id": "W2-ち",
+      "h": "W2",
+      "k": "ち",
+      "x": 785,
+      "y": 85,
+      "w": 35,
+      "ht": 120,
+      "tags": [
+        "idol"
+      ],
+      "wall": false
+    },
+    {
+      "id": "W2-た",
+      "h": "W2",
+      "k": "た",
+      "x": 834,
+      "y": 85,
+      "w": 35,
+      "ht": 120,
+      "tags": [
+        "idol"
+      ],
+      "wall": false
+    },
+    {
+      "id": "W2-そ",
+      "h": "W2",
+      "k": "そ",
+      "x": 883,
+      "y": 85,
+      "w": 35,
+      "ht": 120,
+      "tags": [
+        "idol"
+      ],
+      "wall": false
+    },
+    {
+      "id": "W2-せ",
+      "h": "W2",
+      "k": "せ",
+      "x": 932,
+      "y": 85,
+      "w": 35,
+      "ht": 120,
+      "tags": [
+        "idol"
+      ],
+      "wall": false
+    },
+    {
+      "id": "W2-す",
+      "h": "W2",
+      "k": "す",
+      "x": 981,
+      "y": 85,
+      "w": 35,
+      "ht": 120,
+      "tags": [
+        "idol"
+      ],
+      "wall": false
+    },
+    {
+      "id": "W2-し",
+      "h": "W2",
+      "k": "し",
+      "x": 1030,
+      "y": 85,
+      "w": 35,
+      "ht": 120,
+      "tags": [
+        "idol"
+      ],
+      "wall": false
+    },
+    {
+      "id": "W2-さ",
+      "h": "W2",
+      "k": "さ",
+      "x": 1079,
+      "y": 85,
+      "w": 35,
+      "ht": 120,
+      "tags": [
+        "idol"
+      ],
+      "wall": false
+    },
+    {
+      "id": "W2-こ",
+      "h": "W2",
+      "k": "こ",
+      "x": 1128,
+      "y": 85,
+      "w": 35,
+      "ht": 120,
+      "tags": [
+        "idol"
+      ],
+      "wall": false
+    },
+    {
+      "id": "W2-け",
+      "h": "W2",
+      "k": "け",
+      "x": 1177,
+      "y": 85,
+      "w": 35,
+      "ht": 120,
+      "tags": [
+        "idol"
+      ],
+      "wall": false
+    },
+    {
+      "id": "W2-く",
+      "h": "W2",
+      "k": "く",
+      "x": 1226,
+      "y": 85,
+      "w": 35,
+      "ht": 120,
+      "tags": [
+        "idol"
+      ],
+      "wall": false
+    },
+    {
+      "id": "W2-き",
+      "h": "W2",
+      "k": "き",
+      "x": 1275,
+      "y": 85,
+      "w": 35,
+      "ht": 120,
+      "tags": [
+        "idol"
+      ],
+      "wall": false
+    },
+    {
+      "id": "W2-か",
+      "h": "W2",
+      "k": "か",
+      "x": 785,
+      "y": 255,
+      "w": 35,
+      "ht": 120,
+      "tags": [
+        "idol"
+      ],
+      "wall": false
+    },
+    {
+      "id": "W2-お",
+      "h": "W2",
+      "k": "お",
+      "x": 834,
+      "y": 255,
+      "w": 35,
+      "ht": 120,
+      "tags": [
+        "idol"
+      ],
+      "wall": false
+    },
+    {
+      "id": "W2-え",
+      "h": "W2",
+      "k": "え",
+      "x": 883,
+      "y": 255,
+      "w": 35,
+      "ht": 120,
+      "tags": [
+        "ll"
+      ],
+      "wall": false
+    },
+    {
+      "id": "W2-う",
+      "h": "W2",
+      "k": "う",
+      "x": 932,
+      "y": 255,
+      "w": 35,
+      "ht": 120,
+      "tags": [
+        "ll"
+      ],
+      "wall": false
+    },
+    {
+      "id": "W2-い",
+      "h": "W2",
+      "k": "い",
+      "x": 981,
+      "y": 255,
+      "w": 35,
+      "ht": 120,
+      "tags": [
+        "ll"
+      ],
+      "wall": false
+    },
+    {
+      "id": "W2-あ",
+      "h": "W2",
+      "k": "あ",
+      "x": 775,
+      "y": 40,
+      "w": 550,
+      "ht": 25,
+      "tags": [
+        "idol"
+      ],
+      "wall": true
+    },
+    {
+      "id": "S1-t",
+      "h": "S1",
+      "k": "t",
+      "x": 70,
+      "y": 85,
+      "w": 40,
+      "ht": 225,
+      "tags": [
+        "kc"
+      ],
+      "wall": false
+    },
+    {
+      "id": "S1-s",
+      "h": "S1",
+      "k": "s",
+      "x": 129,
+      "y": 85,
+      "w": 40,
+      "ht": 225,
+      "tags": [
+        "kc"
+      ],
+      "wall": false
+    },
+    {
+      "id": "S1-r",
+      "h": "S1",
+      "k": "r",
+      "x": 188,
+      "y": 85,
+      "w": 40,
+      "ht": 225,
+      "tags": [
+        "kc"
+      ],
+      "wall": false
+    },
+    {
+      "id": "S1-q",
+      "h": "S1",
+      "k": "q",
+      "x": 247,
+      "y": 85,
+      "w": 40,
+      "ht": 225,
+      "tags": [
+        "kc"
+      ],
+      "wall": false
+    },
+    {
+      "id": "S1-p",
+      "h": "S1",
+      "k": "p",
+      "x": 306,
+      "y": 85,
+      "w": 40,
+      "ht": 225,
+      "tags": [
+        "kc"
+      ],
+      "wall": false
+    },
+    {
+      "id": "S1-o",
+      "h": "S1",
+      "k": "o",
+      "x": 365,
+      "y": 85,
+      "w": 40,
+      "ht": 225,
+      "tags": [
+        "az",
+        "kc"
+      ],
+      "wall": false
+    },
+    {
+      "id": "S1-n",
+      "h": "S1",
+      "k": "n",
+      "x": 424,
+      "y": 85,
+      "w": 40,
+      "ht": 225,
+      "tags": [
+        "az"
+      ],
+      "wall": false
+    },
+    {
+      "id": "S1-m",
+      "h": "S1",
+      "k": "m",
+      "x": 483,
+      "y": 85,
+      "w": 40,
+      "ht": 225,
+      "tags": [
+        "uma",
+        "az"
+      ],
+      "wall": false
+    },
+    {
+      "id": "S1-l",
+      "h": "S1",
+      "k": "l",
+      "x": 542,
+      "y": 85,
+      "w": 40,
+      "ht": 225,
+      "tags": [
+        "uma"
+      ],
+      "wall": false
+    },
+    {
+      "id": "S1-k",
+      "h": "S1",
+      "k": "k",
+      "x": 601,
+      "y": 85,
+      "w": 40,
+      "ht": 225,
+      "tags": [
+        "uma"
+      ],
+      "wall": false
+    },
+    {
+      "id": "S1-a",
+      "h": "S1",
+      "k": "a",
+      "x": 62,
+      "y": 40,
+      "w": 590,
+      "ht": 25,
+      "tags": [
+        "uma",
+        "az",
+        "kc"
+      ],
+      "wall": true
+    },
+    {
+      "id": "S2-j",
+      "h": "S2",
+      "k": "j",
+      "x": 745,
+      "y": 85,
+      "w": 40,
+      "ht": 225,
+      "tags": [
+        "uma"
+      ],
+      "wall": false
+    },
+    {
+      "id": "S2-i",
+      "h": "S2",
+      "k": "i",
+      "x": 804,
+      "y": 85,
+      "w": 40,
+      "ht": 225,
+      "tags": [
+        "uma"
+      ],
+      "wall": false
+    },
+    {
+      "id": "S2-h",
+      "h": "S2",
+      "k": "h",
+      "x": 863,
+      "y": 85,
+      "w": 40,
+      "ht": 225,
+      "tags": [
+        "uma"
+      ],
+      "wall": false
+    },
+    {
+      "id": "S2-g",
+      "h": "S2",
+      "k": "g",
+      "x": 922,
+      "y": 85,
+      "w": 40,
+      "ht": 225,
+      "tags": [
+        "uma"
+      ],
+      "wall": false
+    },
+    {
+      "id": "S2-f",
+      "h": "S2",
+      "k": "f",
+      "x": 981,
+      "y": 85,
+      "w": 40,
+      "ht": 225,
+      "tags": [
+        "uma"
+      ],
+      "wall": false
+    },
+    {
+      "id": "S2-e",
+      "h": "S2",
+      "k": "e",
+      "x": 1040,
+      "y": 85,
+      "w": 40,
+      "ht": 225,
+      "tags": [
+        "uma"
+      ],
+      "wall": false
+    },
+    {
+      "id": "S2-d",
+      "h": "S2",
+      "k": "d",
+      "x": 1099,
+      "y": 85,
+      "w": 40,
+      "ht": 225,
+      "tags": [
+        "uma"
+      ],
+      "wall": false
+    },
+    {
+      "id": "S2-c",
+      "h": "S2",
+      "k": "c",
+      "x": 1158,
+      "y": 85,
+      "w": 40,
+      "ht": 225,
+      "tags": [
+        "uma"
+      ],
+      "wall": false
+    },
+    {
+      "id": "S2-b",
+      "h": "S2",
+      "k": "b",
+      "x": 1217,
+      "y": 85,
+      "w": 40,
+      "ht": 225,
+      "tags": [
+        "uma"
+      ],
+      "wall": false
+    },
+    {
+      "id": "S2-a",
+      "h": "S2",
+      "k": "a",
+      "x": 737,
+      "y": 40,
+      "w": 535,
+      "ht": 25,
+      "tags": [
+        "uma"
+      ],
+      "wall": true
+    }
+  ],
+  "rows": [
+    {
+      "name": "もんめのハンカチーフ",
+      "space": "東A10ab",
+      "hall": "E7",
+      "ips": [
+        "genshin",
+        "hsr"
+      ],
+      "source": "https://comicmarket-labo.com/c109/circle/24004471/",
+      "status": "v0.1 目录标注",
+      "day": 1,
+      "position": [
+        636.7,
+        701
+      ]
+    },
+    {
+      "name": "神ノ仕業",
+      "space": "東E04b",
+      "hall": "E7",
+      "ips": [
+        "genshin",
+        "hsr"
+      ],
+      "source": "https://comicmarket-labo.com/c109/circle/24002998/",
+      "status": "v0.1 目录标注",
+      "day": 1,
+      "position": [
+        584,
+        466.6
+      ]
+    },
+    {
+      "name": "はるさめすーぷ",
+      "space": "東A25ab",
+      "hall": "E7",
+      "ips": [
+        "genshin"
+      ],
+      "source": "https://comicmarket-labo.com/c109/circle/24005163/",
+      "status": "v0.1 目录标注",
+      "day": 1,
+      "position": [
+        337,
+        140
+      ]
+    },
+    {
+      "name": "Amaki",
+      "space": "東A24ab",
+      "hall": "E7",
+      "ips": [
+        "genshin"
+      ],
+      "source": "https://comicmarket-labo.com/c109/circle/24019293/",
+      "status": "v0.1 目录标注",
+      "day": 1,
+      "position": [
+        356,
+        140
+      ]
+    },
+    {
+      "name": "そらねこよほう",
+      "space": "東A22ab",
+      "hall": "E7",
+      "ips": [
+        "genshin"
+      ],
+      "source": "https://comicmarket-labo.com/c109/circle/24011758/",
+      "status": "v0.1 目录标注",
+      "day": 1,
+      "position": [
+        498,
+        140
+      ]
+    },
+    {
+      "name": "あいらわーくす-AirA Works-",
+      "space": "東A27ab",
+      "hall": "E7",
+      "ips": [
+        "genshin"
+      ],
+      "source": "https://comicmarket-labo.com/c109/circle/24014100/",
+      "status": "v0.1 目录标注",
+      "day": 1,
+      "position": [
+        285,
+        140
+      ]
+    },
+    {
+      "name": "Nonki",
+      "space": "東O08b",
+      "hall": "E7",
+      "ips": [
+        "zzz"
+      ],
+      "source": "https://comicmarket-labo.com/c109/circle/24033835/",
+      "status": "v0.1 目录标注",
+      "day": 1,
+      "position": [
+        584,
+        601.8
+      ]
+    },
+    {
+      "name": "キンギョのアトリエ",
+      "space": "東A05ab",
+      "hall": "E7",
+      "ips": [
+        "zzz",
+        "hsr"
+      ],
+      "source": "https://comicmarket-labo.com/c109/circle/24024718/",
+      "status": "v0.1 目录标注",
+      "day": 1,
+      "position": [
+        566.0,
+        811
+      ]
+    },
+    {
+      "name": "過剰摂取",
+      "space": "東ア50a",
+      "hall": "E2",
+      "ips": [
+        "ak"
+      ],
+      "source": "https://comicmarket-labo.com/c109/circle/24010828/",
+      "status": "v0.1 目录标注",
+      "day": 1
+    },
+    {
+      "name": "Gaff",
+      "space": "東ア54ab",
+      "hall": "E2",
+      "ips": [
+        "ak"
+      ],
+      "source": "https://comicmarket-labo.com/c109/circle/24028336/",
+      "status": "v0.1 目录标注",
+      "day": 1
+    },
+    {
+      "name": "消波ブロック社",
+      "space": "東ア53ab",
+      "hall": "E2",
+      "ips": [
+        "ak"
+      ],
+      "source": "https://comicmarket-labo.com/c109/circle/24011157/",
+      "status": "v0.1 目录标注",
+      "day": 1
+    },
+    {
+      "name": "まるみホイル",
+      "space": "東A44b",
+      "hall": "E7",
+      "ips": [
+        "nikke"
+      ],
+      "source": "https://comicmarket-labo.com/c109/circle/24013291/",
+      "status": "v0.1 目录标注",
+      "day": 1,
+      "position": [
+        134,
+        773
+      ]
+    },
+    {
+      "name": "Multi@",
+      "space": "東A35ab",
+      "hall": "E7",
+      "ips": [
+        "nikke"
+      ],
+      "source": "https://comicmarket-labo.com/c109/circle/24020501/",
+      "status": "v0.1 目录标注",
+      "day": 1,
+      "position": [
+        134,
+        607
+      ]
+    },
+    {
+      "name": "埼玉海鮮丼",
+      "space": "東W17a",
+      "hall": "E7",
+      "ips": [
+        "nikke"
+      ],
+      "source": "https://comicmarket-labo.com/c109/circle/24000734/",
+      "status": "v0.1 目录标注",
+      "day": 1,
+      "position": [
+        205,
+        638.4
+      ]
+    },
+    {
+      "name": "今日も晴天",
+      "space": "東V28b",
+      "hall": "E7",
+      "ips": [
+        "nikke"
+      ],
+      "source": "https://comicmarket-labo.com/c109/circle/24022583/",
+      "status": "v0.1 目录标注",
+      "day": 1,
+      "position": [
+        235,
+        589.6
+      ]
+    },
+    {
+      "name": "モニャモニャ",
+      "space": "東A45ab",
+      "hall": "E7",
+      "ips": [
+        "nikke"
+      ],
+      "source": "https://comicmarket-labo.com/c109/circle/24029702/",
+      "status": "v0.1 目录标注",
+      "day": 1,
+      "position": [
+        134,
+        820
+      ]
+    },
+    {
+      "name": "海宙遊泳",
+      "space": "東I34a",
+      "hall": "E7",
+      "ips": [
+        "ww"
+      ],
+      "source": "https://comicmarket-labo.com/c109/circle/24034118/",
+      "status": "v0.1 目录标注",
+      "day": 1,
+      "position": [
+        381,
+        297.8
+      ]
+    },
+    {
+      "name": "GUNP",
+      "space": "西あ39ab",
+      "hall": "W2",
+      "ips": [
+        "gak"
+      ],
+      "source": "https://comicmarket-labo.com/c109/circle/24028165/",
+      "status": "v0.1 目录标注",
+      "day": 1
+    },
+    {
+      "name": "万能つまようじ入れ",
+      "space": "西す04b",
+      "hall": "W2",
+      "ips": [
+        "gak"
+      ],
+      "source": "https://comicmarket-labo.com/c109/circle/24015777/",
+      "status": "v0.1 目录标注",
+      "day": 1
+    },
+    {
+      "name": "ハイプリエステス",
+      "space": "西あ13b",
+      "hall": "W2",
+      "ips": [
+        "gak",
+        "shiny"
+      ],
+      "source": "https://comicmarket-labo.com/c109/circle/24004841/",
+      "status": "v0.1 目录标注",
+      "day": 1
+    },
+    {
+      "name": "∞Material",
+      "space": "西し09a",
+      "hall": "W2",
+      "ips": [
+        "gak"
+      ],
+      "source": "https://comicmarket-labo.com/c109/circle/24004085/",
+      "status": "v0.1 目录标注",
+      "day": 1
+    },
+    {
+      "name": "REI's ROOM",
+      "space": "西あ27a",
+      "hall": "W2",
+      "ips": [
+        "gak"
+      ],
+      "source": "https://comicmarket-labo.com/c109/circle/24003115/",
+      "status": "v0.1 目录标注",
+      "day": 1
+    },
+    {
+      "name": "Anopiano",
+      "space": "西あ57ab",
+      "hall": "W2",
+      "ips": [
+        "gak"
+      ],
+      "source": "https://comicmarket-labo.com/c109/circle/24020708/",
+      "status": "v0.1 目录标注",
+      "day": 1
+    },
+    {
+      "name": "muzzle",
+      "space": "西あ38a",
+      "hall": "W2",
+      "ips": [
+        "gak"
+      ],
+      "source": "https://comicmarket-labo.com/c109/circle/24016910/",
+      "status": "v0.1 目录标注",
+      "day": 1
+    },
+    {
+      "name": "夕暮間",
+      "space": "西あ29ab",
+      "hall": "W2",
+      "ips": [
+        "gak"
+      ],
+      "source": "https://comicmarket-labo.com/c109/circle/24010467/",
+      "status": "v0.1 目录标注",
+      "day": 1
+    },
+    {
+      "name": "ちうころね",
+      "space": "西あ49ab",
+      "hall": "W2",
+      "ips": [
+        "gak"
+      ],
+      "source": "https://comicmarket-labo.com/c109/circle/24015840/",
+      "status": "v0.1 目录标注",
+      "day": 1
+    },
+    {
+      "name": "Ham★star",
+      "space": "東ア46ab",
+      "hall": "E2",
+      "ips": [
+        "ba"
+      ],
+      "source": "https://comicmarket-labo.com/c109/circle/24012462/",
+      "status": "v0.1 目录标注",
+      "day": 1
+    },
+    {
+      "name": "いちごさいず",
+      "space": "東A01a",
+      "hall": "E7",
+      "ips": [],
+      "source": "https://comicmarket-labo.com/c109/circle/24030952/",
+      "status": "IP 待核验",
+      "day": 1,
+      "position": [
+        529.0,
+        869
+      ]
+    },
+    {
+      "name": "HUYKHO192",
+      "space": "東A01b",
+      "hall": "E7",
+      "ips": [],
+      "source": "https://comicmarket-labo.com/c109/day1/east7-a/",
+      "status": "IP 待核验",
+      "day": 1,
+      "position": [
+        529.0,
+        869
+      ]
+    },
+    {
+      "name": "ユナのアトリエゲーム",
+      "space": "東A02ab",
+      "hall": "E7",
+      "ips": [],
+      "source": "https://comicmarket-labo.com/c109/circle/24000323/",
+      "status": "IP 待核验",
+      "day": 1,
+      "position": [
+        538.5,
+        855
+      ]
+    },
+    {
+      "name": "piccione!!",
+      "space": "東A03ab",
+      "hall": "E7",
+      "ips": [
+        "zzz"
+      ],
+      "source": "https://comicmarket-labo.com/c109/circle/24021362/",
+      "status": "目录原作字段",
+      "day": 1,
+      "position": [
+        548.0,
+        841
+      ]
+    },
+    {
+      "name": "黒蛛白蛛",
+      "space": "東A04ab",
+      "hall": "E7",
+      "ips": [],
+      "source": "https://comicmarket-labo.com/c109/circle/24008757/",
+      "status": "IP 待核验",
+      "day": 1,
+      "position": [
+        557.5,
+        827
+      ]
+    },
+    {
+      "name": "丸杏亭",
+      "space": "東A06ab",
+      "hall": "E7",
+      "ips": [],
+      "source": "https://comicmarket-labo.com/c109/circle/24020313/",
+      "status": "IP 待核验",
+      "day": 1,
+      "position": [
+        575.7,
+        796
+      ]
+    },
+    {
+      "name": "餃子部支店",
+      "space": "東A07ab",
+      "hall": "E7",
+      "ips": [],
+      "source": "https://comicmarket-labo.com/c109/circle/24020968/",
+      "status": "IP 待核验",
+      "day": 1,
+      "position": [
+        585.4,
+        781
+      ]
+    },
+    {
+      "name": "caTrip",
+      "space": "東A08ab",
+      "hall": "E7",
+      "ips": [],
+      "source": "https://comicmarket-labo.com/c109/circle/24021102/",
+      "status": "IP 待核验",
+      "day": 1,
+      "position": [
+        595.1,
+        766
+      ]
+    },
+    {
+      "name": "LETRA",
+      "space": "東A09ab",
+      "hall": "E7",
+      "ips": [
+        "genshin"
+      ],
+      "source": "https://comicmarket-labo.com/c109/circle/24005241/",
+      "status": "目录原作字段",
+      "day": 1,
+      "position": [
+        627.0,
+        716
+      ]
+    },
+    {
+      "name": "Chageso",
+      "space": "東A11ab",
+      "hall": "E7",
+      "ips": [],
+      "source": "https://comicmarket-labo.com/c109/circle/24030115/",
+      "status": "IP 待核验（历史线索）",
+      "day": 1,
+      "candidate_ips": [
+        "genshin"
+      ],
+      "note": "目录历史作品 My Tayvat log 2",
+      "position": [
+        646.4,
+        686
+      ]
+    },
+    {
+      "name": "JUNAzip",
+      "space": "東A12ab",
+      "hall": "E7",
+      "ips": [],
+      "source": "https://comicmarket-labo.com/c109/circle/24025214/",
+      "status": "IP 待核验",
+      "day": 1,
+      "position": [
+        667.0,
+        655
+      ]
+    },
+    {
+      "name": "よるによむほん",
+      "space": "東A13ab",
+      "hall": "E7",
+      "ips": [],
+      "source": "https://comicmarket-labo.com/c109/circle/24015147/",
+      "status": "IP 待核验",
+      "day": 1,
+      "position": [
+        676.7,
+        640
+      ]
+    },
+    {
+      "name": "4C-Fantasy",
+      "space": "東A14ab",
+      "hall": "E7",
+      "ips": [],
+      "source": "https://comicmarket-labo.com/c109/circle/24024075/",
+      "status": "IP 待核验",
+      "day": 1,
+      "position": [
+        686.4,
+        625
+      ]
+    },
+    {
+      "name": "えふサー",
+      "space": "東A15ab",
+      "hall": "E7",
+      "ips": [],
+      "source": "https://comicmarket-labo.com/c109/circle/24000700/",
+      "status": "IP 待核验（历史线索）",
+      "day": 1,
+      "candidate_ips": [
+        "hsr"
+      ],
+      "note": "目录历史作品 崩壊スターレイル イラストまとめ107",
+      "position": [
+        696.1,
+        610
+      ]
+    },
+    {
+      "name": "CROWN",
+      "space": "東A16ab",
+      "hall": "E7",
+      "ips": [
+        "hsr"
+      ],
+      "source": "https://comicmarket-labo.com/c109/circle/24020140/",
+      "status": "目录原作字段",
+      "day": 1,
+      "position": [
+        710.0,
+        590
+      ]
+    },
+    {
+      "name": "ろっさく工房",
+      "space": "東A17ab",
+      "hall": "E7",
+      "ips": [],
+      "source": "https://comicmarket-labo.com/c109/circle/24021023/",
+      "status": "IP 待核验",
+      "day": 1,
+      "position": [
+        719.7,
+        575
+      ]
+    },
+    {
+      "name": "AliceSyndrome*",
+      "space": "東A18ab",
+      "hall": "E7",
+      "ips": [
+        "hi3",
+        "hsr"
+      ],
+      "source": "https://comicmarket-labo.com/c109/circle/24018604/",
+      "status": "目录原作字段",
+      "day": 1,
+      "position": [
+        729.4,
+        560
+      ]
+    },
+    {
+      "name": "torikago",
+      "space": "東A19ab",
+      "hall": "E7",
+      "ips": [
+        "genshin"
+      ],
+      "source": "https://comicmarket-labo.com/c109/circle/24004376/",
+      "status": "目录原作字段",
+      "day": 1,
+      "position": [
+        555,
+        140
+      ]
+    },
+    {
+      "name": "北原工房。",
+      "space": "東A20ab",
+      "hall": "E7",
+      "ips": [],
+      "source": "https://comicmarket-labo.com/c109/circle/24015346/",
+      "status": "IP 待核验（历史线索）",
+      "day": 1,
+      "candidate_ips": [
+        "genshin"
+      ],
+      "note": "目录历史作品含原神角色",
+      "position": [
+        536,
+        140
+      ]
+    },
+    {
+      "name": "ZINFANDEL",
+      "space": "東A21ab",
+      "hall": "E7",
+      "ips": [],
+      "source": "https://comicmarket-labo.com/c109/circle/24023522/",
+      "status": "IP 待核验",
+      "day": 1,
+      "position": [
+        517,
+        140
+      ]
+    },
+    {
+      "name": "ETERNAL LAND",
+      "space": "東A23ab",
+      "hall": "E7",
+      "ips": [
+        "genshin",
+        "zzz"
+      ],
+      "source": "https://buhitter.com/search?q=1%E6%97%A5%E7%9B%AE",
+      "status": "社团 C109 公告索引",
+      "day": 1,
+      "note": "6U☆ C109 day1 A23ab，原神・ゼンゼロ新刊/周边计划；以本人最新公告为准。",
+      "position": [
+        375,
+        140
+      ]
+    },
+    {
+      "name": "Verdant Force",
+      "space": "東A26a",
+      "hall": "E7",
+      "ips": [],
+      "source": "https://comicmarket-labo.com/c109/circle/24031357/",
+      "status": "IP 待核验",
+      "day": 1,
+      "position": [
+        318,
+        140
+      ]
+    },
+    {
+      "name": "Weirdo",
+      "space": "東A26b",
+      "hall": "E7",
+      "ips": [],
+      "source": "https://comicmarket-labo.com/c109/circle/24003665/",
+      "status": "IP 待核验",
+      "day": 1,
+      "position": [
+        318,
+        140
+      ]
+    },
+    {
+      "name": "仙猫屋",
+      "space": "東A28ab",
+      "hall": "E7",
+      "ips": [],
+      "source": "https://comicmarket-labo.com/c109/circle/24016103/",
+      "status": "IP 待核验",
+      "day": 1,
+      "position": [
+        266,
+        140
+      ]
+    },
+    {
+      "name": "信虎会",
+      "space": "東A29ab",
+      "hall": "E7",
+      "ips": [],
+      "source": "https://comicmarket-labo.com/c109/circle/24003368/",
+      "status": "IP 待核验",
+      "day": 1,
+      "position": [
+        247,
+        140
+      ]
+    },
+    {
+      "name": "とっとこSたろう",
+      "space": "東A30ab",
+      "hall": "E7",
+      "ips": [],
+      "source": "https://comicmarket-labo.com/c109/circle/24022980/",
+      "status": "IP 待核验",
+      "day": 1,
+      "position": [
+        228,
+        140
+      ]
+    },
+    {
+      "name": "spig@",
+      "space": "東A31a",
+      "hall": "E7",
+      "ips": [],
+      "source": "https://comicmarket-labo.com/c109/circle/24019153/",
+      "status": "IP 待核验",
+      "day": 1,
+      "position": [
+        200,
+        140
+      ]
+    },
+    {
+      "name": "もつぬきほるもん",
+      "space": "東A31b",
+      "hall": "E7",
+      "ips": [],
+      "source": "https://comicmarket-labo.com/c109/day1/east7-a/",
+      "status": "IP 待核验",
+      "day": 1,
+      "position": [
+        200,
+        140
+      ]
+    },
+    {
+      "name": "アイオライトの宿＋BEGINNER",
+      "space": "東A32ab",
+      "hall": "E7",
+      "ips": [],
+      "source": "https://comicmarket-labo.com/c109/day1/east7-a/",
+      "status": "IP 待核验",
+      "day": 1,
+      "position": [
+        181,
+        140
+      ]
+    },
+    {
+      "name": "萌姫連合",
+      "space": "東A33ab",
+      "hall": "E7",
+      "ips": [
+        "hsr",
+        "zzz",
+        "genshin"
+      ],
+      "source": "https://comicmarket-labo.com/c109/circle/24028066/",
+      "status": "目录原作字段",
+      "day": 1,
+      "position": [
+        162,
+        140
+      ]
+    },
+    {
+      "name": "MILK BAR",
+      "space": "東A34ab",
+      "hall": "E7",
+      "ips": [],
+      "source": "https://comicmarket-labo.com/c109/day1/east7-a/",
+      "status": "IP 待核验",
+      "day": 1,
+      "position": [
+        143,
+        140
+      ]
+    },
+    {
+      "name": "蒼き星",
+      "space": "東A36ab",
+      "hall": "E7",
+      "ips": [],
+      "source": "https://comicmarket-labo.com/c109/day1/east7-a/",
+      "status": "IP 待核验",
+      "day": 1,
+      "position": [
+        134,
+        624
+      ]
+    },
+    {
+      "name": "Little Lite",
+      "space": "東A37a",
+      "hall": "E7",
+      "ips": [],
+      "source": "https://comicmarket-labo.com/c109/day1/east7-a/",
+      "status": "IP 待核验",
+      "day": 1,
+      "position": [
+        134,
+        641
+      ]
+    },
+    {
+      "name": "モチモチはんぺん",
+      "space": "東A37b",
+      "hall": "E7",
+      "ips": [],
+      "source": "https://comicmarket-labo.com/c109/day1/east7-a/",
+      "status": "IP 待核验",
+      "day": 1,
+      "position": [
+        134,
+        641
+      ]
+    },
+    {
+      "name": "東横サーフライダー",
+      "space": "東A38a",
+      "hall": "E7",
+      "ips": [],
+      "source": "https://comicmarket-labo.com/c109/day1/east7-a/",
+      "status": "IP 待核验",
+      "day": 1,
+      "position": [
+        134,
+        658
+      ]
+    },
+    {
+      "name": "アッシュクタウン",
+      "space": "東A38b",
+      "hall": "E7",
+      "ips": [],
+      "source": "https://comicmarket-labo.com/c109/day1/east7-a/",
+      "status": "IP 待核验",
+      "day": 1,
+      "position": [
+        134,
+        658
+      ]
+    },
+    {
+      "name": "がいとうかしょ",
+      "space": "東A39ab",
+      "hall": "E7",
+      "ips": [
+        "nikke",
+        "zzz"
+      ],
+      "source": "https://comicmarket-labo.com/c109/circle/24007864/",
+      "status": "目录原作字段",
+      "day": 1,
+      "position": [
+        134,
+        682
+      ]
+    },
+    {
+      "name": "やまもと製乳店",
+      "space": "東A40ab",
+      "hall": "E7",
+      "ips": [],
+      "source": "https://comicmarket-labo.com/c109/day1/east7-a/",
+      "status": "IP 待核验",
+      "day": 1,
+      "position": [
+        134,
+        699
+      ]
+    },
+    {
+      "name": "サブウェー",
+      "space": "東A41ab",
+      "hall": "E7",
+      "ips": [],
+      "source": "https://comicmarket-labo.com/c109/day1/east7-a/",
+      "status": "IP 待核验",
+      "day": 1,
+      "position": [
+        134,
+        716
+      ]
+    },
+    {
+      "name": "もーたほりっく",
+      "space": "東A42ab",
+      "hall": "E7",
+      "ips": [
+        "nikke"
+      ],
+      "source": "https://comicmarket-labo.com/c109/circle/24002338/",
+      "status": "目录原作字段",
+      "day": 1,
+      "position": [
+        134,
+        733
+      ]
+    },
+    {
+      "name": "千幼",
+      "space": "東A43ab",
+      "hall": "E7",
+      "ips": [],
+      "source": "https://comicmarket-labo.com/c109/day1/east7-a/",
+      "status": "IP 待核验",
+      "day": 1,
+      "position": [
+        134,
+        756
+      ]
+    },
+    {
+      "name": "むっせんダイナミクス",
+      "space": "東A44a",
+      "hall": "E7",
+      "ips": [
+        "nikke"
+      ],
+      "source": "https://comicmarket-labo.com/c109/circle/24012344/",
+      "status": "目录原作字段",
+      "day": 1,
+      "position": [
+        134,
+        773
+      ]
+    },
+    {
+      "name": "かつま極楽堂",
+      "space": "東A46ab",
+      "hall": "E7",
+      "ips": [],
+      "source": "https://comicmarket-labo.com/c109/day1/east7-a/",
+      "status": "IP 待核验",
+      "day": 1,
+      "position": [
+        134,
+        837
+      ]
+    },
+    {
+      "name": "みかん",
+      "space": "東A47ab",
+      "hall": "E7",
+      "ips": [],
+      "source": "https://comicmarket-labo.com/c109/day1/east7-a/",
+      "status": "IP 待核验",
+      "day": 1,
+      "position": [
+        134,
+        854
+      ]
+    },
+    {
+      "name": "週休八日",
+      "space": "東A48ab",
+      "hall": "E7",
+      "ips": [],
+      "source": "https://comicmarket-labo.com/c109/day1/east7-a/",
+      "status": "IP 待核验",
+      "day": 1,
+      "position": [
+        134,
+        871
+      ]
+    },
+    {
+      "name": "珈琲エスキモー",
+      "space": "東R07b",
+      "hall": "E7",
+      "ips": [
+        "zzz"
+      ],
+      "source": "https://comicmarket-labo.com/c109/circle/24020041/",
+      "status": "目录原作字段",
+      "day": 1,
+      "position": [
+        440,
+        775.8
+      ]
+    },
+    {
+      "name": "深海果樹園",
+      "space": "東P15b",
+      "hall": "E7",
+      "ips": [
+        "zzz"
+      ],
+      "source": "https://comicmarket-labo.com/c109/circle/24020415/",
+      "status": "目录原作字段",
+      "day": 1,
+      "position": [
+        527,
+        577.4
+      ]
+    },
+    {
+      "name": "あーりある",
+      "space": "東Q36b",
+      "hall": "E7",
+      "ips": [
+        "zzz"
+      ],
+      "source": "https://comicmarket-labo.com/c109/circle/24027727/",
+      "status": "目录原作字段",
+      "day": 1,
+      "position": [
+        469,
+        727.0
+      ]
+    },
+    {
+      "name": "けーきしろっぷ",
+      "space": "東E04a",
+      "hall": "E7",
+      "ips": [
+        "genshin",
+        "hsr"
+      ],
+      "source": "https://comicmarket-labo.com/c109/circle/24004839/",
+      "status": "目录原作字段",
+      "day": 1,
+      "position": [
+        584,
+        466.6
+      ]
+    },
+    {
+      "name": "めりのうーる",
+      "space": "東ネ15a",
+      "hall": "E2",
+      "ips": [
+        "endfield"
+      ],
+      "source": "https://comicmarket-labo.com/c109/circle/24012163/",
+      "status": "目录原作字段",
+      "day": 1
+    }
+  ],
+  "east7_tables": {
+    "A01": [
+      529.0,
+      869
+    ],
+    "A02": [
+      538.5,
+      855
+    ],
+    "A03": [
+      548.0,
+      841
+    ],
+    "A04": [
+      557.5,
+      827
+    ],
+    "A05": [
+      566.0,
+      811
+    ],
+    "A06": [
+      575.7,
+      796
+    ],
+    "A07": [
+      585.4,
+      781
+    ],
+    "A08": [
+      595.1,
+      766
+    ],
+    "A09": [
+      627.0,
+      716
+    ],
+    "A10": [
+      636.7,
+      701
+    ],
+    "A11": [
+      646.4,
+      686
+    ],
+    "A12": [
+      667.0,
+      655
+    ],
+    "A13": [
+      676.7,
+      640
+    ],
+    "A14": [
+      686.4,
+      625
+    ],
+    "A15": [
+      696.1,
+      610
+    ],
+    "A16": [
+      710.0,
+      590
+    ],
+    "A17": [
+      719.7,
+      575
+    ],
+    "A18": [
+      729.4,
+      560
+    ],
+    "A19": [
+      555,
+      140
+    ],
+    "A20": [
+      536,
+      140
+    ],
+    "A21": [
+      517,
+      140
+    ],
+    "A22": [
+      498,
+      140
+    ],
+    "A23": [
+      375,
+      140
+    ],
+    "A24": [
+      356,
+      140
+    ],
+    "A25": [
+      337,
+      140
+    ],
+    "A26": [
+      318,
+      140
+    ],
+    "A27": [
+      285,
+      140
+    ],
+    "A28": [
+      266,
+      140
+    ],
+    "A29": [
+      247,
+      140
+    ],
+    "A30": [
+      228,
+      140
+    ],
+    "A31": [
+      200,
+      140
+    ],
+    "A32": [
+      181,
+      140
+    ],
+    "A33": [
+      162,
+      140
+    ],
+    "A34": [
+      143,
+      140
+    ],
+    "A35": [
+      134,
+      607
+    ],
+    "A36": [
+      134,
+      624
+    ],
+    "A37": [
+      134,
+      641
+    ],
+    "A38": [
+      134,
+      658
+    ],
+    "A39": [
+      134,
+      682
+    ],
+    "A40": [
+      134,
+      699
+    ],
+    "A41": [
+      134,
+      716
+    ],
+    "A42": [
+      134,
+      733
+    ],
+    "A43": [
+      134,
+      756
+    ],
+    "A44": [
+      134,
+      773
+    ],
+    "A45": [
+      134,
+      820
+    ],
+    "A46": [
+      134,
+      837
+    ],
+    "A47": [
+      134,
+      854
+    ],
+    "A48": [
+      134,
+      871
+    ],
+    "M25": [
+      190,
+      188.0
+    ],
+    "M24": [
+      205,
+      188.0
+    ],
+    "M37": [
+      190,
+      369.0
+    ],
+    "M12": [
+      205,
+      369.0
+    ],
+    "M26": [
+      190,
+      200.2
+    ],
+    "M23": [
+      205,
+      200.2
+    ],
+    "M38": [
+      190,
+      381.2
+    ],
+    "M11": [
+      205,
+      381.2
+    ],
+    "M27": [
+      190,
+      212.4
+    ],
+    "M22": [
+      205,
+      212.4
+    ],
+    "M39": [
+      190,
+      393.4
+    ],
+    "M10": [
+      205,
+      393.4
+    ],
+    "M28": [
+      190,
+      224.6
+    ],
+    "M21": [
+      205,
+      224.6
+    ],
+    "M40": [
+      190,
+      405.6
+    ],
+    "M09": [
+      205,
+      405.6
+    ],
+    "M29": [
+      190,
+      236.8
+    ],
+    "M20": [
+      205,
+      236.8
+    ],
+    "M41": [
+      190,
+      417.8
+    ],
+    "M08": [
+      205,
+      417.8
+    ],
+    "M30": [
+      190,
+      249.0
+    ],
+    "M19": [
+      205,
+      249.0
+    ],
+    "M42": [
+      190,
+      430.0
+    ],
+    "M07": [
+      205,
+      430.0
+    ],
+    "M31": [
+      190,
+      261.2
+    ],
+    "M18": [
+      205,
+      261.2
+    ],
+    "M43": [
+      190,
+      442.2
+    ],
+    "M06": [
+      205,
+      442.2
+    ],
+    "M32": [
+      190,
+      273.4
+    ],
+    "M17": [
+      205,
+      273.4
+    ],
+    "M44": [
+      190,
+      454.4
+    ],
+    "M05": [
+      205,
+      454.4
+    ],
+    "M33": [
+      190,
+      285.6
+    ],
+    "M16": [
+      205,
+      285.6
+    ],
+    "M45": [
+      190,
+      466.6
+    ],
+    "M04": [
+      205,
+      466.6
+    ],
+    "M34": [
+      190,
+      297.8
+    ],
+    "M15": [
+      205,
+      297.8
+    ],
+    "M46": [
+      190,
+      478.8
+    ],
+    "M03": [
+      205,
+      478.8
+    ],
+    "M35": [
+      190,
+      310.0
+    ],
+    "M14": [
+      205,
+      310.0
+    ],
+    "M47": [
+      190,
+      491.0
+    ],
+    "M02": [
+      205,
+      491.0
+    ],
+    "M36": [
+      190,
+      322.2
+    ],
+    "M13": [
+      205,
+      322.2
+    ],
+    "M48": [
+      190,
+      503.2
+    ],
+    "M01": [
+      205,
+      503.2
+    ],
+    "L25": [
+      235,
+      188.0
+    ],
+    "L24": [
+      250,
+      188.0
+    ],
+    "L37": [
+      235,
+      369.0
+    ],
+    "L12": [
+      250,
+      369.0
+    ],
+    "L26": [
+      235,
+      200.2
+    ],
+    "L23": [
+      250,
+      200.2
+    ],
+    "L38": [
+      235,
+      381.2
+    ],
+    "L11": [
+      250,
+      381.2
+    ],
+    "L27": [
+      235,
+      212.4
+    ],
+    "L22": [
+      250,
+      212.4
+    ],
+    "L39": [
+      235,
+      393.4
+    ],
+    "L10": [
+      250,
+      393.4
+    ],
+    "L28": [
+      235,
+      224.6
+    ],
+    "L21": [
+      250,
+      224.6
+    ],
+    "L40": [
+      235,
+      405.6
+    ],
+    "L09": [
+      250,
+      405.6
+    ],
+    "L29": [
+      235,
+      236.8
+    ],
+    "L20": [
+      250,
+      236.8
+    ],
+    "L41": [
+      235,
+      417.8
+    ],
+    "L08": [
+      250,
+      417.8
+    ],
+    "L30": [
+      235,
+      249.0
+    ],
+    "L19": [
+      250,
+      249.0
+    ],
+    "L42": [
+      235,
+      430.0
+    ],
+    "L07": [
+      250,
+      430.0
+    ],
+    "L31": [
+      235,
+      261.2
+    ],
+    "L18": [
+      250,
+      261.2
+    ],
+    "L43": [
+      235,
+      442.2
+    ],
+    "L06": [
+      250,
+      442.2
+    ],
+    "L32": [
+      235,
+      273.4
+    ],
+    "L17": [
+      250,
+      273.4
+    ],
+    "L44": [
+      235,
+      454.4
+    ],
+    "L05": [
+      250,
+      454.4
+    ],
+    "L33": [
+      235,
+      285.6
+    ],
+    "L16": [
+      250,
+      285.6
+    ],
+    "L45": [
+      235,
+      466.6
+    ],
+    "L04": [
+      250,
+      466.6
+    ],
+    "L34": [
+      235,
+      297.8
+    ],
+    "L15": [
+      250,
+      297.8
+    ],
+    "L46": [
+      235,
+      478.8
+    ],
+    "L03": [
+      250,
+      478.8
+    ],
+    "L35": [
+      235,
+      310.0
+    ],
+    "L14": [
+      250,
+      310.0
+    ],
+    "L47": [
+      235,
+      491.0
+    ],
+    "L02": [
+      250,
+      491.0
+    ],
+    "L36": [
+      235,
+      322.2
+    ],
+    "L13": [
+      250,
+      322.2
+    ],
+    "L48": [
+      235,
+      503.2
+    ],
+    "L01": [
+      250,
+      503.2
+    ],
+    "K25": [
+      279,
+      188.0
+    ],
+    "K24": [
+      294,
+      188.0
+    ],
+    "K37": [
+      279,
+      369.0
+    ],
+    "K12": [
+      294,
+      369.0
+    ],
+    "K26": [
+      279,
+      200.2
+    ],
+    "K23": [
+      294,
+      200.2
+    ],
+    "K38": [
+      279,
+      381.2
+    ],
+    "K11": [
+      294,
+      381.2
+    ],
+    "K27": [
+      279,
+      212.4
+    ],
+    "K22": [
+      294,
+      212.4
+    ],
+    "K39": [
+      279,
+      393.4
+    ],
+    "K10": [
+      294,
+      393.4
+    ],
+    "K28": [
+      279,
+      224.6
+    ],
+    "K21": [
+      294,
+      224.6
+    ],
+    "K40": [
+      279,
+      405.6
+    ],
+    "K09": [
+      294,
+      405.6
+    ],
+    "K29": [
+      279,
+      236.8
+    ],
+    "K20": [
+      294,
+      236.8
+    ],
+    "K41": [
+      279,
+      417.8
+    ],
+    "K08": [
+      294,
+      417.8
+    ],
+    "K30": [
+      279,
+      249.0
+    ],
+    "K19": [
+      294,
+      249.0
+    ],
+    "K42": [
+      279,
+      430.0
+    ],
+    "K07": [
+      294,
+      430.0
+    ],
+    "K31": [
+      279,
+      261.2
+    ],
+    "K18": [
+      294,
+      261.2
+    ],
+    "K43": [
+      279,
+      442.2
+    ],
+    "K06": [
+      294,
+      442.2
+    ],
+    "K32": [
+      279,
+      273.4
+    ],
+    "K17": [
+      294,
+      273.4
+    ],
+    "K44": [
+      279,
+      454.4
+    ],
+    "K05": [
+      294,
+      454.4
+    ],
+    "K33": [
+      279,
+      285.6
+    ],
+    "K16": [
+      294,
+      285.6
+    ],
+    "K45": [
+      279,
+      466.6
+    ],
+    "K04": [
+      294,
+      466.6
+    ],
+    "K34": [
+      279,
+      297.8
+    ],
+    "K15": [
+      294,
+      297.8
+    ],
+    "K46": [
+      279,
+      478.8
+    ],
+    "K03": [
+      294,
+      478.8
+    ],
+    "K35": [
+      279,
+      310.0
+    ],
+    "K14": [
+      294,
+      310.0
+    ],
+    "K47": [
+      279,
+      491.0
+    ],
+    "K02": [
+      294,
+      491.0
+    ],
+    "K36": [
+      279,
+      322.2
+    ],
+    "K13": [
+      294,
+      322.2
+    ],
+    "K48": [
+      279,
+      503.2
+    ],
+    "K01": [
+      294,
+      503.2
+    ],
+    "J25": [
+      322,
+      188.0
+    ],
+    "J24": [
+      337,
+      188.0
+    ],
+    "J37": [
+      322,
+      369.0
+    ],
+    "J12": [
+      337,
+      369.0
+    ],
+    "J26": [
+      322,
+      200.2
+    ],
+    "J23": [
+      337,
+      200.2
+    ],
+    "J38": [
+      322,
+      381.2
+    ],
+    "J11": [
+      337,
+      381.2
+    ],
+    "J27": [
+      322,
+      212.4
+    ],
+    "J22": [
+      337,
+      212.4
+    ],
+    "J39": [
+      322,
+      393.4
+    ],
+    "J10": [
+      337,
+      393.4
+    ],
+    "J28": [
+      322,
+      224.6
+    ],
+    "J21": [
+      337,
+      224.6
+    ],
+    "J40": [
+      322,
+      405.6
+    ],
+    "J09": [
+      337,
+      405.6
+    ],
+    "J29": [
+      322,
+      236.8
+    ],
+    "J20": [
+      337,
+      236.8
+    ],
+    "J41": [
+      322,
+      417.8
+    ],
+    "J08": [
+      337,
+      417.8
+    ],
+    "J30": [
+      322,
+      249.0
+    ],
+    "J19": [
+      337,
+      249.0
+    ],
+    "J42": [
+      322,
+      430.0
+    ],
+    "J07": [
+      337,
+      430.0
+    ],
+    "J31": [
+      322,
+      261.2
+    ],
+    "J18": [
+      337,
+      261.2
+    ],
+    "J43": [
+      322,
+      442.2
+    ],
+    "J06": [
+      337,
+      442.2
+    ],
+    "J32": [
+      322,
+      273.4
+    ],
+    "J17": [
+      337,
+      273.4
+    ],
+    "J44": [
+      322,
+      454.4
+    ],
+    "J05": [
+      337,
+      454.4
+    ],
+    "J33": [
+      322,
+      285.6
+    ],
+    "J16": [
+      337,
+      285.6
+    ],
+    "J45": [
+      322,
+      466.6
+    ],
+    "J04": [
+      337,
+      466.6
+    ],
+    "J34": [
+      322,
+      297.8
+    ],
+    "J15": [
+      337,
+      297.8
+    ],
+    "J46": [
+      322,
+      478.8
+    ],
+    "J03": [
+      337,
+      478.8
+    ],
+    "J35": [
+      322,
+      310.0
+    ],
+    "J14": [
+      337,
+      310.0
+    ],
+    "J47": [
+      322,
+      491.0
+    ],
+    "J02": [
+      337,
+      491.0
+    ],
+    "J36": [
+      322,
+      322.2
+    ],
+    "J13": [
+      337,
+      322.2
+    ],
+    "J48": [
+      322,
+      503.2
+    ],
+    "J01": [
+      337,
+      503.2
+    ],
+    "I25": [
+      381,
+      188.0
+    ],
+    "I24": [
+      396,
+      188.0
+    ],
+    "I37": [
+      381,
+      369.0
+    ],
+    "I12": [
+      396,
+      369.0
+    ],
+    "I26": [
+      381,
+      200.2
+    ],
+    "I23": [
+      396,
+      200.2
+    ],
+    "I38": [
+      381,
+      381.2
+    ],
+    "I11": [
+      396,
+      381.2
+    ],
+    "I27": [
+      381,
+      212.4
+    ],
+    "I22": [
+      396,
+      212.4
+    ],
+    "I39": [
+      381,
+      393.4
+    ],
+    "I10": [
+      396,
+      393.4
+    ],
+    "I28": [
+      381,
+      224.6
+    ],
+    "I21": [
+      396,
+      224.6
+    ],
+    "I40": [
+      381,
+      405.6
+    ],
+    "I09": [
+      396,
+      405.6
+    ],
+    "I29": [
+      381,
+      236.8
+    ],
+    "I20": [
+      396,
+      236.8
+    ],
+    "I41": [
+      381,
+      417.8
+    ],
+    "I08": [
+      396,
+      417.8
+    ],
+    "I30": [
+      381,
+      249.0
+    ],
+    "I19": [
+      396,
+      249.0
+    ],
+    "I42": [
+      381,
+      430.0
+    ],
+    "I07": [
+      396,
+      430.0
+    ],
+    "I31": [
+      381,
+      261.2
+    ],
+    "I18": [
+      396,
+      261.2
+    ],
+    "I43": [
+      381,
+      442.2
+    ],
+    "I06": [
+      396,
+      442.2
+    ],
+    "I32": [
+      381,
+      273.4
+    ],
+    "I17": [
+      396,
+      273.4
+    ],
+    "I44": [
+      381,
+      454.4
+    ],
+    "I05": [
+      396,
+      454.4
+    ],
+    "I33": [
+      381,
+      285.6
+    ],
+    "I16": [
+      396,
+      285.6
+    ],
+    "I45": [
+      381,
+      466.6
+    ],
+    "I04": [
+      396,
+      466.6
+    ],
+    "I34": [
+      381,
+      297.8
+    ],
+    "I15": [
+      396,
+      297.8
+    ],
+    "I46": [
+      381,
+      478.8
+    ],
+    "I03": [
+      396,
+      478.8
+    ],
+    "I35": [
+      381,
+      310.0
+    ],
+    "I14": [
+      396,
+      310.0
+    ],
+    "I47": [
+      381,
+      491.0
+    ],
+    "I02": [
+      396,
+      491.0
+    ],
+    "I36": [
+      381,
+      322.2
+    ],
+    "I13": [
+      396,
+      322.2
+    ],
+    "I48": [
+      381,
+      503.2
+    ],
+    "I01": [
+      396,
+      503.2
+    ],
+    "H25": [
+      425,
+      188.0
+    ],
+    "H24": [
+      440,
+      188.0
+    ],
+    "H37": [
+      425,
+      369.0
+    ],
+    "H12": [
+      440,
+      369.0
+    ],
+    "H26": [
+      425,
+      200.2
+    ],
+    "H23": [
+      440,
+      200.2
+    ],
+    "H38": [
+      425,
+      381.2
+    ],
+    "H11": [
+      440,
+      381.2
+    ],
+    "H27": [
+      425,
+      212.4
+    ],
+    "H22": [
+      440,
+      212.4
+    ],
+    "H39": [
+      425,
+      393.4
+    ],
+    "H10": [
+      440,
+      393.4
+    ],
+    "H28": [
+      425,
+      224.6
+    ],
+    "H21": [
+      440,
+      224.6
+    ],
+    "H40": [
+      425,
+      405.6
+    ],
+    "H09": [
+      440,
+      405.6
+    ],
+    "H29": [
+      425,
+      236.8
+    ],
+    "H20": [
+      440,
+      236.8
+    ],
+    "H41": [
+      425,
+      417.8
+    ],
+    "H08": [
+      440,
+      417.8
+    ],
+    "H30": [
+      425,
+      249.0
+    ],
+    "H19": [
+      440,
+      249.0
+    ],
+    "H42": [
+      425,
+      430.0
+    ],
+    "H07": [
+      440,
+      430.0
+    ],
+    "H31": [
+      425,
+      261.2
+    ],
+    "H18": [
+      440,
+      261.2
+    ],
+    "H43": [
+      425,
+      442.2
+    ],
+    "H06": [
+      440,
+      442.2
+    ],
+    "H32": [
+      425,
+      273.4
+    ],
+    "H17": [
+      440,
+      273.4
+    ],
+    "H44": [
+      425,
+      454.4
+    ],
+    "H05": [
+      440,
+      454.4
+    ],
+    "H33": [
+      425,
+      285.6
+    ],
+    "H16": [
+      440,
+      285.6
+    ],
+    "H45": [
+      425,
+      466.6
+    ],
+    "H04": [
+      440,
+      466.6
+    ],
+    "H34": [
+      425,
+      297.8
+    ],
+    "H15": [
+      440,
+      297.8
+    ],
+    "H46": [
+      425,
+      478.8
+    ],
+    "H03": [
+      440,
+      478.8
+    ],
+    "H35": [
+      425,
+      310.0
+    ],
+    "H14": [
+      440,
+      310.0
+    ],
+    "H47": [
+      425,
+      491.0
+    ],
+    "H02": [
+      440,
+      491.0
+    ],
+    "H36": [
+      425,
+      322.2
+    ],
+    "H13": [
+      440,
+      322.2
+    ],
+    "H48": [
+      425,
+      503.2
+    ],
+    "H01": [
+      440,
+      503.2
+    ],
+    "G25": [
+      468,
+      188.0
+    ],
+    "G24": [
+      483,
+      188.0
+    ],
+    "G37": [
+      468,
+      369.0
+    ],
+    "G12": [
+      483,
+      369.0
+    ],
+    "G26": [
+      468,
+      200.2
+    ],
+    "G23": [
+      483,
+      200.2
+    ],
+    "G38": [
+      468,
+      381.2
+    ],
+    "G11": [
+      483,
+      381.2
+    ],
+    "G27": [
+      468,
+      212.4
+    ],
+    "G22": [
+      483,
+      212.4
+    ],
+    "G39": [
+      468,
+      393.4
+    ],
+    "G10": [
+      483,
+      393.4
+    ],
+    "G28": [
+      468,
+      224.6
+    ],
+    "G21": [
+      483,
+      224.6
+    ],
+    "G40": [
+      468,
+      405.6
+    ],
+    "G09": [
+      483,
+      405.6
+    ],
+    "G29": [
+      468,
+      236.8
+    ],
+    "G20": [
+      483,
+      236.8
+    ],
+    "G41": [
+      468,
+      417.8
+    ],
+    "G08": [
+      483,
+      417.8
+    ],
+    "G30": [
+      468,
+      249.0
+    ],
+    "G19": [
+      483,
+      249.0
+    ],
+    "G42": [
+      468,
+      430.0
+    ],
+    "G07": [
+      483,
+      430.0
+    ],
+    "G31": [
+      468,
+      261.2
+    ],
+    "G18": [
+      483,
+      261.2
+    ],
+    "G43": [
+      468,
+      442.2
+    ],
+    "G06": [
+      483,
+      442.2
+    ],
+    "G32": [
+      468,
+      273.4
+    ],
+    "G17": [
+      483,
+      273.4
+    ],
+    "G44": [
+      468,
+      454.4
+    ],
+    "G05": [
+      483,
+      454.4
+    ],
+    "G33": [
+      468,
+      285.6
+    ],
+    "G16": [
+      483,
+      285.6
+    ],
+    "G45": [
+      468,
+      466.6
+    ],
+    "G04": [
+      483,
+      466.6
+    ],
+    "G34": [
+      468,
+      297.8
+    ],
+    "G15": [
+      483,
+      297.8
+    ],
+    "G46": [
+      468,
+      478.8
+    ],
+    "G03": [
+      483,
+      478.8
+    ],
+    "G35": [
+      468,
+      310.0
+    ],
+    "G14": [
+      483,
+      310.0
+    ],
+    "G47": [
+      468,
+      491.0
+    ],
+    "G02": [
+      483,
+      491.0
+    ],
+    "G36": [
+      468,
+      322.2
+    ],
+    "G13": [
+      483,
+      322.2
+    ],
+    "G48": [
+      468,
+      503.2
+    ],
+    "G01": [
+      483,
+      503.2
+    ],
+    "F25": [
+      527,
+      188.0
+    ],
+    "F24": [
+      542,
+      188.0
+    ],
+    "F37": [
+      527,
+      369.0
+    ],
+    "F12": [
+      542,
+      369.0
+    ],
+    "F26": [
+      527,
+      200.2
+    ],
+    "F23": [
+      542,
+      200.2
+    ],
+    "F38": [
+      527,
+      381.2
+    ],
+    "F11": [
+      542,
+      381.2
+    ],
+    "F27": [
+      527,
+      212.4
+    ],
+    "F22": [
+      542,
+      212.4
+    ],
+    "F39": [
+      527,
+      393.4
+    ],
+    "F10": [
+      542,
+      393.4
+    ],
+    "F28": [
+      527,
+      224.6
+    ],
+    "F21": [
+      542,
+      224.6
+    ],
+    "F40": [
+      527,
+      405.6
+    ],
+    "F09": [
+      542,
+      405.6
+    ],
+    "F29": [
+      527,
+      236.8
+    ],
+    "F20": [
+      542,
+      236.8
+    ],
+    "F41": [
+      527,
+      417.8
+    ],
+    "F08": [
+      542,
+      417.8
+    ],
+    "F30": [
+      527,
+      249.0
+    ],
+    "F19": [
+      542,
+      249.0
+    ],
+    "F42": [
+      527,
+      430.0
+    ],
+    "F07": [
+      542,
+      430.0
+    ],
+    "F31": [
+      527,
+      261.2
+    ],
+    "F18": [
+      542,
+      261.2
+    ],
+    "F43": [
+      527,
+      442.2
+    ],
+    "F06": [
+      542,
+      442.2
+    ],
+    "F32": [
+      527,
+      273.4
+    ],
+    "F17": [
+      542,
+      273.4
+    ],
+    "F44": [
+      527,
+      454.4
+    ],
+    "F05": [
+      542,
+      454.4
+    ],
+    "F33": [
+      527,
+      285.6
+    ],
+    "F16": [
+      542,
+      285.6
+    ],
+    "F45": [
+      527,
+      466.6
+    ],
+    "F04": [
+      542,
+      466.6
+    ],
+    "F34": [
+      527,
+      297.8
+    ],
+    "F15": [
+      542,
+      297.8
+    ],
+    "F46": [
+      527,
+      478.8
+    ],
+    "F03": [
+      542,
+      478.8
+    ],
+    "F35": [
+      527,
+      310.0
+    ],
+    "F14": [
+      542,
+      310.0
+    ],
+    "F47": [
+      527,
+      491.0
+    ],
+    "F02": [
+      542,
+      491.0
+    ],
+    "F36": [
+      527,
+      322.2
+    ],
+    "F13": [
+      542,
+      322.2
+    ],
+    "F48": [
+      527,
+      503.2
+    ],
+    "F01": [
+      542,
+      503.2
+    ],
+    "E25": [
+      569,
+      188.0
+    ],
+    "E24": [
+      584,
+      188.0
+    ],
+    "E37": [
+      569,
+      369.0
+    ],
+    "E12": [
+      584,
+      369.0
+    ],
+    "E26": [
+      569,
+      200.2
+    ],
+    "E23": [
+      584,
+      200.2
+    ],
+    "E38": [
+      569,
+      381.2
+    ],
+    "E11": [
+      584,
+      381.2
+    ],
+    "E27": [
+      569,
+      212.4
+    ],
+    "E22": [
+      584,
+      212.4
+    ],
+    "E39": [
+      569,
+      393.4
+    ],
+    "E10": [
+      584,
+      393.4
+    ],
+    "E28": [
+      569,
+      224.6
+    ],
+    "E21": [
+      584,
+      224.6
+    ],
+    "E40": [
+      569,
+      405.6
+    ],
+    "E09": [
+      584,
+      405.6
+    ],
+    "E29": [
+      569,
+      236.8
+    ],
+    "E20": [
+      584,
+      236.8
+    ],
+    "E41": [
+      569,
+      417.8
+    ],
+    "E08": [
+      584,
+      417.8
+    ],
+    "E30": [
+      569,
+      249.0
+    ],
+    "E19": [
+      584,
+      249.0
+    ],
+    "E42": [
+      569,
+      430.0
+    ],
+    "E07": [
+      584,
+      430.0
+    ],
+    "E31": [
+      569,
+      261.2
+    ],
+    "E18": [
+      584,
+      261.2
+    ],
+    "E43": [
+      569,
+      442.2
+    ],
+    "E06": [
+      584,
+      442.2
+    ],
+    "E32": [
+      569,
+      273.4
+    ],
+    "E17": [
+      584,
+      273.4
+    ],
+    "E44": [
+      569,
+      454.4
+    ],
+    "E05": [
+      584,
+      454.4
+    ],
+    "E33": [
+      569,
+      285.6
+    ],
+    "E16": [
+      584,
+      285.6
+    ],
+    "E45": [
+      569,
+      466.6
+    ],
+    "E04": [
+      584,
+      466.6
+    ],
+    "E34": [
+      569,
+      297.8
+    ],
+    "E15": [
+      584,
+      297.8
+    ],
+    "E46": [
+      569,
+      478.8
+    ],
+    "E03": [
+      584,
+      478.8
+    ],
+    "E35": [
+      569,
+      310.0
+    ],
+    "E14": [
+      584,
+      310.0
+    ],
+    "E47": [
+      569,
+      491.0
+    ],
+    "E02": [
+      584,
+      491.0
+    ],
+    "E36": [
+      569,
+      322.2
+    ],
+    "E13": [
+      584,
+      322.2
+    ],
+    "E48": [
+      569,
+      503.2
+    ],
+    "E01": [
+      584,
+      503.2
+    ],
+    "D25": [
+      612,
+      188.0
+    ],
+    "D24": [
+      627,
+      188.0
+    ],
+    "D37": [
+      612,
+      369.0
+    ],
+    "D12": [
+      627,
+      369.0
+    ],
+    "D26": [
+      612,
+      200.2
+    ],
+    "D23": [
+      627,
+      200.2
+    ],
+    "D38": [
+      612,
+      381.2
+    ],
+    "D11": [
+      627,
+      381.2
+    ],
+    "D27": [
+      612,
+      212.4
+    ],
+    "D22": [
+      627,
+      212.4
+    ],
+    "D39": [
+      612,
+      393.4
+    ],
+    "D10": [
+      627,
+      393.4
+    ],
+    "D28": [
+      612,
+      224.6
+    ],
+    "D21": [
+      627,
+      224.6
+    ],
+    "D40": [
+      612,
+      405.6
+    ],
+    "D09": [
+      627,
+      405.6
+    ],
+    "D29": [
+      612,
+      236.8
+    ],
+    "D20": [
+      627,
+      236.8
+    ],
+    "D41": [
+      612,
+      417.8
+    ],
+    "D08": [
+      627,
+      417.8
+    ],
+    "D30": [
+      612,
+      249.0
+    ],
+    "D19": [
+      627,
+      249.0
+    ],
+    "D42": [
+      612,
+      430.0
+    ],
+    "D07": [
+      627,
+      430.0
+    ],
+    "D31": [
+      612,
+      261.2
+    ],
+    "D18": [
+      627,
+      261.2
+    ],
+    "D43": [
+      612,
+      442.2
+    ],
+    "D06": [
+      627,
+      442.2
+    ],
+    "D32": [
+      612,
+      273.4
+    ],
+    "D17": [
+      627,
+      273.4
+    ],
+    "D44": [
+      612,
+      454.4
+    ],
+    "D05": [
+      627,
+      454.4
+    ],
+    "D33": [
+      612,
+      285.6
+    ],
+    "D16": [
+      627,
+      285.6
+    ],
+    "D45": [
+      612,
+      466.6
+    ],
+    "D04": [
+      627,
+      466.6
+    ],
+    "D34": [
+      612,
+      297.8
+    ],
+    "D15": [
+      627,
+      297.8
+    ],
+    "D46": [
+      612,
+      478.8
+    ],
+    "D03": [
+      627,
+      478.8
+    ],
+    "D35": [
+      612,
+      310.0
+    ],
+    "D14": [
+      627,
+      310.0
+    ],
+    "D47": [
+      612,
+      491.0
+    ],
+    "D02": [
+      627,
+      491.0
+    ],
+    "D36": [
+      612,
+      322.2
+    ],
+    "D13": [
+      627,
+      322.2
+    ],
+    "D48": [
+      612,
+      503.2
+    ],
+    "D01": [
+      627,
+      503.2
+    ],
+    "C25": [
+      653,
+      188.0
+    ],
+    "C24": [
+      668,
+      188.0
+    ],
+    "C37": [
+      653,
+      369.0
+    ],
+    "C12": [
+      668,
+      369.0
+    ],
+    "C26": [
+      653,
+      200.2
+    ],
+    "C23": [
+      668,
+      200.2
+    ],
+    "C38": [
+      653,
+      381.2
+    ],
+    "C11": [
+      668,
+      381.2
+    ],
+    "C27": [
+      653,
+      212.4
+    ],
+    "C22": [
+      668,
+      212.4
+    ],
+    "C39": [
+      653,
+      393.4
+    ],
+    "C10": [
+      668,
+      393.4
+    ],
+    "C28": [
+      653,
+      224.6
+    ],
+    "C21": [
+      668,
+      224.6
+    ],
+    "C40": [
+      653,
+      405.6
+    ],
+    "C09": [
+      668,
+      405.6
+    ],
+    "C29": [
+      653,
+      236.8
+    ],
+    "C20": [
+      668,
+      236.8
+    ],
+    "C41": [
+      653,
+      417.8
+    ],
+    "C08": [
+      668,
+      417.8
+    ],
+    "C30": [
+      653,
+      249.0
+    ],
+    "C19": [
+      668,
+      249.0
+    ],
+    "C42": [
+      653,
+      430.0
+    ],
+    "C07": [
+      668,
+      430.0
+    ],
+    "C31": [
+      653,
+      261.2
+    ],
+    "C18": [
+      668,
+      261.2
+    ],
+    "C43": [
+      653,
+      442.2
+    ],
+    "C06": [
+      668,
+      442.2
+    ],
+    "C32": [
+      653,
+      273.4
+    ],
+    "C17": [
+      668,
+      273.4
+    ],
+    "C44": [
+      653,
+      454.4
+    ],
+    "C05": [
+      668,
+      454.4
+    ],
+    "C33": [
+      653,
+      285.6
+    ],
+    "C16": [
+      668,
+      285.6
+    ],
+    "C45": [
+      653,
+      466.6
+    ],
+    "C04": [
+      668,
+      466.6
+    ],
+    "C34": [
+      653,
+      297.8
+    ],
+    "C15": [
+      668,
+      297.8
+    ],
+    "C46": [
+      653,
+      478.8
+    ],
+    "C03": [
+      668,
+      478.8
+    ],
+    "C35": [
+      653,
+      310.0
+    ],
+    "C14": [
+      668,
+      310.0
+    ],
+    "C47": [
+      653,
+      491.0
+    ],
+    "C02": [
+      668,
+      491.0
+    ],
+    "C36": [
+      653,
+      322.2
+    ],
+    "C13": [
+      668,
+      322.2
+    ],
+    "C48": [
+      653,
+      503.2
+    ],
+    "C01": [
+      668,
+      503.2
+    ],
+    "B25": [
+      694,
+      188.0
+    ],
+    "B24": [
+      709,
+      188.0
+    ],
+    "B37": [
+      694,
+      369.0
+    ],
+    "B12": [
+      709,
+      369.0
+    ],
+    "B26": [
+      694,
+      200.2
+    ],
+    "B23": [
+      709,
+      200.2
+    ],
+    "B38": [
+      694,
+      381.2
+    ],
+    "B11": [
+      709,
+      381.2
+    ],
+    "B27": [
+      694,
+      212.4
+    ],
+    "B22": [
+      709,
+      212.4
+    ],
+    "B39": [
+      694,
+      393.4
+    ],
+    "B10": [
+      709,
+      393.4
+    ],
+    "B28": [
+      694,
+      224.6
+    ],
+    "B21": [
+      709,
+      224.6
+    ],
+    "B40": [
+      694,
+      405.6
+    ],
+    "B09": [
+      709,
+      405.6
+    ],
+    "B29": [
+      694,
+      236.8
+    ],
+    "B20": [
+      709,
+      236.8
+    ],
+    "B41": [
+      694,
+      417.8
+    ],
+    "B08": [
+      709,
+      417.8
+    ],
+    "B30": [
+      694,
+      249.0
+    ],
+    "B19": [
+      709,
+      249.0
+    ],
+    "B42": [
+      694,
+      430.0
+    ],
+    "B07": [
+      709,
+      430.0
+    ],
+    "B31": [
+      694,
+      261.2
+    ],
+    "B18": [
+      709,
+      261.2
+    ],
+    "B43": [
+      694,
+      442.2
+    ],
+    "B06": [
+      709,
+      442.2
+    ],
+    "B32": [
+      694,
+      273.4
+    ],
+    "B17": [
+      709,
+      273.4
+    ],
+    "B44": [
+      694,
+      454.4
+    ],
+    "B05": [
+      709,
+      454.4
+    ],
+    "B33": [
+      694,
+      285.6
+    ],
+    "B16": [
+      709,
+      285.6
+    ],
+    "B45": [
+      694,
+      466.6
+    ],
+    "B04": [
+      709,
+      466.6
+    ],
+    "B34": [
+      694,
+      297.8
+    ],
+    "B15": [
+      709,
+      297.8
+    ],
+    "B46": [
+      694,
+      478.8
+    ],
+    "B03": [
+      709,
+      478.8
+    ],
+    "B35": [
+      694,
+      310.0
+    ],
+    "B14": [
+      709,
+      310.0
+    ],
+    "B47": [
+      694,
+      491.0
+    ],
+    "B02": [
+      709,
+      491.0
+    ],
+    "B36": [
+      694,
+      322.2
+    ],
+    "B13": [
+      709,
+      322.2
+    ],
+    "B48": [
+      694,
+      503.2
+    ],
+    "B01": [
+      709,
+      503.2
+    ],
+    "W25": [
+      190,
+      553.0
+    ],
+    "W24": [
+      205,
+      553.0
+    ],
+    "W37": [
+      190,
+      727.0
+    ],
+    "W12": [
+      205,
+      727.0
+    ],
+    "W26": [
+      190,
+      565.2
+    ],
+    "W23": [
+      205,
+      565.2
+    ],
+    "W38": [
+      190,
+      739.2
+    ],
+    "W11": [
+      205,
+      739.2
+    ],
+    "W27": [
+      190,
+      577.4
+    ],
+    "W22": [
+      205,
+      577.4
+    ],
+    "W39": [
+      190,
+      751.4
+    ],
+    "W10": [
+      205,
+      751.4
+    ],
+    "W28": [
+      190,
+      589.6
+    ],
+    "W21": [
+      205,
+      589.6
+    ],
+    "W40": [
+      190,
+      763.6
+    ],
+    "W09": [
+      205,
+      763.6
+    ],
+    "W29": [
+      190,
+      601.8
+    ],
+    "W20": [
+      205,
+      601.8
+    ],
+    "W41": [
+      190,
+      775.8
+    ],
+    "W08": [
+      205,
+      775.8
+    ],
+    "W30": [
+      190,
+      614.0
+    ],
+    "W19": [
+      205,
+      614.0
+    ],
+    "W42": [
+      190,
+      788.0
+    ],
+    "W07": [
+      205,
+      788.0
+    ],
+    "W31": [
+      190,
+      626.2
+    ],
+    "W18": [
+      205,
+      626.2
+    ],
+    "W43": [
+      190,
+      800.2
+    ],
+    "W06": [
+      205,
+      800.2
+    ],
+    "W32": [
+      190,
+      638.4
+    ],
+    "W17": [
+      205,
+      638.4
+    ],
+    "W44": [
+      190,
+      812.4
+    ],
+    "W05": [
+      205,
+      812.4
+    ],
+    "W33": [
+      190,
+      650.6
+    ],
+    "W16": [
+      205,
+      650.6
+    ],
+    "W45": [
+      190,
+      824.6
+    ],
+    "W04": [
+      205,
+      824.6
+    ],
+    "W34": [
+      190,
+      662.8
+    ],
+    "W15": [
+      205,
+      662.8
+    ],
+    "W46": [
+      190,
+      836.8
+    ],
+    "W03": [
+      205,
+      836.8
+    ],
+    "W35": [
+      190,
+      675.0
+    ],
+    "W14": [
+      205,
+      675.0
+    ],
+    "W47": [
+      190,
+      849.0
+    ],
+    "W02": [
+      205,
+      849.0
+    ],
+    "W36": [
+      190,
+      687.2
+    ],
+    "W13": [
+      205,
+      687.2
+    ],
+    "W48": [
+      190,
+      861.2
+    ],
+    "W01": [
+      205,
+      861.2
+    ],
+    "V25": [
+      235,
+      553.0
+    ],
+    "V24": [
+      250,
+      553.0
+    ],
+    "V37": [
+      235,
+      727.0
+    ],
+    "V12": [
+      250,
+      727.0
+    ],
+    "V26": [
+      235,
+      565.2
+    ],
+    "V23": [
+      250,
+      565.2
+    ],
+    "V38": [
+      235,
+      739.2
+    ],
+    "V11": [
+      250,
+      739.2
+    ],
+    "V27": [
+      235,
+      577.4
+    ],
+    "V22": [
+      250,
+      577.4
+    ],
+    "V39": [
+      235,
+      751.4
+    ],
+    "V10": [
+      250,
+      751.4
+    ],
+    "V28": [
+      235,
+      589.6
+    ],
+    "V21": [
+      250,
+      589.6
+    ],
+    "V40": [
+      235,
+      763.6
+    ],
+    "V09": [
+      250,
+      763.6
+    ],
+    "V29": [
+      235,
+      601.8
+    ],
+    "V20": [
+      250,
+      601.8
+    ],
+    "V41": [
+      235,
+      775.8
+    ],
+    "V08": [
+      250,
+      775.8
+    ],
+    "V30": [
+      235,
+      614.0
+    ],
+    "V19": [
+      250,
+      614.0
+    ],
+    "V42": [
+      235,
+      788.0
+    ],
+    "V07": [
+      250,
+      788.0
+    ],
+    "V31": [
+      235,
+      626.2
+    ],
+    "V18": [
+      250,
+      626.2
+    ],
+    "V43": [
+      235,
+      800.2
+    ],
+    "V06": [
+      250,
+      800.2
+    ],
+    "V32": [
+      235,
+      638.4
+    ],
+    "V17": [
+      250,
+      638.4
+    ],
+    "V44": [
+      235,
+      812.4
+    ],
+    "V05": [
+      250,
+      812.4
+    ],
+    "V33": [
+      235,
+      650.6
+    ],
+    "V16": [
+      250,
+      650.6
+    ],
+    "V45": [
+      235,
+      824.6
+    ],
+    "V04": [
+      250,
+      824.6
+    ],
+    "V34": [
+      235,
+      662.8
+    ],
+    "V15": [
+      250,
+      662.8
+    ],
+    "V46": [
+      235,
+      836.8
+    ],
+    "V03": [
+      250,
+      836.8
+    ],
+    "V35": [
+      235,
+      675.0
+    ],
+    "V14": [
+      250,
+      675.0
+    ],
+    "V47": [
+      235,
+      849.0
+    ],
+    "V02": [
+      250,
+      849.0
+    ],
+    "V36": [
+      235,
+      687.2
+    ],
+    "V13": [
+      250,
+      687.2
+    ],
+    "V48": [
+      235,
+      861.2
+    ],
+    "V01": [
+      250,
+      861.2
+    ],
+    "U25": [
+      279,
+      553.0
+    ],
+    "U24": [
+      294,
+      553.0
+    ],
+    "U37": [
+      279,
+      727.0
+    ],
+    "U12": [
+      294,
+      727.0
+    ],
+    "U26": [
+      279,
+      565.2
+    ],
+    "U23": [
+      294,
+      565.2
+    ],
+    "U38": [
+      279,
+      739.2
+    ],
+    "U11": [
+      294,
+      739.2
+    ],
+    "U27": [
+      279,
+      577.4
+    ],
+    "U22": [
+      294,
+      577.4
+    ],
+    "U39": [
+      279,
+      751.4
+    ],
+    "U10": [
+      294,
+      751.4
+    ],
+    "U28": [
+      279,
+      589.6
+    ],
+    "U21": [
+      294,
+      589.6
+    ],
+    "U40": [
+      279,
+      763.6
+    ],
+    "U09": [
+      294,
+      763.6
+    ],
+    "U29": [
+      279,
+      601.8
+    ],
+    "U20": [
+      294,
+      601.8
+    ],
+    "U41": [
+      279,
+      775.8
+    ],
+    "U08": [
+      294,
+      775.8
+    ],
+    "U30": [
+      279,
+      614.0
+    ],
+    "U19": [
+      294,
+      614.0
+    ],
+    "U42": [
+      279,
+      788.0
+    ],
+    "U07": [
+      294,
+      788.0
+    ],
+    "U31": [
+      279,
+      626.2
+    ],
+    "U18": [
+      294,
+      626.2
+    ],
+    "U43": [
+      279,
+      800.2
+    ],
+    "U06": [
+      294,
+      800.2
+    ],
+    "U32": [
+      279,
+      638.4
+    ],
+    "U17": [
+      294,
+      638.4
+    ],
+    "U44": [
+      279,
+      812.4
+    ],
+    "U05": [
+      294,
+      812.4
+    ],
+    "U33": [
+      279,
+      650.6
+    ],
+    "U16": [
+      294,
+      650.6
+    ],
+    "U45": [
+      279,
+      824.6
+    ],
+    "U04": [
+      294,
+      824.6
+    ],
+    "U34": [
+      279,
+      662.8
+    ],
+    "U15": [
+      294,
+      662.8
+    ],
+    "U46": [
+      279,
+      836.8
+    ],
+    "U03": [
+      294,
+      836.8
+    ],
+    "U35": [
+      279,
+      675.0
+    ],
+    "U14": [
+      294,
+      675.0
+    ],
+    "U47": [
+      279,
+      849.0
+    ],
+    "U02": [
+      294,
+      849.0
+    ],
+    "U36": [
+      279,
+      687.2
+    ],
+    "U13": [
+      294,
+      687.2
+    ],
+    "U48": [
+      279,
+      861.2
+    ],
+    "U01": [
+      294,
+      861.2
+    ],
+    "T25": [
+      322,
+      553.0
+    ],
+    "T24": [
+      337,
+      553.0
+    ],
+    "T37": [
+      322,
+      727.0
+    ],
+    "T12": [
+      337,
+      727.0
+    ],
+    "T26": [
+      322,
+      565.2
+    ],
+    "T23": [
+      337,
+      565.2
+    ],
+    "T38": [
+      322,
+      739.2
+    ],
+    "T11": [
+      337,
+      739.2
+    ],
+    "T27": [
+      322,
+      577.4
+    ],
+    "T22": [
+      337,
+      577.4
+    ],
+    "T39": [
+      322,
+      751.4
+    ],
+    "T10": [
+      337,
+      751.4
+    ],
+    "T28": [
+      322,
+      589.6
+    ],
+    "T21": [
+      337,
+      589.6
+    ],
+    "T40": [
+      322,
+      763.6
+    ],
+    "T09": [
+      337,
+      763.6
+    ],
+    "T29": [
+      322,
+      601.8
+    ],
+    "T20": [
+      337,
+      601.8
+    ],
+    "T41": [
+      322,
+      775.8
+    ],
+    "T08": [
+      337,
+      775.8
+    ],
+    "T30": [
+      322,
+      614.0
+    ],
+    "T19": [
+      337,
+      614.0
+    ],
+    "T42": [
+      322,
+      788.0
+    ],
+    "T07": [
+      337,
+      788.0
+    ],
+    "T31": [
+      322,
+      626.2
+    ],
+    "T18": [
+      337,
+      626.2
+    ],
+    "T43": [
+      322,
+      800.2
+    ],
+    "T06": [
+      337,
+      800.2
+    ],
+    "T32": [
+      322,
+      638.4
+    ],
+    "T17": [
+      337,
+      638.4
+    ],
+    "T44": [
+      322,
+      812.4
+    ],
+    "T05": [
+      337,
+      812.4
+    ],
+    "T33": [
+      322,
+      650.6
+    ],
+    "T16": [
+      337,
+      650.6
+    ],
+    "T45": [
+      322,
+      824.6
+    ],
+    "T04": [
+      337,
+      824.6
+    ],
+    "T34": [
+      322,
+      662.8
+    ],
+    "T15": [
+      337,
+      662.8
+    ],
+    "T46": [
+      322,
+      836.8
+    ],
+    "T03": [
+      337,
+      836.8
+    ],
+    "T35": [
+      322,
+      675.0
+    ],
+    "T14": [
+      337,
+      675.0
+    ],
+    "T47": [
+      322,
+      849.0
+    ],
+    "T02": [
+      337,
+      849.0
+    ],
+    "T36": [
+      322,
+      687.2
+    ],
+    "T13": [
+      337,
+      687.2
+    ],
+    "T48": [
+      322,
+      861.2
+    ],
+    "T01": [
+      337,
+      861.2
+    ],
+    "S24": [
+      381,
+      553.0
+    ],
+    "S23": [
+      396,
+      553.0
+    ],
+    "S25": [
+      381,
+      565.2
+    ],
+    "S22": [
+      396,
+      565.2
+    ],
+    "S26": [
+      381,
+      577.4
+    ],
+    "S21": [
+      396,
+      577.4
+    ],
+    "S27": [
+      381,
+      589.6
+    ],
+    "S20": [
+      396,
+      589.6
+    ],
+    "S28": [
+      381,
+      601.8
+    ],
+    "S19": [
+      396,
+      601.8
+    ],
+    "S29": [
+      381,
+      614.0
+    ],
+    "S18": [
+      396,
+      614.0
+    ],
+    "S30": [
+      381,
+      626.2
+    ],
+    "S17": [
+      396,
+      626.2
+    ],
+    "S31": [
+      381,
+      638.4
+    ],
+    "S16": [
+      396,
+      638.4
+    ],
+    "S32": [
+      381,
+      650.6
+    ],
+    "S15": [
+      396,
+      650.6
+    ],
+    "S33": [
+      381,
+      662.8
+    ],
+    "S14": [
+      396,
+      662.8
+    ],
+    "S34": [
+      381,
+      675.0
+    ],
+    "S13": [
+      396,
+      675.0
+    ],
+    "S35": [
+      381,
+      687.2
+    ],
+    "S12": [
+      396,
+      687.2
+    ],
+    "S36": [
+      381,
+      727.0
+    ],
+    "S11": [
+      396,
+      727.0
+    ],
+    "S37": [
+      381,
+      739.2
+    ],
+    "S10": [
+      396,
+      739.2
+    ],
+    "S38": [
+      381,
+      751.4
+    ],
+    "S09": [
+      396,
+      751.4
+    ],
+    "S39": [
+      381,
+      763.6
+    ],
+    "S08": [
+      396,
+      763.6
+    ],
+    "S40": [
+      381,
+      775.8
+    ],
+    "S07": [
+      396,
+      775.8
+    ],
+    "S41": [
+      381,
+      788.0
+    ],
+    "S06": [
+      396,
+      788.0
+    ],
+    "S42": [
+      381,
+      800.2
+    ],
+    "S05": [
+      396,
+      800.2
+    ],
+    "S43": [
+      381,
+      812.4
+    ],
+    "S04": [
+      396,
+      812.4
+    ],
+    "S44": [
+      381,
+      824.6
+    ],
+    "S03": [
+      396,
+      824.6
+    ],
+    "S45": [
+      381,
+      836.8
+    ],
+    "S02": [
+      396,
+      836.8
+    ],
+    "S46": [
+      381,
+      849.0
+    ],
+    "S01": [
+      396,
+      849.0
+    ],
+    "R24": [
+      425,
+      553.0
+    ],
+    "R23": [
+      440,
+      553.0
+    ],
+    "R25": [
+      425,
+      565.2
+    ],
+    "R22": [
+      440,
+      565.2
+    ],
+    "R26": [
+      425,
+      577.4
+    ],
+    "R21": [
+      440,
+      577.4
+    ],
+    "R27": [
+      425,
+      589.6
+    ],
+    "R20": [
+      440,
+      589.6
+    ],
+    "R28": [
+      425,
+      601.8
+    ],
+    "R19": [
+      440,
+      601.8
+    ],
+    "R29": [
+      425,
+      614.0
+    ],
+    "R18": [
+      440,
+      614.0
+    ],
+    "R30": [
+      425,
+      626.2
+    ],
+    "R17": [
+      440,
+      626.2
+    ],
+    "R31": [
+      425,
+      638.4
+    ],
+    "R16": [
+      440,
+      638.4
+    ],
+    "R32": [
+      425,
+      650.6
+    ],
+    "R15": [
+      440,
+      650.6
+    ],
+    "R33": [
+      425,
+      662.8
+    ],
+    "R14": [
+      440,
+      662.8
+    ],
+    "R34": [
+      425,
+      675.0
+    ],
+    "R13": [
+      440,
+      675.0
+    ],
+    "R35": [
+      425,
+      687.2
+    ],
+    "R12": [
+      440,
+      687.2
+    ],
+    "R36": [
+      425,
+      727.0
+    ],
+    "R11": [
+      440,
+      727.0
+    ],
+    "R37": [
+      425,
+      739.2
+    ],
+    "R10": [
+      440,
+      739.2
+    ],
+    "R38": [
+      425,
+      751.4
+    ],
+    "R09": [
+      440,
+      751.4
+    ],
+    "R39": [
+      425,
+      763.6
+    ],
+    "R08": [
+      440,
+      763.6
+    ],
+    "R40": [
+      425,
+      775.8
+    ],
+    "R07": [
+      440,
+      775.8
+    ],
+    "R41": [
+      425,
+      788.0
+    ],
+    "R06": [
+      440,
+      788.0
+    ],
+    "R42": [
+      425,
+      800.2
+    ],
+    "R05": [
+      440,
+      800.2
+    ],
+    "R43": [
+      425,
+      812.4
+    ],
+    "R04": [
+      440,
+      812.4
+    ],
+    "R44": [
+      425,
+      824.6
+    ],
+    "R03": [
+      440,
+      824.6
+    ],
+    "R45": [
+      425,
+      836.8
+    ],
+    "R02": [
+      440,
+      836.8
+    ],
+    "R46": [
+      425,
+      849.0
+    ],
+    "R01": [
+      440,
+      849.0
+    ],
+    "Q24": [
+      469,
+      553.0
+    ],
+    "Q23": [
+      484,
+      553.0
+    ],
+    "Q25": [
+      469,
+      565.2
+    ],
+    "Q22": [
+      484,
+      565.2
+    ],
+    "Q26": [
+      469,
+      577.4
+    ],
+    "Q21": [
+      484,
+      577.4
+    ],
+    "Q27": [
+      469,
+      589.6
+    ],
+    "Q20": [
+      484,
+      589.6
+    ],
+    "Q28": [
+      469,
+      601.8
+    ],
+    "Q19": [
+      484,
+      601.8
+    ],
+    "Q29": [
+      469,
+      614.0
+    ],
+    "Q18": [
+      484,
+      614.0
+    ],
+    "Q30": [
+      469,
+      626.2
+    ],
+    "Q17": [
+      484,
+      626.2
+    ],
+    "Q31": [
+      469,
+      638.4
+    ],
+    "Q16": [
+      484,
+      638.4
+    ],
+    "Q32": [
+      469,
+      650.6
+    ],
+    "Q15": [
+      484,
+      650.6
+    ],
+    "Q33": [
+      469,
+      662.8
+    ],
+    "Q14": [
+      484,
+      662.8
+    ],
+    "Q34": [
+      469,
+      675.0
+    ],
+    "Q13": [
+      484,
+      675.0
+    ],
+    "Q35": [
+      469,
+      687.2
+    ],
+    "Q12": [
+      484,
+      687.2
+    ],
+    "Q36": [
+      469,
+      727.0
+    ],
+    "Q11": [
+      484,
+      727.0
+    ],
+    "Q37": [
+      469,
+      739.2
+    ],
+    "Q10": [
+      484,
+      739.2
+    ],
+    "Q38": [
+      469,
+      751.4
+    ],
+    "Q09": [
+      484,
+      751.4
+    ],
+    "Q39": [
+      469,
+      763.6
+    ],
+    "Q08": [
+      484,
+      763.6
+    ],
+    "Q40": [
+      469,
+      775.8
+    ],
+    "Q07": [
+      484,
+      775.8
+    ],
+    "Q41": [
+      469,
+      788.0
+    ],
+    "Q06": [
+      484,
+      788.0
+    ],
+    "Q42": [
+      469,
+      800.2
+    ],
+    "Q05": [
+      484,
+      800.2
+    ],
+    "Q43": [
+      469,
+      812.4
+    ],
+    "Q04": [
+      484,
+      812.4
+    ],
+    "Q44": [
+      469,
+      824.6
+    ],
+    "Q03": [
+      484,
+      824.6
+    ],
+    "Q45": [
+      469,
+      836.8
+    ],
+    "Q02": [
+      484,
+      836.8
+    ],
+    "Q46": [
+      469,
+      849.0
+    ],
+    "Q01": [
+      484,
+      849.0
+    ],
+    "P13": [
+      527,
+      553.0
+    ],
+    "P12": [
+      542,
+      553.0
+    ],
+    "P14": [
+      527,
+      565.2
+    ],
+    "P11": [
+      542,
+      565.2
+    ],
+    "P15": [
+      527,
+      577.4
+    ],
+    "P10": [
+      542,
+      577.4
+    ],
+    "P16": [
+      527,
+      589.6
+    ],
+    "P09": [
+      542,
+      589.6
+    ],
+    "P17": [
+      527,
+      601.8
+    ],
+    "P08": [
+      542,
+      601.8
+    ],
+    "P18": [
+      527,
+      614.0
+    ],
+    "P07": [
+      542,
+      614.0
+    ],
+    "P19": [
+      527,
+      626.2
+    ],
+    "P06": [
+      542,
+      626.2
+    ],
+    "P20": [
+      527,
+      638.4
+    ],
+    "P05": [
+      542,
+      638.4
+    ],
+    "P21": [
+      527,
+      650.6
+    ],
+    "P04": [
+      542,
+      650.6
+    ],
+    "P22": [
+      527,
+      662.8
+    ],
+    "P03": [
+      542,
+      662.8
+    ],
+    "P23": [
+      527,
+      675.0
+    ],
+    "P02": [
+      542,
+      675.0
+    ],
+    "P24": [
+      527,
+      687.2
+    ],
+    "P01": [
+      542,
+      687.2
+    ],
+    "O13": [
+      569,
+      553.0
+    ],
+    "O12": [
+      584,
+      553.0
+    ],
+    "O14": [
+      569,
+      565.2
+    ],
+    "O11": [
+      584,
+      565.2
+    ],
+    "O15": [
+      569,
+      577.4
+    ],
+    "O10": [
+      584,
+      577.4
+    ],
+    "O16": [
+      569,
+      589.6
+    ],
+    "O09": [
+      584,
+      589.6
+    ],
+    "O17": [
+      569,
+      601.8
+    ],
+    "O08": [
+      584,
+      601.8
+    ],
+    "O18": [
+      569,
+      614.0
+    ],
+    "O07": [
+      584,
+      614.0
+    ],
+    "O19": [
+      569,
+      626.2
+    ],
+    "O06": [
+      584,
+      626.2
+    ],
+    "O20": [
+      569,
+      638.4
+    ],
+    "O05": [
+      584,
+      638.4
+    ],
+    "O21": [
+      569,
+      650.6
+    ],
+    "O04": [
+      584,
+      650.6
+    ],
+    "O22": [
+      569,
+      662.8
+    ],
+    "O03": [
+      584,
+      662.8
+    ],
+    "O23": [
+      569,
+      675.0
+    ],
+    "O02": [
+      584,
+      675.0
+    ],
+    "O24": [
+      569,
+      687.2
+    ],
+    "O01": [
+      584,
+      687.2
+    ],
+    "N07": [
+      612,
+      553.0
+    ],
+    "N06": [
+      627,
+      553.0
+    ],
+    "N08": [
+      612,
+      565.2
+    ],
+    "N05": [
+      627,
+      565.2
+    ],
+    "N09": [
+      612,
+      577.4
+    ],
+    "N04": [
+      627,
+      577.4
+    ],
+    "N10": [
+      612,
+      589.6
+    ],
+    "N03": [
+      627,
+      589.6
+    ],
+    "N11": [
+      612,
+      601.8
+    ],
+    "N02": [
+      627,
+      601.8
+    ],
+    "N12": [
+      612,
+      614.0
+    ],
+    "N01": [
+      627,
+      614.0
+    ]
+  },
+  "meta": {
+    "version": "0.2",
+    "date": "2026-12-18",
+    "directory_total": 10345,
+    "east7_total": 1816,
+    "east7_A_total": 54,
+    "geometry": "官方 C109Map_all_B4.pdf p2 手工描点，桌号中心示意，不区分 a/b",
+    "source": "https://comicmarket-labo.com/c109/day1/east7-a/"
+  }
+}
