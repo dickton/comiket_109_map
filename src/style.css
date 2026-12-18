@@ -45,6 +45,11 @@ dialog label,dialog textarea,dialog select{display:block;width:100%;margin:8px 0
 .byline,.cardNote{font-size:14px;color:#475569;margin:3px 0}
 .badges:not(:empty){margin:7px 0}
 .badge{font-size:13px;font-weight:600;line-height:1.45;padding:3px 9px;border-radius:14px;overflow-wrap:anywhere}
+.itemBar{margin-top:8px}
+.itemBar select{flex:1;min-width:0}
+.itemLabel{font-size:13px;color:#52647a}
+.catalogTag{color:#84410b;background:#ffedd9}
+.plannedTag{color:#106139;background:#dbf5e5}
 .ipTag{color:#174c9a;background:#e2eeff}
 .labTag{background:#d9f5f2;color:#106259}
 .roleTag{color:#7033a8;background:#f2e7ff}

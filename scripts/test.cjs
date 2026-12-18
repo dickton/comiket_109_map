@@ -48,6 +48,23 @@ eval(
   html.split("<script>")[1].split("</script>")[0] +
     `
 assert.equal(rows.length,10345)
+for(const [kind,n] of [["漫画",1917],["小说",676],["插画集",2173],["planned",6],["unknown",2302]]){
+  $("itemKind").value=kind
+  $("itemKind").onchange()
+  assert.equal(rows.filter(visible).length,n,kind)
+}
+$("itemKind").value="小说"
+$("itemKind").onchange()
+review("baCore")
+assert.ok(rows.filter(visible).length>0)
+assert.ok(rows.filter(visible).every(r=>r.genre==="ba" && r.catalogItems.includes("小说")))
+$("clear").onclick()
+assert.equal(itemKind,"")
+$("lab").checked=false;$("lab").onchange()
+assert.ok(searchText(built.get("東T10a")).includes("小説"))
+assert.ok(itemTags(built.get("東ソ33b")).includes("周边"))
+assert.deepEqual(itemTags(built.get("東T35a")),[])
+assert.ok(!itemTags(built.get("東T39a")).includes("漫画"))
 assert.equal(rows.filter(r=>r.x).length,8800)
 const hex=built.get("東T35a")
 assert.equal(hex.x,"InfmRJ")

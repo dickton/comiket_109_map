@@ -23,6 +23,70 @@ function sourceLabel(url) {
 function badge(label, kind = "ipTag") {
   return make("span", label, "badge " + kind);
 }
+const bookKinds = ["漫画", "小说", "插画集", "合同志"];
+const goodsKinds = [
+  "挂画",
+  "亚克力立牌",
+  "亚克力挂件",
+  "徽章",
+  "贴纸",
+  "明信片",
+  "海报",
+  "文件夹",
+  "抱枕套",
+  "服饰",
+  "鼠标垫",
+  "毛绒玩偶",
+];
+const itemAliases = {
+  小说: "小説 novel",
+  漫画: "マンガ まんが manga",
+  插画集: "画集 插画本 イラスト集 イラスト本",
+  同人志: "同人誌",
+  周边: "グッズ",
+  亚克力立牌: "アクスタ アクリルスタンド",
+  亚克力挂件: "アクキー 钥匙扣",
+  徽章: "吧唧 缶バッジ",
+  毛绒玩偶: "玩偶 ぬいぐるみ",
+  挂画: "挂轴 タペストリー",
+  赠品: "无料 ノベルティ",
+  合同志: "合同誌",
+};
+const itemCache = new WeakMap();
+function itemTags(r) {
+  if (itemCache.has(r)) return itemCache.get(r);
+  const result = new Set([
+    ...(r.plannedItems ?? []),
+    ...(r.catalogItems ?? []),
+  ]);
+  if (bookKinds.some((x) => result.has(x))) result.add("同人志");
+  if (goodsKinds.some((x) => result.has(x))) result.add("周边");
+  const list = [...result];
+  itemCache.set(r, list);
+  return list;
+}
+function showItems(e, r) {
+  const planned = r.plannedItems ?? [];
+  const inferred = (r.catalogItems ?? []).filter((t) => !planned.includes(t));
+  for (const [label, kinds, cls] of [
+    ["本届预告", planned, "plannedTag"],
+    ["图录推测", inferred, "catalogTag"],
+  ]) {
+    const visible = kinds.filter(
+      (t) =>
+        !(
+          t === "同人志" &&
+          bookKinds.some((k) => kinds.includes(k) || planned.includes(k))
+        ),
+    );
+    if (!visible.length) continue;
+    const group = make("div", null, "badges itemBadges");
+    group.append(make("span", label, "itemLabel"));
+    for (const t of visible)
+      group.append(badge(t === "同人志" ? "同人志 · 未细分" : t, cls));
+    e.append(group);
+  }
+}
 function renderCircle(e, r, f) {
   e.append(
     f,
@@ -47,6 +111,7 @@ function renderCircle(e, r, f) {
     group.append(badge("历史 · " + name(id), "hintTag"));
   if (r.clue_ip) group.append(badge("待核 · " + name(r.clue_ip), "hintTag"));
   e.append(group);
+  showItems(e, r);
   if (
     r.status &&
     !["目录作品 / 系列分类", "仅登记大类", "IP 待核验"].includes(r.status)
@@ -70,7 +135,14 @@ function renderCircle(e, r, f) {
     if (!url || !publicLink(url) || seen.has(url)) continue;
     seen.add(url);
     links.append(
-      externalLink(url, (prefix ? prefix + " · " : "") + sourceLabel(url)),
+      externalLink(
+        url === r.directory &&
+          r.catalogItems?.length &&
+          new URL(url).hostname === "comicmarket-labo.com"
+          ? url + "#items"
+          : url,
+        (prefix ? prefix + " · " : "") + sourceLabel(url),
+      ),
     );
   }
   e.append(links);

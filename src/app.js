@@ -97,6 +97,7 @@ function searchText(r) {
           r.author,
           r.x ? "@" + r.x : "",
           ...(r.characters ?? []),
+          ...itemTags(r).flatMap((t) => [t, itemAliases[t] ?? ""]),
           r.event_ip ? r.status : "",
           ...tags(r).flatMap((t) =>
             t === "gfl2" ? [...D.ips.gfl, ...D.ips.gfl2] : (D.ips[t] ?? [t]),
@@ -173,7 +174,22 @@ function queryMatches(r) {
     return tags(r).some((t) => expand(id).includes(t));
   return !query || searchText(r).includes(query);
 }
+const itemLabels = {
+  同人志: "同人志（全部）",
+  周边: "周边（全部）",
+  planned: "有本届预告品类",
+  unknown: "品类未知",
+};
+let itemKind = "";
+function itemMatches(r) {
+  if (!itemKind) return true;
+  if (itemKind === "unknown")
+    return !r.catalogItems?.length && !r.plannedItems?.length;
+  if (itemKind === "planned") return !!r.plannedItems?.length;
+  return itemTags(r).includes(itemKind);
+}
 const matches = (r) =>
+  itemMatches(r) &&
   (!onlyMarks || marks.has(r.space)) &&
   (!focusKey || reviewFilters[focusKey][2](r)) &&
   queryMatches(r) &&
@@ -596,6 +612,7 @@ function map() {
           : typ === "all"
             ? "#dce9f6"
             : "#e9edf3";
+    if (itemKind && !n) fill = "#e9edf3";
     let g = svgEl("g", {
       class: "block",
       tabindex: 0,
@@ -717,6 +734,7 @@ function list() {
   }
 }
 function render() {
+  itemKind = $("itemKind").value;
   page = 0;
   query = norm($("q").value)
     .replace(/^([东東西南]?[a-zぁ-んァ-ン])[-ー](?=\d)/, "$1")
@@ -737,6 +755,7 @@ function render() {
   }
   $("jumpList").textContent = "摊位 · " + rows.filter(visible).length;
   $("summary").textContent =
+    (itemKind ? "品类 · " + (itemLabels[itemKind] ?? itemKind) + " · " : "") +
     `${focusKey ? reviewFilters[focusKey][0] : selected.size + " 个筛选"} · ${rows.filter(visible).length} 条已收录匹配`;
   const totals = {};
   for (const r of rows)
@@ -800,6 +819,7 @@ $("zoomreset").onclick = fitView;
 if (typeof window !== "undefined") enablePan();
 $("clear").onclick = () => {
   focusKey = "";
+  $("itemKind").value = "";
   $("q").value = "";
   $("ipsearch").value = "";
   onlyFav = false;
@@ -854,6 +874,12 @@ $("file").onchange = async () => {
         !labels[r.hall] ||
         typeof r.name !== "string" ||
         typeof r.space !== "string" ||
+        ["plannedItems", "catalogItems"].some(
+          (k) =>
+            k in r &&
+            (!Array.isArray(r[k]) ||
+              r[k].some((t) => !D.itemKinds.includes(t))),
+        ) ||
         !Array.isArray(r.ips) ||
         !r.ips.every((x) => typeof x === "string") ||
         !D.blocks.some((b) => inBlock(r, b))
@@ -882,6 +908,23 @@ $("file").onchange = async () => {
     $("file").value = "";
   }
 };
+for (const k of [
+  "漫画",
+  "小说",
+  "插画集",
+  "同人志",
+  "周边",
+  ...D.itemKinds.filter(
+    (k) => !["漫画", "小说", "插画集", "同人志", "周边"].includes(k),
+  ),
+  "planned",
+  "unknown",
+]) {
+  const option = make("option", itemLabels[k] ?? k);
+  option.value = k;
+  $("itemKind").append(option);
+}
+$("itemKind").onchange = render;
 setupLayers();
 if (typeof window !== "undefined") {
   $("filters").open = !window.matchMedia("(max-width:760px)").matches;

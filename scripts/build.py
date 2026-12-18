@@ -63,15 +63,27 @@ def enrich(data):
         return json.loads(DATA.with_name(key + ".json").read_text("utf-8"))
 
     accounts, characters = read("accounts"), read("characters")
+    items = read("items")
+    data["itemKinds"] = items["categories"]
+    for source in ("catalog", "announced"):
+        for key, kinds in items[source].items():
+            if not isinstance(kinds, list) or not kinds or not set(kinds) <= set(data["itemKinds"]):
+                raise ValueError(f"Invalid item types for {key}")
     for row in data["rows"]:
         match = re.search(r"/circle/(\d+)/", row["directory"])
+        if match and match[1] in items["catalog"]:
+            row["catalogItems"] = items["catalog"].pop(match[1])
+        if row["space"] in items["announced"]:
+            if not row.get("event_ip"):
+                raise ValueError(f"Missing announcement for {row['space']}")
+            row["plannedItems"] = items["announced"].pop(row["space"])
         if match and match[1] in accounts:
             row["x"] = accounts.pop(match[1])
             if not re.fullmatch(r"[A-Za-z0-9_]{1,15}", row["x"]):
                 raise ValueError(row["space"])
         if row["space"] in characters:
             row["characters"] = characters.pop(row["space"])
-    if accounts or characters:
+    if accounts or characters or items["catalog"] or items["announced"]:
         raise ValueError("Unmatched circle metadata")
 
     booths = data["exhibitors"] = read("exhibitors")
