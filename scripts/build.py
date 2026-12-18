@@ -58,16 +58,50 @@ def public_layers(data, folder=ROOT / "layers"):
         layers.append(layer)
     return layers
 
+def enrich(data):
+    def read(key):
+        return json.loads(DATA.with_name(key + ".json").read_text("utf-8"))
+
+    accounts, characters = read("accounts"), read("characters")
+    for row in data["rows"]:
+        match = re.search(r"/circle/(\d+)/", row["directory"])
+        if match and match[1] in accounts:
+            row["x"] = accounts.pop(match[1])
+            if not re.fullmatch(r"[A-Za-z0-9_]{1,15}", row["x"]):
+                raise ValueError(row["space"])
+        if row["space"] in characters:
+            row["characters"] = characters.pop(row["space"])
+    if accounts or characters:
+        raise ValueError("Unmatched circle metadata")
+
+    booths = data["exhibitors"] = read("exhibitors")
+    if len({b["no"] for b in booths}) != len(booths):
+        raise ValueError("Duplicate exhibitor number")
+    for i, b in enumerate(booths):
+        x, y, w, h = b["box"]
+        if (b["area"] not in ("west", "south") or min(x,y)<0 or min(w,h)<=0
+                or not 16 <= b["page"] <= 37 or not re.fullmatch(r"\d{3,4}", b["no"])
+                or ("url" in b and not re.fullmatch(r"https://[^@\s]+", b["url"]))
+                or ("x" in b and not re.fullmatch(r"\w{1,15}", b["x"], re.ASCII))):
+            raise ValueError(b["no"])
+        for other in booths[:i]:
+            a, c, width, height = other["box"]
+            if (other["area"] == b["area"] and x < a+width and a < x+w
+                    and y < c+height and c < y+h):
+                raise ValueError(f"Overlapping booths {other['no']} and {b['no']}")
+
+
 def main():
     data = json.loads(DATA.read_text(encoding="utf-8"))
     validate(data)
+    enrich(data)
     data["layers"]=public_layers(data)
     template = (ROOT / "src" / "index.template.html").read_text(encoding="utf-8")
     # Escaping '<' prevents data strings from closing the JSON script element.
     replacements = {
         "<!-- STYLE -->": (ROOT / "src" / "style.css").read_text(encoding="utf-8").strip(),
         "<!-- DATA -->": json.dumps(data, ensure_ascii=False, separators=(",", ":")).replace("<", "\\u003c"),
-        "<!-- APP -->": "\n".join((ROOT / "src" / f).read_text(encoding="utf-8-sig").strip() for f in ("view.js", "layers.js", "app.js")),
+        "<!-- APP -->": "\n".join((ROOT / "src" / f).read_text(encoding="utf-8-sig").strip() for f in ("view.js", "layers.js", "cards.js", "company.js", "app.js")),
     }
     for marker, value in replacements.items():
         if template.count(marker) != 1:

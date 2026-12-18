@@ -95,6 +95,8 @@ function searchText(r) {
           r.space,
           r.name,
           r.author,
+          r.x ? "@" + r.x : "",
+          ...(r.characters ?? []),
           r.event_ip ? r.status : "",
           ...tags(r).flatMap((t) =>
             t === "gfl2" ? [...D.ips.gfl, ...D.ips.gfl2] : (D.ips[t] ?? [t]),
@@ -694,59 +696,7 @@ function list() {
       save("c109fav-v1", [...fav]);
       render();
     };
-    e.append(
-      f,
-      make("div", r.space + " · " + labels[r.hall], "space"),
-      make("strong", r.name),
-      make(
-        "div",
-        [r.author, r.genre && !r.ips.includes(r.genre) ? name(r.genre) : ""]
-          .filter(Boolean)
-          .join(" · "),
-        "sub",
-      ),
-      make(
-        "div",
-        (r.ips.map(name).join(" / ") ||
-          (knownIP(r) ? "见原作标签" : "IP 待核验")) +
-          " · " +
-          (r.status ?? "导入") +
-          (r.candidate_ips?.length
-            ? " · 历史线索：" + r.candidate_ips.map(name).join("/")
-            : ""),
-        "sub",
-      ),
-    );
-    if ($("lab").checked && r.lab_ips?.length) {
-      let more = r.lab_ips.filter((t) => !r.ips.includes(t));
-      if (more.length)
-        e.append(
-          make(
-            "div",
-            "コミケラボ 原作 · " + more.map(name).join(" / "),
-            "labtag",
-          ),
-        );
-    }
-    if (r.clue_ip) {
-      e.append(
-        make("div", "待核 · " + name(r.clue_ip) + " · " + r.clue_note, "sub"),
-      );
-      if (publicLink(r.clue_url)) {
-        const link = make("a", "查看线索");
-        link.href = r.clue_url;
-        link.target = "_blank";
-        link.rel = "noopener noreferrer";
-        e.append(link);
-      }
-    }
-    if (r.check_url && publicLink(r.check_url)) {
-      const check = make("a", r.check_label + " · ");
-      check.href = r.check_url;
-      check.target = "_blank";
-      check.rel = "noopener noreferrer";
-      e.append(check);
-    }
+    renderCircle(e, r, f);
     let locate = make("button", "地图定位");
     locate.style.float = "none";
     locate.style.margin = "5px 8px 0 0";
@@ -762,20 +712,6 @@ function list() {
       $("map").scrollIntoView({ block: "center", behavior: "smooth" });
     };
     e.append(locate);
-    let a = make("a", "来源 / 详情");
-    if (publicLink(r.source)) {
-      a.href = r.source;
-      a.target = "_blank";
-      a.rel = "noopener noreferrer";
-      e.append(a);
-    }
-    if (r.directory && r.directory !== r.source && publicLink(r.directory)) {
-      let link = make("a", " · 目录");
-      link.href = r.directory;
-      link.target = "_blank";
-      link.rel = "noopener noreferrer";
-      e.append(link);
-    }
     addMarkControls(e, r);
     $("list").append(e);
   }
@@ -958,3 +894,5 @@ if (typeof window !== "undefined") {
 }
 recount();
 render();
+
+if (typeof window !== "undefined") initCompanies();

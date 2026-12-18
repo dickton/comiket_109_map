@@ -86,8 +86,10 @@ function applyZoom() {
   paintView();
 }
 function enablePan() {
-  const m = $("map"),
-    pressed = new Map();
+  bindPan($("map"), () => camera, () => zoom, viewport, paintView, zoomAt);
+}
+function bindPan(m, readCamera, readZoom, viewport, paintView, zoomAt) {
+  const pressed = new Map();
   let dragged = false,
     base;
   function snapshot() {
@@ -116,11 +118,11 @@ function enablePan() {
     dragged = true;
     m.classList.add("dragging");
     const { scale } = viewport();
-    camera.cx -= dx / scale;
-    camera.cy -= dy / scale;
+    readCamera().cx -= dx / scale;
+    readCamera().cy -= dy / scale;
     if (pressed.size === 2 && base.d > 1) {
       const rect = m.getBoundingClientRect();
-      zoomAt((zoom * now.d) / base.d, now.x - rect.left, now.y - rect.top);
+      zoomAt((readZoom() * now.d) / base.d, now.x - rect.left, now.y - rect.top);
     } else paintView();
     base = now;
   });
@@ -148,7 +150,7 @@ function enablePan() {
       e.preventDefault();
       const r = m.getBoundingClientRect();
       zoomAt(
-        zoom *
+        readZoom() *
           Math.exp(
             -clamp(e.deltaY * (e.deltaMode ? 16 : 1), -180, 180) * 0.0026,
           ),
@@ -167,12 +169,12 @@ function enablePan() {
     }[e.key];
     if (direction) {
       e.preventDefault();
-      camera.cx += (direction[0] * 60) / viewport().scale;
-      camera.cy += (direction[1] * 60) / viewport().scale;
+      readCamera().cx += (direction[0] * 60) / viewport().scale;
+      readCamera().cy += (direction[1] * 60) / viewport().scale;
       paintView();
     }
   });
   new ResizeObserver(() => {
-    if (camera) paintView();
+    if (readCamera()) paintView();
   }).observe(m);
 }

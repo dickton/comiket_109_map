@@ -1,0 +1,2190 @@
+[
+  {
+    "no": "111",
+    "name": "Easiverse",
+    "area": "south",
+    "box": [
+      0,
+      16,
+      1,
+      1
+    ],
+    "page": 16,
+    "tags": [
+      "虚拟歌手"
+    ],
+    "url": "https://www.easiverse.club"
+  },
+  {
+    "no": "112",
+    "name": "トロンプルイユ なりたいあの子になれるコスプレレンズ",
+    "area": "south",
+    "box": [
+      0,
+      17,
+      1,
+      1
+    ],
+    "page": 16,
+    "tags": [
+      "Cosplay",
+      "美瞳"
+    ],
+    "url": "https://lens-grandprix.co.jp/c/brand/trompe-loeil"
+  },
+  {
+    "no": "121",
+    "name": "ぞんびーず",
+    "area": "south",
+    "box": [
+      3,
+      17,
+      1,
+      1
+    ],
+    "page": 16,
+    "tags": [
+      "玩偶"
+    ],
+    "url": "https://zonbies.jp/"
+  },
+  {
+    "no": "122",
+    "name": "日本ファルコム創立45周年展 supported by BBSHOP",
+    "area": "south",
+    "box": [
+      3,
+      16,
+      1,
+      1
+    ],
+    "page": 16,
+    "tags": [
+      "Falcom"
+    ],
+    "url": "https://www.geestore.com/event/gallery/falcom45th/"
+  },
+  {
+    "no": "911",
+    "name": "サクラフルーツパレット",
+    "area": "south",
+    "box": [
+      1,
+      18.3,
+      1,
+      1
+    ],
+    "page": 16,
+    "tags": [
+      "果干"
+    ],
+    "url": "https://sakura-fruitpalette.com/about/"
+  },
+  {
+    "no": "912",
+    "name": "創作菓子工房 Sayabo",
+    "area": "south",
+    "box": [
+      2,
+      18.3,
+      1,
+      1
+    ],
+    "page": 16,
+    "tags": [
+      "烘焙",
+      "太妃糖"
+    ],
+    "url": "https://base.sayabo.com/"
+  },
+  {
+    "no": "913",
+    "name": "しあわせの珈琲・紅茶TEE HAUS MOZART",
+    "area": "south",
+    "box": [
+      3,
+      18.3,
+      1,
+      1
+    ],
+    "page": 17,
+    "tags": [
+      "咖啡",
+      "红茶",
+      "甜点"
+    ],
+    "url": "https://teehausmozart.shop"
+  },
+  {
+    "no": "1111",
+    "name": "Yostar",
+    "area": "west",
+    "box": [
+      0,
+      19,
+      4,
+      2
+    ],
+    "page": 17,
+    "tags": [
+      "碧蓝档案",
+      "碧蓝航线",
+      "雀魂",
+      "星塔旅人",
+      "蓝色星原",
+      "BA",
+      "Yostar",
+      "物贩",
+      "赠品"
+    ],
+    "url": "https://c109.yostar.co.jp"
+  },
+  {
+    "no": "1121",
+    "name": "ネクストン",
+    "area": "west",
+    "box": [
+      0,
+      16,
+      1,
+      1
+    ],
+    "page": 17,
+    "tags": [
+      "抱枕套",
+      "TCG",
+      "亚克力"
+    ],
+    "url": "https://nexton-net.jp/index2.html"
+  },
+  {
+    "no": "1122",
+    "name": "藤商事",
+    "area": "west",
+    "box": [
+      0,
+      15,
+      1,
+      1
+    ],
+    "page": 17,
+    "tags": [
+      "战国恋姬",
+      "18+"
+    ],
+    "url": "https://www.fujimarukun.co.jp/"
+  },
+  {
+    "no": "1123",
+    "name": "ケロQ&枕",
+    "area": "west",
+    "box": [
+      1,
+      15,
+      1,
+      1
+    ],
+    "page": 17,
+    "tags": [
+      "素晴らしき日々",
+      "サクラノ詩"
+    ],
+    "url": "https://www.keromakura.net/event/comiket/c109/"
+  },
+  {
+    "no": "1124",
+    "name": "TOYPLA",
+    "area": "west",
+    "box": [
+      1,
+      16,
+      1,
+      1
+    ],
+    "page": 17,
+    "tags": [
+      "毛毯",
+      "桌垫"
+    ],
+    "url": "https://www.toypla.com"
+  },
+  {
+    "no": "1131",
+    "name": "スーパーリアル麻雀 Venus Returns",
+    "area": "west",
+    "box": [
+      0,
+      11,
+      1,
+      1
+    ],
+    "page": 18,
+    "tags": [
+      "麻将",
+      "VR体验",
+      "物贩"
+    ],
+    "url": "https://store.steampowered.com/app/3718190",
+    "x": "srm_vrjp"
+  },
+  {
+    "no": "1132",
+    "name": "対魔忍",
+    "area": "west",
+    "box": [
+      0,
+      10,
+      1,
+      1
+    ],
+    "page": 18,
+    "tags": [
+      "对魔忍"
+    ],
+    "url": "https://www.lilith-soft.com/event/c109lilith"
+  },
+  {
+    "no": "1133",
+    "name": "DLsite",
+    "area": "west",
+    "box": [
+      1,
+      10,
+      1,
+      1
+    ],
+    "page": 18,
+    "tags": [
+      "ASMR"
+    ],
+    "url": "https://www.eisys.co.jp/"
+  },
+  {
+    "no": "1134",
+    "name": "アリスソフト",
+    "area": "west",
+    "box": [
+      1,
+      11,
+      1,
+      1
+    ],
+    "page": 18,
+    "tags": [
+      "超昂大战"
+    ],
+    "url": "https://www.alicesoft.com/"
+  },
+  {
+    "no": "1141",
+    "name": "KADOKAWA",
+    "area": "west",
+    "box": [
+      0,
+      7,
+      2,
+      2
+    ],
+    "page": 18,
+    "tags": [
+      "无职转生",
+      "LoveLive!",
+      "萌王"
+    ],
+    "url": "https://promo.kadokawa.co.jp/comiket/"
+  },
+  {
+    "no": "1151",
+    "name": "GRYPHLINE",
+    "area": "west",
+    "box": [
+      0,
+      4,
+      2,
+      2
+    ],
+    "page": 18,
+    "tags": [
+      "明日方舟",
+      "终末地",
+      "Endfield",
+      "物贩",
+      "赠品",
+      "Cosplay"
+    ],
+    "url": "https://endfield.gryphline.com/ja-jp",
+    "x": "AKEndfieldJP"
+  },
+  {
+    "no": "1161",
+    "name": "戦姫絶唱シンフォギア",
+    "area": "west",
+    "box": [
+      0,
+      1,
+      1,
+      1
+    ],
+    "page": 19,
+    "tags": [
+      "战姬绝唱"
+    ],
+    "url": "https://symphogear-next.com/"
+  },
+  {
+    "no": "1162",
+    "name": "ムービック",
+    "area": "west",
+    "box": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "page": 19,
+    "tags": [
+      "动漫周边"
+    ],
+    "url": "https://www.movic.jp/shop/default.aspx"
+  },
+  {
+    "no": "1171",
+    "name": "TYPE-MOON",
+    "area": "west",
+    "box": [
+      3,
+      1,
+      1,
+      1
+    ],
+    "page": 19,
+    "tags": [
+      "TYPE-MOON"
+    ],
+    "url": "https://typemoon.com/"
+  },
+  {
+    "no": "1172",
+    "name": "Aiming チームキャラバン",
+    "area": "west",
+    "box": [
+      4,
+      1,
+      1,
+      1
+    ],
+    "page": 19,
+    "tags": [
+      "カゲマス",
+      "ウィンヒロ",
+      "物贩"
+    ],
+    "url": "https://recruit.aiming-inc.com/team-caravan/events/comiket/"
+  },
+  {
+    "no": "1173",
+    "name": "Pアニメストア",
+    "area": "west",
+    "box": [
+      4,
+      2,
+      1,
+      1
+    ],
+    "page": 19,
+    "tags": [
+      "药屋少女的呢喃",
+      "桃源暗鬼",
+      "超辉夜姬",
+      "鬼灭之刃",
+      "日本三国"
+    ],
+    "url": "https://www.p-animestore.com/"
+  },
+  {
+    "no": "1174",
+    "name": "ツインエンジン",
+    "area": "west",
+    "box": [
+      3,
+      2,
+      1,
+      1
+    ],
+    "page": 19,
+    "tags": [
+      "动漫周边"
+    ],
+    "url": "https://twinengine.jp/"
+  },
+  {
+    "no": "1221",
+    "name": "神姫PROJECT",
+    "area": "west",
+    "box": [
+      3,
+      15,
+      1,
+      3
+    ],
+    "page": 20,
+    "tags": [
+      "神姬PROJECT",
+      "赠品"
+    ],
+    "url": "https://kamihime.net/"
+  },
+  {
+    "no": "1222",
+    "name": "とらのあな＆Fantia／ツクルノモリ",
+    "area": "west",
+    "box": [
+      3,
+      14,
+      2,
+      1
+    ],
+    "page": 20,
+    "tags": [
+      "虎之穴",
+      "Fantia"
+    ],
+    "url": "https://fantia.jp/"
+  },
+  {
+    "no": "1223",
+    "name": "カプセルトイ in ゲーマーズ出張店",
+    "area": "west",
+    "box": [
+      4,
+      15,
+      1,
+      1
+    ],
+    "page": 20,
+    "tags": [
+      "扭蛋"
+    ],
+    "url": "https://www.gamers.co.jp/"
+  },
+  {
+    "no": "1224",
+    "name": "フロンティアワン×ルネソフト",
+    "area": "west",
+    "box": [
+      4,
+      16,
+      1,
+      1
+    ],
+    "page": 20,
+    "tags": [
+      "抱枕套"
+    ],
+    "url": "https://frontier-one.jp"
+  },
+  {
+    "no": "1225",
+    "name": "きゃべつそふと",
+    "area": "west",
+    "box": [
+      4,
+      17,
+      1,
+      1
+    ],
+    "page": 20,
+    "tags": [
+      "物贩"
+    ],
+    "url": "https://cabbage-soft.com/"
+  },
+  {
+    "no": "1226",
+    "name": "まどそふと",
+    "area": "west",
+    "box": [
+      4,
+      18,
+      1,
+      1
+    ],
+    "page": 20,
+    "tags": [
+      "物贩"
+    ],
+    "url": "https://madosoft.net/"
+  },
+  {
+    "no": "1231",
+    "name": "メロンブックス",
+    "area": "west",
+    "box": [
+      3,
+      12,
+      1,
+      2
+    ],
+    "page": 21,
+    "tags": [
+      "Melonbooks"
+    ],
+    "url": "https://www.melonbooks.co.jp/"
+  },
+  {
+    "no": "1232",
+    "name": "FANZA同人",
+    "area": "west",
+    "box": [
+      3,
+      10,
+      1,
+      2
+    ],
+    "page": 21,
+    "tags": [
+      "同人"
+    ],
+    "url": "https://www.dmm.co.jp/dc/doujin/feature/comiket/index_html/=/ch_navi=none/"
+  },
+  {
+    "no": "1233",
+    "name": "FAVORITE",
+    "area": "west",
+    "box": [
+      4,
+      10,
+      1,
+      1
+    ],
+    "page": 21,
+    "tags": [
+      "五彩斑斓的世界",
+      "いろとりどりのセカイ"
+    ],
+    "url": "https://www.favo-soft.jp/"
+  },
+  {
+    "no": "1234",
+    "name": "ωstar",
+    "area": "west",
+    "box": [
+      4,
+      11,
+      1,
+      1
+    ],
+    "page": 21,
+    "tags": [
+      "美少女万华镜"
+    ],
+    "url": "https://www.omega-star.jp/"
+  },
+  {
+    "no": "1235",
+    "name": "Wild Life",
+    "area": "west",
+    "box": [
+      4,
+      12,
+      1,
+      1
+    ],
+    "page": 21,
+    "tags": [
+      "Wild Life"
+    ],
+    "url": "https://wildlifegame.jp",
+    "x": "WildLifeGameJP"
+  },
+  {
+    "no": "1236",
+    "name": "ダイキ工業",
+    "area": "west",
+    "box": [
+      4,
+      13,
+      1,
+      1
+    ],
+    "page": 21,
+    "tags": [
+      "手办",
+      "展示",
+      "物贩"
+    ],
+    "url": "https://daikikougyou.com/",
+    "x": "DAIKIkougyou"
+  },
+  {
+    "no": "1241",
+    "name": "ドールズフロントライン2:エクシリウム/HAOPLAY",
+    "area": "west",
+    "box": [
+      3,
+      7,
+      2,
+      2
+    ],
+    "page": 22,
+    "tags": [
+      "少女前线2",
+      "追放",
+      "GFL2",
+      "HAOPLAY",
+      "玩偶",
+      "物贩",
+      "赠品",
+      "Cosplay"
+    ],
+    "url": "https://gf2.haoplay.com/jp/"
+  },
+  {
+    "no": "1242",
+    "name": "ガールズフロントライン:ブルーコブナント",
+    "area": "west",
+    "box": [
+      3,
+      5.8,
+      2,
+      1
+    ],
+    "page": 22,
+    "tags": [
+      "少女前线",
+      "GFL",
+      "Blue Covenant",
+      "展示",
+      "赠品"
+    ]
+  },
+  {
+    "no": "1271",
+    "name": "ビジュアルアーツ",
+    "area": "west",
+    "box": [
+      3,
+      3.5,
+      1.5,
+      1
+    ],
+    "page": 22,
+    "tags": [
+      "Key",
+      "Summer Pockets",
+      "anemoi"
+    ],
+    "url": "https://visual-arts.jp/"
+  },
+  {
+    "no": "1272",
+    "name": "ぬいぐるみメーカー Gift＆あみあみ",
+    "area": "west",
+    "box": [
+      3,
+      4.5,
+      2,
+      1
+    ],
+    "page": 22,
+    "tags": [
+      "Gift",
+      "amiami",
+      "玩偶"
+    ],
+    "url": "https://www.gift-gift.jp/"
+  },
+  {
+    "no": "1321",
+    "name": "アニまるっ！／TBSグロウディア",
+    "area": "west",
+    "box": [
+      6,
+      1,
+      1,
+      1
+    ],
+    "page": 22,
+    "tags": [
+      "春物",
+      "魔法少女奈叶"
+    ],
+    "url": "https://animaru.jp/anmr/shop"
+  },
+  {
+    "no": "1322",
+    "name": "アクアプラス",
+    "area": "west",
+    "box": [
+      7,
+      1,
+      1,
+      1
+    ],
+    "page": 22,
+    "tags": [
+      "AQUAPLUS",
+      "传颂之物",
+      "WHITE ALBUM2",
+      "ToHeart",
+      "ToHeart2"
+    ],
+    "url": "https://aquaplus.jp/"
+  },
+  {
+    "no": "1323",
+    "name": "あいりすミスティリア！/オーガスト",
+    "area": "west",
+    "box": [
+      7,
+      2,
+      1,
+      1
+    ],
+    "page": 23,
+    "tags": [
+      "抱枕套",
+      "原声带",
+      "台历"
+    ],
+    "url": "https://august-soft.com/"
+  },
+  {
+    "no": "1324",
+    "name": "フロンティアワークス",
+    "area": "west",
+    "box": [
+      6,
+      2,
+      1,
+      1
+    ],
+    "page": 23,
+    "tags": [
+      "试玩",
+      "赠品"
+    ],
+    "url": "https://www.fwinc.co.jp/"
+  },
+  {
+    "no": "1331",
+    "name": "TERBIS",
+    "area": "west",
+    "box": [
+      8.5,
+      1,
+      1,
+      1
+    ],
+    "page": 23,
+    "tags": [
+      "テルビス"
+    ],
+    "url": "https://brand-terbis.webzen.com/jp/",
+    "x": "Terbis_official"
+  },
+  {
+    "no": "1332",
+    "name": "ディフェンスゲームの暴君になった: LAST STAGE",
+    "area": "west",
+    "box": [
+      9.5,
+      1,
+      1,
+      1
+    ],
+    "page": 23,
+    "tags": [
+      "像素RPG"
+    ],
+    "url": "https://brand-tdglaststage.webzen.com/ja",
+    "x": "TDG_LastStageJP"
+  },
+  {
+    "no": "1333",
+    "name": "全身で体感するAIエンタメ空間【LOCOL】",
+    "area": "west",
+    "box": [
+      9.5,
+      2,
+      1,
+      1
+    ],
+    "page": 23,
+    "tags": [
+      "体感体验"
+    ],
+    "url": "https://neilo.co.jp/event/comiket109",
+    "x": "future_ki_labs"
+  },
+  {
+    "no": "1334",
+    "name": "郵便局ブース",
+    "area": "west",
+    "box": [
+      8.5,
+      2,
+      1,
+      1
+    ],
+    "page": 23,
+    "tags": [
+      "日本邮政",
+      "邮票"
+    ],
+    "url": "https://www.post.japanpost.jp/"
+  },
+  {
+    "no": "1341",
+    "name": "月刊ラブコメ「パールインブルー」",
+    "area": "west",
+    "box": [
+      11,
+      1,
+      1,
+      2
+    ],
+    "page": 24,
+    "tags": [
+      "游戏介绍",
+      "赠品"
+    ],
+    "url": "https://pearlinblue.netmarble.com/",
+    "x": "Pearl_in_Blue"
+  },
+  {
+    "no": "1351",
+    "name": "蓮ノート/ラブライブ！蓮ノ空女学院スクールアイドルクラブ",
+    "area": "west",
+    "box": [
+      12.5,
+      1,
+      2,
+      1
+    ],
+    "page": 24,
+    "tags": [
+      "LoveLive!",
+      "莲之空"
+    ],
+    "url": "https://note.com/lovelive_hasu"
+  },
+  {
+    "no": "1352",
+    "name": "きゃらON！",
+    "area": "west",
+    "box": [
+      13.5,
+      2,
+      1,
+      1
+    ],
+    "page": 24,
+    "tags": [
+      "想吃掉我的非人少女",
+      "我心里危险的东西",
+      "魔女之旅"
+    ],
+    "url": "https://www.azumaker.co.jp/202612_c109/"
+  },
+  {
+    "no": "1353",
+    "name": "レカンザ",
+    "area": "west",
+    "box": [
+      12.5,
+      2,
+      1,
+      1
+    ],
+    "page": 24,
+    "tags": [
+      "动漫周边"
+    ],
+    "url": "https://www.rekanza.com/event/202612_c109/"
+  },
+  {
+    "no": "1361",
+    "name": "白銀の城",
+    "area": "west",
+    "box": [
+      15,
+      1,
+      1.5,
+      2.5
+    ],
+    "page": 24,
+    "tags": [
+      "白银之城",
+      "Silver Palace"
+    ],
+    "url": "https://silverpalace.elementagames.com/ja-jp/home",
+    "x": "SilverPalace_JA"
+  },
+  {
+    "no": "1421",
+    "name": "工画堂スタジオ",
+    "area": "west",
+    "box": [
+      6,
+      3.5,
+      1,
+      1
+    ],
+    "page": 24,
+    "tags": [
+      "原创游戏"
+    ],
+    "url": "https://www.kogado.com/sw/"
+  },
+  {
+    "no": "1422",
+    "name": "アイマリンプロジェクト＋＋ by SANYO",
+    "area": "west",
+    "box": [
+      8,
+      3.5,
+      1,
+      2
+    ],
+    "page": 25,
+    "tags": [
+      "体验"
+    ],
+    "url": "https://imarine-project.jp"
+  },
+  {
+    "no": "1423",
+    "name": "着彩の庭",
+    "area": "west",
+    "box": [
+      7,
+      4.5,
+      1,
+      1
+    ],
+    "page": 25,
+    "tags": [
+      "Feimo"
+    ],
+    "url": "https://syawaseworks.co.jp/",
+    "x": "chakuniwa"
+  },
+  {
+    "no": "1424",
+    "name": "GRANTdesign",
+    "area": "west",
+    "box": [
+      6,
+      4.5,
+      1,
+      1
+    ],
+    "page": 25,
+    "tags": [
+      "彻夜之歌",
+      "MAO",
+      "葬送的芙莉莲",
+      "Frieren"
+    ],
+    "url": "https://www.grantdesign.shop/",
+    "x": "GRANTdesign_"
+  },
+  {
+    "no": "1431",
+    "name": "マブラヴシリーズ",
+    "area": "west",
+    "box": [
+      9.5,
+      3.5,
+      1.5,
+      2
+    ],
+    "page": 25,
+    "tags": [
+      "Muv-Luv"
+    ],
+    "url": "https://muvluv.com/"
+  },
+  {
+    "no": "1441",
+    "name": "スターセイヴァー",
+    "area": "west",
+    "box": [
+      11.3,
+      3.5,
+      1.1,
+      2
+    ],
+    "page": 25,
+    "tags": [
+      "Star Savior",
+      "物贩",
+      "赠品",
+      "Cosplay"
+    ],
+    "url": "https://starsavior.com/intro",
+    "x": "StarSavior_JP"
+  },
+  {
+    "no": "1451",
+    "name": "HONEY∞PARADE GAMES",
+    "area": "west",
+    "box": [
+      12.7,
+      3.5,
+      1.8,
+      2
+    ],
+    "page": 25,
+    "tags": [
+      "闪乱神乐",
+      "Dolphin Wave"
+    ],
+    "url": "https://www.hpgames.jp/comiket/"
+  },
+  {
+    "no": "1461",
+    "name": "MIRESI：視えない未来",
+    "area": "west",
+    "box": [
+      15,
+      4,
+      1.5,
+      2.5
+    ],
+    "page": 26,
+    "tags": [
+      "Cosplay",
+      "赠品"
+    ],
+    "url": "https://miresi.onstove.com/ja/home",
+    "x": "Miresi_jp"
+  },
+  {
+    "no": "1911",
+    "name": "072 Project",
+    "area": "west",
+    "box": [
+      5.5,
+      17,
+      1,
+      1
+    ],
+    "page": 26,
+    "tags": [
+      "18+",
+      "游戏"
+    ],
+    "url": "https://072project.com/"
+  },
+  {
+    "no": "1912",
+    "name": "きゃらめる -CharaMerci-",
+    "area": "west",
+    "box": [
+      5.5,
+      16,
+      1,
+      1
+    ],
+    "page": 26,
+    "tags": [
+      "文件夹",
+      "亚克力",
+      "马克杯"
+    ],
+    "url": "https://charamerci.jp/"
+  },
+  {
+    "no": "1913",
+    "name": "クロノア",
+    "area": "west",
+    "box": [
+      5.5,
+      15,
+      1,
+      1
+    ],
+    "page": 26,
+    "tags": [
+      "动画",
+      "游戏",
+      "铁道"
+    ],
+    "url": "https://chronua.com/"
+  },
+  {
+    "no": "1914",
+    "name": "Chillweeb",
+    "area": "west",
+    "box": [
+      5.5,
+      14,
+      1,
+      1
+    ],
+    "page": 26,
+    "tags": [
+      "服饰"
+    ],
+    "url": "https://weebing.net/",
+    "x": "chillweeb_tokyo"
+  },
+  {
+    "no": "1921",
+    "name": "株式会社日創クリエイティブ",
+    "area": "west",
+    "box": [
+      5.5,
+      9,
+      1,
+      1
+    ],
+    "page": 26,
+    "tags": [
+      "等身手办",
+      "CD"
+    ],
+    "url": "https://nissoh-creative.co.jp/"
+  },
+  {
+    "no": "1922",
+    "name": "ナンバーナイン",
+    "area": "west",
+    "box": [
+      5.5,
+      8,
+      1,
+      1
+    ],
+    "page": 27,
+    "tags": [
+      "电子发行"
+    ],
+    "url": "https://no9.co.jp/"
+  },
+  {
+    "no": "1923",
+    "name": "ゴンゾ",
+    "area": "west",
+    "box": [
+      5.5,
+      7,
+      1,
+      1
+    ],
+    "page": 27,
+    "tags": [
+      "GONZO",
+      "复制原画",
+      "亚克力"
+    ],
+    "url": "https://www.gonzo.co.jp/"
+  },
+  {
+    "no": "1931",
+    "name": "アニメスタイル",
+    "area": "west",
+    "box": [
+      6.6,
+      5.9,
+      1,
+      1
+    ],
+    "page": 27,
+    "tags": [
+      "原画集",
+      "资料集"
+    ],
+    "url": "https://animestyle.jp/",
+    "x": "web_anime_style"
+  },
+  {
+    "no": "1932",
+    "name": "M's marche",
+    "area": "west",
+    "box": [
+      7.6,
+      5.9,
+      1,
+      1
+    ],
+    "page": 27,
+    "tags": [
+      "拼图"
+    ],
+    "url": "https://www.ms-makes.co.jp"
+  },
+  {
+    "no": "1933",
+    "name": "POSUTAYA×すのこタン。",
+    "area": "west",
+    "box": [
+      8.6,
+      5.9,
+      1,
+      1
+    ],
+    "page": 27,
+    "tags": [
+      "PO.SU.TA."
+    ],
+    "url": "https://www.marudai-corp.com/"
+  },
+  {
+    "no": "1941",
+    "name": "デジタル熊野筆",
+    "area": "west",
+    "box": [
+      12,
+      0,
+      1,
+      1
+    ],
+    "page": 27,
+    "tags": [
+      "数位笔"
+    ]
+  },
+  {
+    "no": "1942",
+    "name": "ヒットスター アニソン",
+    "area": "west",
+    "box": [
+      13,
+      0,
+      1,
+      1
+    ],
+    "page": 28,
+    "tags": [
+      "动漫歌曲",
+      "桌游"
+    ],
+    "url": "https://gp-inc.biz/items/hitster-anison/"
+  },
+  {
+    "no": "1943",
+    "name": "ねこのて推し活部",
+    "area": "west",
+    "box": [
+      14,
+      0,
+      1,
+      1
+    ],
+    "page": 28,
+    "tags": [
+      "金属挂件"
+    ],
+    "url": "https://nekonote-md.com/"
+  },
+  {
+    "no": "2121",
+    "name": "秋田書店",
+    "area": "south",
+    "box": [
+      4,
+      17,
+      1,
+      1
+    ],
+    "page": 28,
+    "tags": [
+      "飙速宅男",
+      "入间同学",
+      "桃源暗鬼"
+    ],
+    "url": "https://event.akitashoten.co.jp/comike/109/"
+  },
+  {
+    "no": "2122",
+    "name": "TOブックス",
+    "area": "south",
+    "box": [
+      4,
+      16,
+      1,
+      1
+    ],
+    "page": 28,
+    "tags": [
+      "欠けた月のメルセデス",
+      "ダン活"
+    ],
+    "url": "https://www.tobooks.jp/"
+  },
+  {
+    "no": "2141",
+    "name": "麻雀ファイトガール",
+    "area": "south",
+    "box": [
+      8,
+      16,
+      2,
+      2
+    ],
+    "page": 28,
+    "tags": [
+      "麻将",
+      "试玩",
+      "物贩"
+    ],
+    "url": "https://p.eagate.573.jp/game/mfg/1/index.html"
+  },
+  {
+    "no": "2221",
+    "name": "アニプレックス",
+    "area": "south",
+    "box": [
+      3,
+      12,
+      1,
+      3
+    ],
+    "page": 28,
+    "tags": [
+      "Aniplex"
+    ],
+    "url": "https://www.aniplex.co.jp/"
+  },
+  {
+    "no": "2222",
+    "name": "ユーフォーテーブル",
+    "area": "south",
+    "box": [
+      4,
+      12,
+      1,
+      3
+    ],
+    "page": 29,
+    "tags": [
+      "ufotable"
+    ],
+    "url": "https://www.ufotable.com/"
+  },
+  {
+    "no": "2231",
+    "name": "「推し旅」JR東海",
+    "area": "south",
+    "box": [
+      5.6,
+      13,
+      1,
+      1
+    ],
+    "page": 29,
+    "tags": [
+      "JR东海"
+    ],
+    "url": "https://recommend.jr-central.co.jp/oshi-tabi/"
+  },
+  {
+    "no": "2232",
+    "name": "Fine-Art's Design TRINITY",
+    "area": "south",
+    "box": [
+      5.6,
+      12,
+      1,
+      1
+    ],
+    "page": 29,
+    "tags": [
+      "插画周边"
+    ],
+    "url": "https://trinity-sin.shop/"
+  },
+  {
+    "no": "2233",
+    "name": "アニクロ",
+    "area": "south",
+    "box": [
+      6.6,
+      12,
+      1,
+      1
+    ],
+    "page": 29,
+    "tags": [
+      "抱枕套",
+      "挂画"
+    ],
+    "url": "https://aniclo.jp/pages/c109",
+    "x": "aniclo_official"
+  },
+  {
+    "no": "2234",
+    "name": "みつばちのーと",
+    "area": "south",
+    "box": [
+      6.6,
+      13,
+      1,
+      1
+    ],
+    "page": 29,
+    "tags": [
+      "蜂蜜"
+    ],
+    "url": "https://mitsubachi-note.jp/"
+  },
+  {
+    "no": "2235",
+    "name": "ハッピーハッピーメロンパン秘密基地",
+    "area": "south",
+    "box": [
+      6.6,
+      14,
+      1,
+      1
+    ],
+    "page": 29,
+    "tags": [
+      "菠萝包"
+    ],
+    "x": "happy_melonpan"
+  },
+  {
+    "no": "2241",
+    "name": "中外鉱業",
+    "area": "south",
+    "box": [
+      8.2,
+      14,
+      2,
+      1
+    ],
+    "page": 30,
+    "tags": [
+      "闪耀色彩",
+      "SHINE POST",
+      "战姬绝唱"
+    ],
+    "url": "https://www.chugai-contents.jp/blog/event/c109/"
+  },
+  {
+    "no": "2242",
+    "name": "二次元コスパ",
+    "area": "south",
+    "box": [
+      8.2,
+      12,
+      1,
+      1
+    ],
+    "page": 30,
+    "tags": [
+      "约会大作战",
+      "游戏人生",
+      "COSPA"
+    ],
+    "url": "https://www.cospa.com/nijigencospa/special/comiket/"
+  },
+  {
+    "no": "2243",
+    "name": "GEE!STORE",
+    "area": "south",
+    "box": [
+      9.2,
+      12,
+      1,
+      1
+    ],
+    "page": 30,
+    "tags": [
+      "邻家天使",
+      "魔法禁书目录系列",
+      "とある系列"
+    ],
+    "url": "https://www.geestore.com/event/comiket/"
+  },
+  {
+    "no": "2311",
+    "name": "ブシロード",
+    "area": "south",
+    "box": [
+      0,
+      9,
+      1,
+      2
+    ],
+    "page": 30,
+    "tags": [
+      "武士道",
+      "TCG"
+    ],
+    "url": "https://bushiroad.com/ck109",
+    "x": "bushi_cardinfo"
+  },
+  {
+    "no": "2312",
+    "name": "アリス・ギア・アイギス",
+    "area": "south",
+    "box": [
+      1,
+      9,
+      1,
+      1
+    ],
+    "page": 30,
+    "tags": [
+      "机战少女",
+      "Alice Gear Aegis"
+    ],
+    "url": "https://www.pyramid-inc.net"
+  },
+  {
+    "no": "2313",
+    "name": "ガストショップ ＆ KT SPOT 出張所〜コーエーテクモゲームス〜",
+    "area": "south",
+    "box": [
+      1,
+      10,
+      1,
+      1
+    ],
+    "page": 30,
+    "tags": [
+      "炼金工房",
+      "光荣特库摩"
+    ],
+    "url": "https://www.gamecity.ne.jp/news/30576.html"
+  },
+  {
+    "no": "2321",
+    "name": "ボートレース多摩川",
+    "area": "south",
+    "box": [
+      3,
+      10.5,
+      2,
+      1
+    ],
+    "page": 31,
+    "tags": [
+      "静波まつり"
+    ],
+    "url": "https://www.boatrace-tamagawa.com"
+  },
+  {
+    "no": "2322",
+    "name": "ガールズバンドクライ First Riff",
+    "area": "south",
+    "box": [
+      3,
+      8.5,
+      1,
+      1
+    ],
+    "page": 31,
+    "tags": [
+      "Girls Band Cry"
+    ],
+    "url": "https://gbc-firstriff.com/"
+  },
+  {
+    "no": "2323",
+    "name": "FaNeMa／システムサービス",
+    "area": "south",
+    "box": [
+      4,
+      8.5,
+      1,
+      1
+    ],
+    "page": 31,
+    "tags": [
+      "抱枕套",
+      "亚克力"
+    ],
+    "url": "https://fanema.jp/",
+    "x": "Fanema_Official"
+  },
+  {
+    "no": "2324",
+    "name": "サンプラス",
+    "area": "south",
+    "box": [
+      4,
+      9.5,
+      1,
+      1
+    ],
+    "page": 31,
+    "tags": [
+      "樱花大战",
+      "音乐会"
+    ],
+    "url": "https://sunplusinc.jp/"
+  },
+  {
+    "no": "2331",
+    "name": "GODOX",
+    "area": "south",
+    "box": [
+      5.6,
+      10,
+      1,
+      1
+    ],
+    "page": 31,
+    "tags": [
+      "摄影灯光"
+    ],
+    "url": "https://www.godox.com/"
+  },
+  {
+    "no": "2332",
+    "name": "Cielumei",
+    "area": "south",
+    "box": [
+      5.6,
+      9,
+      1,
+      1
+    ],
+    "page": 31,
+    "tags": [
+      "美瞳"
+    ],
+    "url": "https://shopping.refrear.jp/1day-cielumei/"
+  },
+  {
+    "no": "2333",
+    "name": "女装・変身スタジオcotton",
+    "area": "south",
+    "box": [
+      6.6,
+      9,
+      1,
+      1
+    ],
+    "page": 32,
+    "tags": [
+      "化妆",
+      "假发"
+    ],
+    "url": "https://www.cottonakameguro.com"
+  },
+  {
+    "no": "2334",
+    "name": "甲冑・武具 宝珠丸",
+    "area": "south",
+    "box": [
+      6.6,
+      10,
+      1,
+      1
+    ],
+    "page": 32,
+    "tags": [
+      "甲胄"
+    ],
+    "url": "https://kacchu.houjumaru.jp/"
+  },
+  {
+    "no": "2341",
+    "name": "フォーカス",
+    "area": "south",
+    "box": [
+      8.2,
+      10.5,
+      1,
+      1
+    ],
+    "page": 32,
+    "tags": [
+      "憧憬成为魔法少女",
+      "魔法少女育成计划"
+    ],
+    "url": "https://fo-cus.net/"
+  },
+  {
+    "no": "2342",
+    "name": "AI PikattoAnime/ピカットアニメ",
+    "area": "south",
+    "box": [
+      8.2,
+      8.5,
+      1,
+      2
+    ],
+    "page": 32,
+    "tags": [
+      "插画",
+      "抽奖"
+    ],
+    "url": "https://www.pikatto.jp/"
+  },
+  {
+    "no": "2343",
+    "name": "電音部",
+    "area": "south",
+    "box": [
+      9.2,
+      8.5,
+      1,
+      1
+    ],
+    "page": 32,
+    "tags": [
+      "电音部"
+    ],
+    "url": "https://denonbu.jp/"
+  },
+  {
+    "no": "2344",
+    "name": "RHIINO by LUMICA",
+    "area": "south",
+    "box": [
+      9.2,
+      9.5,
+      1,
+      1
+    ],
+    "page": 32,
+    "tags": [
+      "防灾"
+    ],
+    "url": "https://www.lumica.co.jp/"
+  },
+  {
+    "no": "2345",
+    "name": "eeo Store×竹書房STORE",
+    "area": "south",
+    "box": [
+      9.2,
+      10.5,
+      1,
+      1
+    ],
+    "page": 33,
+    "tags": [
+      "来自深渊",
+      "憧憬成为魔法少女",
+      "赤木"
+    ],
+    "url": "https://athree3.com/"
+  },
+  {
+    "no": "2411",
+    "name": "ホロライブプロダクション",
+    "area": "south",
+    "box": [
+      0,
+      6,
+      2,
+      2
+    ],
+    "page": 33,
+    "tags": [
+      "hololive",
+      "VTuber",
+      "麻将"
+    ],
+    "url": "https://hololivepro.com/"
+  },
+  {
+    "no": "2421",
+    "name": "Muse Dash 2",
+    "area": "south",
+    "box": [
+      3,
+      7,
+      1,
+      1
+    ],
+    "page": 33,
+    "tags": [
+      "音游",
+      "喵斯快跑"
+    ],
+    "url": "https://www.peropero.net/contact/"
+  },
+  {
+    "no": "2422",
+    "name": "エンターグラム",
+    "area": "south",
+    "box": [
+      3,
+      6,
+      1,
+      1
+    ],
+    "page": 33,
+    "tags": [
+      "センチメンタルグラフティ",
+      "コヨリニウム"
+    ],
+    "url": "https://www.entergram.co.jp/"
+  },
+  {
+    "no": "2423",
+    "name": "ラストオリジン",
+    "area": "south",
+    "box": [
+      4,
+      6,
+      1,
+      1
+    ],
+    "page": 33,
+    "tags": [
+      "Last Origin"
+    ],
+    "url": "https://www.last-origin.com/",
+    "x": "lastorigin_info"
+  },
+  {
+    "no": "2424",
+    "name": "「Fit Boxing」シリーズ",
+    "area": "south",
+    "box": [
+      4,
+      7,
+      1,
+      1
+    ],
+    "page": 33,
+    "tags": [
+      "Fit Boxing",
+      "刀剑乱舞"
+    ],
+    "url": "https://fitboxing.net/portal/"
+  },
+  {
+    "no": "2431",
+    "name": "Phase Connect",
+    "area": "south",
+    "box": [
+      5.6,
+      7,
+      1,
+      1
+    ],
+    "page": 34,
+    "tags": [
+      "VTuber"
+    ],
+    "url": "https://jp.phase-connect.com/"
+  },
+  {
+    "no": "2432",
+    "name": "VEXZ",
+    "area": "south",
+    "box": [
+      5.6,
+      6,
+      1,
+      1
+    ],
+    "page": 34,
+    "tags": [
+      "AceeeZ",
+      "VTuber"
+    ],
+    "url": "https://vexz.co.jp"
+  },
+  {
+    "no": "2433",
+    "name": "REALITYブース",
+    "area": "south",
+    "box": [
+      6.6,
+      6,
+      1,
+      1
+    ],
+    "page": 34,
+    "tags": [
+      "虚拟主播",
+      "一对一交流",
+      "赠品"
+    ],
+    "url": "https://reality.app/"
+  },
+  {
+    "no": "2434",
+    "name": "ハコネクト/Lilyette/e-VALT",
+    "area": "south",
+    "box": [
+      6.6,
+      7,
+      1,
+      1
+    ],
+    "page": 34,
+    "tags": [
+      "VTuber",
+      "物贩"
+    ],
+    "url": "https://analoginc.jp/"
+  },
+  {
+    "no": "2441",
+    "name": "すぺしゃりて",
+    "area": "south",
+    "box": [
+      8.2,
+      6,
+      2,
+      2
+    ],
+    "page": 34,
+    "tags": [
+      "VTuber"
+    ],
+    "url": "https://specialite.games/"
+  },
+  {
+    "no": "2511",
+    "name": "『崩壊：スターレイル』&『ゼンレスゾーンゼロ』 物販ブース",
+    "area": "south",
+    "box": [
+      0,
+      2.5,
+      2,
+      3
+    ],
+    "page": 34,
+    "tags": [
+      "崩坏星穹铁道",
+      "绝区零",
+      "HSR",
+      "ZZZ",
+      "物贩",
+      "HoYoverse"
+    ],
+    "url": "https://www.hoyoverse.com/ja-jp/"
+  },
+  {
+    "no": "2521",
+    "name": "シーズナルプランツ",
+    "area": "south",
+    "box": [
+      3,
+      3.5,
+      1,
+      1
+    ],
+    "page": 35,
+    "tags": [
+      "碧蓝档案",
+      "BA",
+      "LoveLive! Sunshine!!",
+      "わたなれ",
+      "物贩"
+    ]
+  },
+  {
+    "no": "2522",
+    "name": "トリッカル・もちもちほっぺ大作戦",
+    "area": "south",
+    "box": [
+      3,
+      2.5,
+      2,
+      1
+    ],
+    "page": 35,
+    "tags": [
+      "Trickcal"
+    ],
+    "url": "https://trickcal.biligames.com/jp/",
+    "x": "trickcal_jp"
+  },
+  {
+    "no": "2523",
+    "name": "カーテン魂/Parflette",
+    "area": "south",
+    "box": [
+      4,
+      3.5,
+      1,
+      1
+    ],
+    "page": 35,
+    "tags": [
+      "Fate",
+      "魔法少女伊莉雅",
+      "碧蓝航线",
+      "琉璃的宝石"
+    ],
+    "url": "https://www.curtain-damashii.com/event/c109/",
+    "x": "curtaindamashii"
+  },
+  {
+    "no": "2531",
+    "name": "NTE",
+    "area": "south",
+    "box": [
+      5.6,
+      2.5,
+      2,
+      3
+    ],
+    "page": 35,
+    "tags": [
+      "异环",
+      "NTE"
+    ],
+    "url": "https://nte.perfectworld.com/jp/index.html"
+  },
+  {
+    "no": "2541",
+    "name": "ブラウンダスト２",
+    "area": "south",
+    "box": [
+      8.2,
+      2.5,
+      2,
+      3
+    ],
+    "page": 35,
+    "tags": [
+      "棕色尘埃2",
+      "Brown Dust 2"
+    ],
+    "url": "https://www.browndust2.com/ja-jp/"
+  },
+  {
+    "no": "2621",
+    "name": "「崩壊：スターレイル」＆「ゼンレスゾーンゼロ」展示ブース",
+    "area": "south",
+    "box": [
+      1,
+      0.4,
+      3,
+      1.4
+    ],
+    "page": 35,
+    "tags": [
+      "崩坏星穹铁道",
+      "绝区零",
+      "HSR",
+      "ZZZ",
+      "展示",
+      "HoYoverse"
+    ],
+    "url": "https://www.hoyoverse.com/ja-jp/"
+  },
+  {
+    "no": "2641",
+    "name": "勝利の女神：NIKKE",
+    "area": "south",
+    "box": [
+      7,
+      0,
+      2.5,
+      1.4
+    ],
+    "page": 36,
+    "tags": [
+      "胜利女神",
+      "NIKKE",
+      "物贩",
+      "展示"
+    ],
+    "url": "https://nikke-jp.com/"
+  },
+  {
+    "no": "2911",
+    "name": "公益財団法人 日本骨髄バンク",
+    "area": "south",
+    "box": [
+      10.8,
+      13,
+      1,
+      1
+    ],
+    "page": 36,
+    "tags": [
+      "MATSUDASTYLE"
+    ],
+    "url": "https://www.jmdp.or.jp/kibou-no-kakuritsu/"
+  },
+  {
+    "no": "2912",
+    "name": "天竜浜名湖鉄道",
+    "area": "south",
+    "box": [
+      10.8,
+      12,
+      1,
+      1
+    ],
+    "page": 36,
+    "tags": [
+      "EVA",
+      "新世纪福音战士",
+      "铁道"
+    ],
+    "url": "https://www.tenhama.co.jp/"
+  },
+  {
+    "no": "2913",
+    "name": "知多娘。",
+    "area": "south",
+    "box": [
+      10.8,
+      11,
+      1,
+      1
+    ],
+    "page": 36,
+    "tags": [
+      "知多娘"
+    ],
+    "url": "https://chita-musume.com/"
+  },
+  {
+    "no": "2914",
+    "name": "ワンダーフェスティバル",
+    "area": "south",
+    "box": [
+      10.8,
+      10,
+      1,
+      1
+    ],
+    "page": 36,
+    "tags": [
+      "Wonder Festival"
+    ],
+    "url": "https://wonfes.jp/specialsite/"
+  },
+  {
+    "no": "2915",
+    "name": "chocolatier KAITO",
+    "area": "south",
+    "box": [
+      10.8,
+      9,
+      1,
+      1
+    ],
+    "page": 36,
+    "tags": [
+      "巧克力"
+    ],
+    "url": "https://shop.chocolatier-kaito.com/"
+  },
+  {
+    "no": "2916",
+    "name": "焼き菓子ASHLEY",
+    "area": "south",
+    "box": [
+      10.8,
+      8,
+      1,
+      1
+    ],
+    "page": 37,
+    "tags": [
+      "烘焙"
+    ]
+  }
+]

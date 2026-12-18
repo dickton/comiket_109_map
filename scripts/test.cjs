@@ -48,6 +48,18 @@ eval(
   html.split("<script>")[1].split("</script>")[0] +
     `
 assert.equal(rows.length,10345)
+assert.equal(rows.filter(r=>r.x).length,8800)
+const hex=built.get("東T35a")
+assert.equal(hex.x,"InfmRJ")
+assert.ok(searchText(hex).includes("@infmrj"))
+assert.ok(searchText(hex).includes("シャイアン"))
+assert.ok(sourceLabel(hex.source).includes("转帖镜像"))
+assert.equal(D.exhibitors.length,127)
+assert.equal(D.exhibitors.filter(b=>b.area==="west").length,67)
+for (const [term,expected] of [["ba",["1111","2521"]],["gfl",["1241","1242"]],["hoyoverse",["2511","2621"]],["芙莉莲",["1424"]]]) {
+  assert.deepEqual(D.exhibitors.filter(b=>companyMatches(b,term)).map(b=>b.no),expected)
+}
+assert.ok(D.exhibitors.every(b=>!b.url||publicLink(b.url)))
 assert.throws(()=>validateLayer({name:"Bad",marks:{invalid:""}}))
 assert.deepEqual(validateLayer({name:"Test",marks:{"東T36a":"ok"}}).marks,{"東T36a":"ok"})
 $("zoomout").onclick();assert.ok(zoom<1);$("zoomreset").onclick();assert.equal(zoom,1)
