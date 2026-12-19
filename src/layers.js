@@ -11,6 +11,43 @@ let layers = [],
   current = 0,
   marks = new Map(),
   onlyMarks = false;
+let commonOnly = false;
+const playerPlans = new Map();
+function playerUI() {
+  $("players").replaceChildren();
+  for (const player of D.players) {
+    const group = make("div", null, "bar playerRow");
+    const title = make("strong", "玩家 · " + player.name);
+    title.style.borderLeft = "5px solid " + player.color;
+    group.append(title);
+    for (const [plan, spaces] of Object.entries(player.plans)) {
+      const active = playerPlans.get(player.name)?.plan === plan;
+      const btn = make(
+        "button",
+        plan + " · " + spaces.length,
+        active ? "active" : "",
+      );
+      btn.setAttribute("aria-pressed", String(active));
+      btn.onclick = () => {
+        if (active) playerPlans.delete(player.name);
+        else
+          playerPlans.set(player.name, {
+            name: player.name + " · " + plan,
+            plan,
+            color: player.color,
+            marks: Object.fromEntries(spaces.map((s) => [s, player.marks[s]])),
+          });
+        block = desk = null;
+        onlyMarks = playerPlans.size > 0;
+        if (!onlyMarks) commonOnly = false;
+        layerUI();
+        render();
+      };
+      group.append(btn);
+    }
+    $("players").append(group);
+  }
+}
 const layerKey = "c109-private-layers-v1";
 function validateLayer(value) {
   if (
@@ -55,6 +92,7 @@ function persistLayers() {
 }
 function layerUI() {
   marks = new Map();
+  playerUI();
   $("chooseLayer").replaceChildren();
   $("layerList").replaceChildren();
   layers.forEach((l, i) => {
@@ -75,16 +113,32 @@ function layerUI() {
       render();
     };
     $("layerList").append(b);
-    if (!l.hidden)
-      for (const space of Object.keys(l.marks)) {
-        if (!marks.has(space)) marks.set(space, []);
-        marks.get(space).push(l);
-      }
   });
+  const visibleLayers = [
+    ...playerPlans.values(),
+    ...layers.filter((l) => !l.hidden && Object.keys(l.marks).length),
+  ];
+  for (const l of visibleLayers) {
+    for (const space of Object.keys(l.marks)) {
+      if (!marks.has(space)) marks.set(space, []);
+      marks.get(space).push(l);
+    }
+  }
+  if (!onlyMarks || visibleLayers.length < 2) commonOnly = false;
+  const common = [...marks].filter(
+    ([, owners]) => owners.length === visibleLayers.length,
+  );
+  $("common").disabled = visibleLayers.length < 2;
+  $("common").textContent =
+    "共同目标" + (visibleLayers.length >= 2 ? " · " + common.length : "");
+  $("common").classList.toggle("active", commonOnly);
+  $("common").setAttribute("aria-pressed", String(commonOnly));
+  const total = marks.size;
+  if (commonOnly) marks = new Map(common);
   $("chooseLayer").value = String(current);
   $("dropLayer").disabled = layers[current].shared;
-  $("markFilter").textContent = "只看标注 · " + marks.size;
-  $("markFilter").classList.toggle("active", onlyMarks);
+  $("markFilter").textContent = "只看标注 · " + total;
+  $("markFilter").classList.toggle("active", onlyMarks && !commonOnly);
 }
 function newLayer(data) {
   if (layers.some((l) => l.name === data.name))
@@ -185,7 +239,15 @@ function addMarkControls(entry, row) {
 function setupLayers() {
   initLayers();
   $("markFilter").onclick = () => {
-    onlyMarks = !onlyMarks;
+    onlyMarks = commonOnly || !onlyMarks;
+    commonOnly = false;
+    block = desk = null;
+    layerUI();
+    render();
+  };
+  $("common").onclick = () => {
+    commonOnly = !commonOnly;
+    onlyMarks = true;
     block = desk = null;
     layerUI();
     render();

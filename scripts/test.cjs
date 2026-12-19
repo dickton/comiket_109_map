@@ -48,6 +48,24 @@ eval(
   html.split("<script>")[1].split("</script>")[0] +
     `
 assert.equal(rows.length,10345)
+assert.equal(playerPlans.size,0)
+assert.equal(marks.size,0)
+const originalPlayers=D.players
+D.players=[{name:"testA",color:"#0369a1",plans:{main:["東T35a","東T36a"],small:["東T36a"]},marks:{"東T35a":"test","東T36a":"test"}},
+{name:"testB",color:"#9333ea",plans:{main:["東T35a"]},marks:{"東T35a":"test"}}]
+layerUI()
+const pick=(player,plan)=>$("players").children[player].children[plan+1].onclick()
+pick(0,0);pick(1,0)
+assert.equal(rows.filter(visible).length,2)
+$("common").onclick()
+assert.deepEqual(rows.filter(visible).map(r=>r.space),["東T35a"])
+pick(0,1)
+assert.equal(rows.filter(visible).length,0)
+$("markFilter").onclick()
+assert.equal(rows.filter(visible).length,2)
+D.players=originalPlayers
+$("clear").onclick()
+assert.equal(playerPlans.size,0)
 for(const [kind,n] of [["漫画",1917],["小说",676],["插画集",2173],["planned",6],["unknown",2302]]){
   $("itemKind").value=kind
   $("itemKind").onchange()

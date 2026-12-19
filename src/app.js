@@ -141,7 +141,7 @@ function review(key) {
   desk = block = null;
   detailed = false;
   viewId = "";
-  onlyMarks = false;
+  onlyMarks = playerPlans.size > 0;
   layerUI();
   onlyFav = onlyUnknown = false;
   $("q").value = $("ipsearch").value = "";
@@ -819,6 +819,7 @@ $("zoomreset").onclick = fitView;
 if (typeof window !== "undefined") enablePan();
 $("clear").onclick = () => {
   focusKey = "";
+  playerPlans.clear();
   $("itemKind").value = "";
   $("q").value = "";
   $("ipsearch").value = "";

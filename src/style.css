@@ -78,3 +78,11 @@ dialog label,dialog textarea,dialog select{display:block;width:100%;margin:8px 0
  #west3 summary{font-size:15px}
  #coDetail{scroll-margin-top:60px}
 }
+.playerRow{margin:4px 0 8px}
+.playerRow strong{padding-left:8px;overflow-wrap:anywhere}
+.playerRow button{font-size:14px;padding:7px 10px}
+#planHint{margin:5px 0 10px}
+@media(max-width:760px){
+ .playerRow strong{width:100%}
+ .playerRow button{flex:1;font-size:13px;padding:6px 3px}
+}

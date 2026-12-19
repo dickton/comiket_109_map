@@ -38,7 +38,7 @@ def validate(data):
         if not re.fullmatch(r"[A-Z]\d+", desk) or not isinstance(xy, list) or len(xy) != 2 or not all(isinstance(x, (float, int)) for x in xy):
             raise ValueError(f"Invalid desk coordinate: {desk}")
 
-def public_layers(data, folder=ROOT / "layers"):
+def public_layers(data, folder=ROOT / "layers", *, players=False):
     spaces = {r["space"] for r in data["rows"]}
     names = set()
     layers = []
@@ -46,7 +46,10 @@ def public_layers(data, folder=ROOT / "layers"):
         if path.is_symlink():
             raise ValueError(f"Symlink not allowed: {path.name}")
         layer = json.loads(path.read_text("utf-8-sig"))
-        if (not isinstance(layer, dict) or set(layer) != {"public","name","color","marks"}
+        fields = {"public","name","color","marks"}
+        if players:
+            fields.add("plans")
+        if (not isinstance(layer, dict) or set(layer) != fields
                 or layer["public"] is not True or not isinstance(layer["name"],str)
                 or not 1 <= len(layer["name"].strip()) <= 32 or layer["name"].strip() in names
                 or layer["color"] not in ("#d97706","#9333ea","#059669","#db2777","#0369a1","#b91c1c")
@@ -54,6 +57,15 @@ def public_layers(data, folder=ROOT / "layers"):
                 or any(s not in spaces or not isinstance(note,str) or len(note)>240
                        for s,note in layer["marks"].items())):
             raise ValueError(f"Invalid public layer: {path.name}")
+        if players:
+            plans = layer["plans"]
+            if (not isinstance(plans, dict) or not plans
+                    or not re.fullmatch(r"[a-zA-Z0-9_-]{1,24}", layer["name"])
+                    or any(not title.strip() or len(title)>24 or not isinstance(ids,list)
+                           or not ids or not all(isinstance(i,str) for i in ids)
+                           or len(ids)!=len(set(ids)) for title,ids in plans.items())
+                    or {s for ids in plans.values() for s in ids} != set(layer["marks"])):
+                raise ValueError(f"Invalid player plans: {path.name}")
         names.add(layer["name"].strip())
         layers.append(layer)
     return layers
@@ -108,6 +120,7 @@ def main():
     validate(data)
     enrich(data)
     data["layers"]=public_layers(data)
+    data["players"]=public_layers(data, ROOT / "players", players=True)
     template = (ROOT / "src" / "index.template.html").read_text(encoding="utf-8")
     # Escaping '<' prevents data strings from closing the JSON script element.
     replacements = {
